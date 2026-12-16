@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "GRoD Suite",
+  "short_name": "GRoD Suite",
+  "description": "GRoD and GSDyno engineering apps",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d141c",
+  "theme_color": "#0d141c",
+  "icons": [
+    { "src": "newIcon/pwa-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "newIcon/pwa-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "newIcon/pwa-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

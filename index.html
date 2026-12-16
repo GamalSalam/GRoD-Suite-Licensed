@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GRoD Suite</title>
-<link rel="icon" href="newIcon/GRod_Suite.ico"><link rel="apple-touch-icon" href="newIcon/GRoD_Suite.jpeg">
+<link rel="icon" href="newIcon/GRod_Suite.ico"><link rel="apple-touch-icon" href="newIcon/pwa-icon-192.png"><link rel="manifest" href="manifest.json">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="GRoD Suite"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0d141c">
 <style>
 :root{--bg:#0d141c;--card:#14202c;--line:#26384b;--tx:#e6edf3;--mut:#93a6ba;--ac:#3b9cff}
@@ -17,15 +17,17 @@ a.tile:hover{border-color:var(--ac)}a.tile h2{margin:0 0 6px;font-size:21px}a.ti
 footer{max-width:880px;margin:0 auto;width:100%;padding:14px 20px 26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:13px}
 button{background:none;border:1px solid var(--line);color:var(--tx);border-radius:6px;padding:10px 14px;cursor:pointer}button:hover{border-color:var(--ac)}
 .license-card{grid-column:1/-1}.license-form{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.license-form input{flex:1;min-width:220px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:6px;padding:10px 12px;font:inherit}.license-form button{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:650}.license-status{min-height:1.5em;margin-top:10px;color:var(--mut);font-size:14px}.license-status[data-state="ok"]{color:#32b875}.license-status[data-state="error"]{color:#e76f75}
-.about{display:block;border-top:1px solid var(--line);margin-top:8px}.about strong{color:var(--tx)}.about a{color:var(--mut)}.about p{margin:4px 0}
+.about{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);margin-top:8px}.about-icon{width:52px;height:52px;object-fit:cover;border-radius:12px;flex:none}.about-details{display:flex;gap:4px 18px;align-items:baseline;flex-wrap:wrap}.about strong{color:var(--tx)}.about a{color:var(--mut)}.about p{margin:4px 0}
+.install-row{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:13px}.install-row button{background:var(--card)}
 </style></head><body>
 <header><img class="hico" src="newIcon/GRoD_Suite.jpeg" alt="GRoD Suite"><div><h1>GRoD Suite</h1><p>Online edition. Internet connection and a valid license are required to run calculations.</p></div></header>
 <main>
   <section class="tile license-card" aria-labelledby="licenseTitle"><h2 id="licenseTitle">Activate your apps</h2><p>Enter your license key once here to enable calculations in both GRoD and GSDyno on this browser.</p><form class="license-form" id="licenseForm"><input id="licenseKey" type="password" autocomplete="off" placeholder="Enter your license key" aria-label="License key" required><button type="submit">Activate apps</button></form><div class="license-status" id="licenseStatus" role="status" aria-live="polite"></div></section>
+  <div class="install-row"><button type="button" id="installAppBtn" hidden>Install GRoD Suite</button><span id="installHint">On iPhone or iPad, use Share → Add to Home Screen. On desktop, use your browser’s Install app option.</span></div>
   <a class="tile" href="grod/"><img class="tico" src="newIcon/GRoD.png" alt=""><div><h2>GRoD</h2><p>Sucker-rod design and simulation: wave equation, API RP 11L, rod loading, gearbox torque, counterbalance, reports.</p></div></a>
   <a class="tile" href="gsdyno/"><img class="tico" src="newIcon/GSDyno.jpeg" alt=""><div><h2>GSDyno</h2><p>Diagnose &amp; Balance: dynamometer card analysis, downhole diagnostics and gearbox balance.</p></div></a>
 </main>
-<footer class="about"><strong>About me</strong><p>Developed By; Gamal Salama</p><p><a href="mailto:Gamal.Salama86@gmail.com">Gamal.Salama86@gmail.com</a></p><p>WhatsApp; <a href="https://wa.me/201289630938">201289630938</a></p></footer>
+<footer class="about"><img class="about-icon" src="newIcon/pwa-icon-192.png" alt="GRoD Suite icon"><div class="about-details"><strong>About me</strong><p>Developed By; Gamal Salama</p><p><a href="mailto:Gamal.Salama86@gmail.com">Gamal.Salama86@gmail.com</a></p><p>WhatsApp; <a href="https://wa.me/201289630938">201289630938</a></p></div></footer>
 <script src="js/cloudflare-config.js"></script>
 <script>
 (function(){
@@ -47,6 +49,8 @@ button{background:none;border:1px solid var(--line);color:var(--tx);border-radiu
     finally{button.disabled=false;button.textContent='Activate apps';}
   });
 })();
+  if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script>
+<script src="js/pwa.js"></script>
 </body>
 </html>
