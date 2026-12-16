@@ -1,33 +1,87 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>GRoD Suite</title>
 <link rel="icon" href="newIcon/GRod_Suite.ico"><link rel="apple-touch-icon" href="newIcon/pwa-icon-192.png"><link rel="manifest" href="manifest.json">
-<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="GRoD Suite"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0d141c">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="GRoD Suite"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0a1a33">
 <style>
-:root{--bg:#0d141c;--card:#14202c;--line:#26384b;--tx:#e6edf3;--mut:#93a6ba;--ac:#3b9cff}
-@media (prefers-color-scheme:light){:root{--bg:#f2f5f8;--card:#fff;--line:#d3dde8;--tx:#14202c;--mut:#5b6e82;--ac:#0b6bd3}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
-header{display:flex;align-items:center;gap:14px;padding:28px 20px 6px;max-width:880px;margin:0 auto;width:100%}h1{margin:0;font-size:28px;letter-spacing:.2px}
-header p{margin:6px 0 0;color:var(--mut)}
-.hico{width:56px;height:56px;border-radius:13px;flex:none}.admin-trigger{width:56px;height:56px;padding:0;border:0;background:transparent;line-height:0;flex:none}.admin-trigger:hover{border:0;opacity:.9}
-a.tile{display:flex;gap:16px;align-items:center}.tico{width:64px;height:64px;border-radius:14px;flex:none}
-main{flex:1;max-width:880px;margin:0 auto;width:100%;padding:18px 20px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-content:start}
-a.tile,div.tile{text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-a.tile:hover{border-color:var(--ac)}a.tile h2{margin:0 0 6px;font-size:21px}a.tile p{margin:0;color:var(--mut);font-size:14px}
-footer{max-width:880px;margin:0 auto;width:100%;padding:14px 20px 26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:13px}
-button{background:none;border:1px solid var(--line);color:var(--tx);border-radius:6px;padding:10px 14px;cursor:pointer}button:hover{border-color:var(--ac)}
-.license-card{grid-column:1/-1}.license-form{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.license-form input{flex:1;min-width:220px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:6px;padding:10px 12px;font:inherit}.license-form button{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:650}.license-status{min-height:1.5em;margin-top:10px;color:var(--mut);font-size:14px}.license-status[data-state="ok"]{color:#32b875}.license-status[data-state="error"]{color:#e76f75}
-.about{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);margin-top:8px}.about-icon{width:52px;height:52px;object-fit:cover;border-radius:12px;flex:none}.about-details{display:flex;gap:4px 18px;align-items:baseline;flex-wrap:wrap}.about strong{color:var(--tx)}.about a{color:var(--mut)}.about p{margin:4px 0}
-.install-row{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:13px}.install-row button{background:var(--card)}
+:root{--bg1:#0a1a33;--bg2:#0b1630;--bg3:#150f33;--card:rgba(16,30,52,.72);--card-solid:#10203a;--line:rgba(148,178,214,.22);--tx:#eaf1f9;--mut:#9fb3c9;--ac:#4aa3ff;--ac2:#1d6fd6;--gold:#fbbf24;--grid:rgba(120,165,220,.09);--glow1:rgba(59,130,246,.30);--glow2:rgba(251,191,36,.12);--field:rgba(6,14,28,.55);--shadow:0 10px 30px rgba(2,8,20,.35)}
+@media (prefers-color-scheme:light){:root{--bg1:#eef3f9;--bg2:#e8eff7;--bg3:#e3e8f6;--card:rgba(255,255,255,.82);--card-solid:#fff;--line:rgba(30,64,110,.16);--tx:#13233a;--mut:#546a82;--ac:#0b64c9;--ac2:#0a56ad;--gold:#b7791f;--grid:rgba(30,80,150,.07);--glow1:rgba(59,130,246,.16);--glow2:rgba(251,191,36,.18);--field:#fff;--shadow:0 8px 24px rgba(20,50,90,.10)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;color:var(--tx);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,var(--bg1) 0%,var(--bg2) 55%,var(--bg3) 100%);position:relative;overflow-x:hidden}
+/* blueprint backdrop: engineering grid + two soft light sources, fixed so it never scrolls */
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(900px 520px at 0% 0%,var(--glow1),transparent 62%),radial-gradient(760px 480px at 100% 8%,var(--glow2),transparent 60%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.35) 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.35) 70%,transparent 100%)}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+header.wrap{display:flex;align-items:center;gap:18px;padding-top:calc(34px + env(safe-area-inset-top));padding-bottom:10px}
+.admin-trigger{width:76px;height:76px;padding:0;border:0;background:transparent;line-height:0;flex:none;cursor:pointer;border-radius:18px}
+.hico{width:76px;height:76px;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+h1{margin:0;font-size:clamp(26px,4.6vw,38px);line-height:1.1;font-weight:700;letter-spacing:-.4px}
+.sub{margin:8px 0 0;color:var(--mut);font-size:clamp(14px,2.2vw,16px);max-width:60ch}
+main.wrap{flex:1;padding-top:20px;padding-bottom:24px;display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:var(--shadow)}
+.panel h2{margin:0 0 6px;font-size:20px;font-weight:650;letter-spacing:-.1px}
+.panel p{margin:0;color:var(--mut);font-size:14.5px}
+.license-card{grid-column:1/-1;border-left:4px solid var(--gold)}
+.license-form{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.license-form input{flex:1;min-width:220px;min-height:46px;background:var(--field);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font:inherit;font-size:16px}
+.license-form input:focus{outline:2px solid var(--ac);outline-offset:1px;border-color:var(--ac)}
+button{font:inherit}
+.license-form button{min-height:46px;padding:10px 22px;background:linear-gradient(180deg,var(--ac),var(--ac2));border:0;color:#fff;font-weight:650;border-radius:10px;cursor:pointer}
+.license-form button:hover{filter:brightness(1.08)}.license-form button:disabled{opacity:.6;cursor:wait}
+.license-status{min-height:1.5em;margin-top:10px;color:var(--mut);font-size:14px}
+.license-status[data-state="ok"]{color:#2fbf7a}.license-status[data-state="error"]{color:#f0707a}
+.install-row{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:13px;margin-top:-6px}
+.install-row button{background:var(--card-solid);border:1px solid var(--line);color:var(--tx);border-radius:10px;padding:10px 14px;cursor:pointer}
+a.tile{display:flex;gap:18px;align-items:center;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+a.tile:hover{border-color:var(--ac);transform:translateY(-2px)}
+a.tile:focus-visible,.contact a:focus-visible,.admin-trigger:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.tico{width:72px;height:72px;border-radius:16px;flex:none;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+a.tile h2{font-size:22px}
+a.tile .go{display:inline-block;margin-top:10px;color:var(--ac);font-weight:600;font-size:14px}
+/* About me */
+.about{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0,1fr);gap:24px;align-items:center}
+.avatar{width:132px;height:132px;border-radius:50%;overflow:hidden;border:3px solid var(--line);box-shadow:0 0 0 5px rgba(74,163,255,.12),0 8px 22px rgba(0,0,0,.3);background:#14123a;position:relative}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.about h2{font-size:22px;margin-bottom:2px}
+.role{margin:0 0 10px;color:var(--gold);font-weight:600;font-size:14.5px}
+.about .bio{color:var(--tx);opacity:.92;font-size:15px;max-width:62ch}
+.contact{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.contact a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;color:var(--tx);text-decoration:none;font-size:14.5px;font-weight:600;background:var(--field)}
+.contact a:hover{border-color:var(--ac)}.contact svg{width:18px;height:18px;flex:none;fill:currentColor}
+footer.wrap{padding-top:6px;padding-bottom:calc(22px + env(safe-area-inset-bottom));color:var(--mut);font-size:12.5px}
+@media (max-width:720px){
+  main.wrap{grid-template-columns:1fr;gap:14px}
+  header.wrap{gap:14px;padding-top:calc(24px + env(safe-area-inset-top))}
+  .hico,.admin-trigger{width:60px;height:60px}.hico{border-radius:15px}
+  .panel{padding:18px;border-radius:14px}
+  .tico{width:60px;height:60px}
+  .about{grid-template-columns:1fr;justify-items:center;text-align:center;gap:16px}
+  .about .bio{margin-left:auto;margin-right:auto}
+  .contact{justify-content:center}.contact a{flex:1 1 210px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){a.tile{transition:none}a.tile:hover{transform:none}}
 </style></head><body>
-<header><button class="admin-trigger" id="suiteAdminTrigger" type="button" aria-label="GRoD Suite" title="GRoD Suite"><img class="hico" src="newIcon/GRoD_Suite.jpeg" alt=""></button><div><h1>GRoD Suite</h1><p>Online edition. Internet connection and a valid license are required to run calculations.</p></div></header>
-<main>
-  <section class="tile license-card" aria-labelledby="licenseTitle"><h2 id="licenseTitle">Activate your apps</h2><p>Enter your license key once here to enable calculations in both GRoD and GSDyno on this browser.</p><form class="license-form" id="licenseForm"><input id="licenseKey" type="password" autocomplete="off" placeholder="Enter your license key" aria-label="License key" required><button type="submit">Activate apps</button></form><div class="license-status" id="licenseStatus" role="status" aria-live="polite"></div></section>
+<header class="wrap"><button class="admin-trigger" id="suiteAdminTrigger" type="button" aria-label="GRoD Suite" title="GRoD Suite"><img class="hico" src="newIcon/GRoD_Suite.jpeg" alt=""></button><div><h1>GRoD Suite</h1><p class="sub">Sucker-rod engineering tools for design, diagnostics and gearbox balance. Online edition: an internet connection and a valid license are required to run calculations.</p></div></header>
+<main class="wrap">
+  <section class="panel license-card" aria-labelledby="licenseTitle"><h2 id="licenseTitle">Activate your apps</h2><p>Enter your license key once to enable calculations in both GRoD and GSDyno on this browser.</p><form class="license-form" id="licenseForm"><input id="licenseKey" type="password" autocomplete="off" placeholder="Enter your license key" aria-label="License key" required><button type="submit">Activate apps</button></form><div class="license-status" id="licenseStatus" role="status" aria-live="polite"></div></section>
   <div class="install-row"><button type="button" id="installAppBtn" hidden>Install GRoD Suite</button><span id="installHint">On iPhone or iPad, use Share → Add to Home Screen. On desktop, use your browser’s Install app option.</span></div>
-  <a class="tile" href="grod/"><img class="tico" src="newIcon/GRoD.png" alt=""><div><h2>GRoD</h2><p>Sucker-rod design and simulation: wave equation, API RP 11L, rod loading, gearbox torque, counterbalance, reports.</p></div></a>
-  <a class="tile" href="gsdyno/"><img class="tico" src="newIcon/GSDyno.jpeg" alt=""><div><h2>GSDyno</h2><p>Diagnose &amp; Balance: dynamometer card analysis, downhole diagnostics and gearbox balance.</p></div></a>
+  <a class="panel tile" href="grod/"><img class="tico" src="newIcon/GRoD.png" alt=""><div><h2>GRoD</h2><p>Sucker-rod design and simulation: wave equation, API RP 11L, rod loading, gearbox torque, counterbalance and printable reports.</p><span class="go">Open GRoD</span></div></a>
+  <a class="panel tile" href="gsdyno/"><img class="tico" src="newIcon/GSDyno.jpeg" alt=""><div><h2>GSDyno</h2><p>Diagnose and balance: dynamometer card analysis, downhole diagnostics and gearbox counterbalance.</p><span class="go">Open GSDyno</span></div></a>
+  <section class="panel about" aria-labelledby="aboutTitle">
+    <div class="avatar"><img src="newIcon/about-avatar.svg" alt="" aria-hidden="true"><img src="newIcon/gamal.jpg" alt="Gamal Salama" onerror="this.remove()"></div>
+    <div>
+      <h2 id="aboutTitle">Gamal Salama</h2>
+      <p class="role">Petroleum engineer · Sucker-rod pumping</p>
+      <p class="bio">I design GRoD Suite for engineers who work with beam-pump wells in the field and in the office. It brings rod design, dynamometer diagnostics and gearbox balance into one set of tools that run on a phone or a PC. Questions, feedback and license requests are welcome.</p>
+      <div class="contact">
+        <a href="mailto:Gamal.Salama86@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.6 7H4v.6l8 5.6 8-5.6V7h-.6L12 12.2z"/></svg>Gamal.Salama86@gmail.com</a>
+        <a href="https://wa.me/201289630938" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9 0-1.3.7-2 .9-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>WhatsApp +20 128 963 0938</a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="about"><img class="about-icon" src="newIcon/pwa-icon-192.png" alt="GRoD Suite icon"><div class="about-details"><strong>About me</strong><p>Developed By; Gamal Salama</p><p><a href="mailto:Gamal.Salama86@gmail.com">Gamal.Salama86@gmail.com</a></p><p>WhatsApp; <a href="https://wa.me/201289630938">201289630938</a></p></div></footer>
+<footer class="wrap">© GRoD Suite · Developed by Gamal Salama</footer>
 <script src="js/cloudflare-config.js"></script>
 <script>
 (function(){
