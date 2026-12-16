@@ -1,4 +1,4 @@
-const CACHE_NAME = 'grod-suite-shell-v1';
+const CACHE_NAME = 'grod-suite-shell-v2';
 const APP_SHELL = [
   './', './index.html', './manifest.json',
   './js/cloudflare-config.js', './js/pwa.js',

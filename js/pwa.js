@@ -1,4 +1,18 @@
 (function () {
+  const adminTrigger = document.getElementById('suiteAdminTrigger');
+  if (adminTrigger) {
+    let taps = 0, resetTimer;
+    adminTrigger.addEventListener('click', () => {
+      taps += 1;
+      clearTimeout(resetTimer);
+      if (taps >= 5) {
+        window.location.assign('https://grod-suite-api.gamal-salama86.workers.dev/admin');
+      } else {
+        resetTimer = setTimeout(() => { taps = 0; }, 3000);
+      }
+    });
+  }
+
   const button = document.getElementById('installAppBtn');
   if (!button) return;
   let installPrompt;
