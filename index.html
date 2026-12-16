@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GRoD Suite</title>
+<link rel="icon" href="newIcon/GRod_Suite.ico"><link rel="apple-touch-icon" href="newIcon/GRoD_Suite.jpeg">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="GRoD Suite"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0d141c">
+<style>
+:root{--bg:#0d141c;--card:#14202c;--line:#26384b;--tx:#e6edf3;--mut:#93a6ba;--ac:#3b9cff}
+@media (prefers-color-scheme:light){:root{--bg:#f2f5f8;--card:#fff;--line:#d3dde8;--tx:#14202c;--mut:#5b6e82;--ac:#0b6bd3}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:14px;padding:28px 20px 6px;max-width:880px;margin:0 auto;width:100%}h1{margin:0;font-size:28px;letter-spacing:.2px}
+header p{margin:6px 0 0;color:var(--mut)}
+.hico{width:56px;height:56px;border-radius:13px;flex:none}
+a.tile{display:flex;gap:16px;align-items:center}.tico{width:64px;height:64px;border-radius:14px;flex:none}
+main{flex:1;max-width:880px;margin:0 auto;width:100%;padding:18px 20px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-content:start}
+a.tile,div.tile{text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+a.tile:hover{border-color:var(--ac)}a.tile h2{margin:0 0 6px;font-size:21px}a.tile p{margin:0;color:var(--mut);font-size:14px}
+footer{max-width:880px;margin:0 auto;width:100%;padding:14px 20px 26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:13px}
+button{background:none;border:1px solid var(--line);color:var(--mut);border-radius:6px;padding:5px 10px;cursor:pointer}
+</style></head><body>
+<header><img class="hico" src="newIcon/GRoD_Suite.jpeg" alt="GRoD Suite"><div><h1>GRoD Suite</h1><p>Online edition. Internet connection and a valid license are required to run calculations.</p></div></header>
+<main>
+  <a class="tile" href="grod/"><img class="tico" src="newIcon/GRoD.png" alt=""><div><h2>GRoD</h2><p>Sucker-rod design and simulation: wave equation, API RP 11L, rod loading, gearbox torque, counterbalance, reports.</p></div></a>
+  <a class="tile" href="gsdyno/"><img class="tico" src="newIcon/GSDyno.jpeg" alt=""><div><h2>GSDyno</h2><p>Diagnose &amp; Balance: dynamometer card analysis, downhole diagnostics and gearbox balance.</p></div></a>
+</main>
+<footer><span>Licensed access &middot; calculations run through the protected service</span></footer>
+</body>
+</html>
