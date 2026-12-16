@@ -1787,7 +1787,6 @@
   window.addEventListener('DOMContentLoaded', () => {
     initEvents();
     initSuiteExtensions();
-    $('btnLicense')?.addEventListener('click', () => Remote.openLicense());
     // Nothing is calculated until a valid license is active.
     Remote.start(() => {
       window.GSDyno.GBDatabase.initDatabases(() => {

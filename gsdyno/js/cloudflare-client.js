@@ -27,9 +27,7 @@
   async function ensureLicense() {
     let key = getKey();
     if (!key) {
-      key = root.prompt('Enter your GRoD Suite license key:') || '';
-      if (!key) throw new RemoteError('license_required', licenseMessage('license_required'), 401);
-      await activate(key);
+      throw new RemoteError('license_required', 'Return to the Suite home page and activate a license to run calculations.', 401);
     }
     return key;
   }
@@ -55,12 +53,6 @@
     RemoteError,
     start(callback) { try { callback(); } catch (error) { if (root.alert) root.alert(error.message); } },
     async activate(value) { return activate(value); },
-    openLicense() {
-      const key = root.prompt('Enter your GRoD Suite license key:', getKey());
-      if (key === null) return;
-      activate(key).then((data) => root.alert(`License active until ${new Date(data.expiresAt * 1000).toLocaleDateString()}.`))
-        .catch((error) => root.alert(error.message));
-    },
     signOut() { try { root.localStorage.removeItem(KEY_NAME); } catch (_) {} },
     catalog: () => call('catalog', {}),
     diagnose: (well) => call('diagnose', { well }),

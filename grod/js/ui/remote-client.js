@@ -16,7 +16,7 @@
     const data = await response.json().catch(() => ({}));
     if (!response.ok) {
       const messages = {
-        license_required: 'A license key is required to run calculations.',
+        license_required: 'Return to the Suite home page and activate a license to run calculations.',
         invalid_license: 'This license key is invalid.',
         license_expired: 'This license has expired. Contact the app owner for a renewal.',
         calculation_failed: data.message || 'The calculation failed. Check the inputs.'
@@ -39,9 +39,7 @@
   async function requireKey() {
     let license = key();
     if (!license) {
-      license = root.prompt('Enter your GRoD Suite license key:') || '';
-      if (!license) throw new Error('A license key is required to run calculations.');
-      await activate(license);
+      throw new Error('Return to the Suite home page and activate a license to run calculations.');
     }
     return license;
   }
@@ -64,7 +62,11 @@
     root.GRoD.api = {
       call,
       debounced(name, args, ms) { return new Promise((resolve, reject) => { clearTimeout(pending[name]); pending[name] = setTimeout(() => call(name, args).then(resolve, reject), ms); }); },
-      ensureRun: async () => activate(key() || root.prompt('Enter your GRoD Suite license key:')),
+      ensureRun: async () => {
+        const license = key();
+        if (!license) throw new Error('Return to the Suite home page and activate a license to run calculations.');
+        return activate(license);
+      },
       invalidateRun() {}
     };
   }
@@ -72,10 +74,5 @@
     const data = await request('/api/grod/bootstrap');
     Object.assign(root.GRoD = root.GRoD || {}, data);
   }
-  root.GRoDRemote = { bootstrap, call, activate, attachFunctions, activatePrompt() {
-    const value = root.prompt('Enter your GRoD Suite license key:', key());
-    if (value === null) return;
-    activate(value).then((x) => root.alert('License active until ' + new Date(x.expiresAt * 1000).toLocaleDateString() + '.'))
-      .catch((e) => root.alert(e.message));
-  }, signOut() { try { root.localStorage.removeItem(KEY_NAME); } catch (_) {} } };
+  root.GRoDRemote = { bootstrap, call, activate, attachFunctions, signOut() { try { root.localStorage.removeItem(KEY_NAME); } catch (_) {} } };
 })(window);
