@@ -1,7 +1,7 @@
-const CACHE_NAME = 'grod-suite-shell-v3';
+const CACHE_NAME = 'grod-suite-shell-v4';
 const APP_SHELL = [
   './', './index.html', './manifest.json',
-  './js/cloudflare-config.js', './js/pwa.js',
+  './js/cloudflare-config.js', './js/shared-database.js', './js/pwa.js',
   './js/suite-brand.js', './newIcon/pwa-icon-192.png', './newIcon/pwa-icon-512.png', './newIcon/pwa-icon-maskable-512.png',
   './newIcon/GRoD_Suite.jpeg', './newIcon/about-avatar.svg', './newIcon/GRoD.png', './newIcon/GSDyno.jpeg',
   './grod/', './grod/index.html', './grod/css/style.css', './grod/js/public-loader.js',
