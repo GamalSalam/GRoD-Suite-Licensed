@@ -1,0 +1,12 @@
+{
+  "columns": [
+    "CID",
+    "CrankID",
+    "ManufactureID",
+    "CrankDescription",
+    "CrankMoment",
+    "CrankScale",
+    "MeasurementType"
+  ],
+  "records": []
+}

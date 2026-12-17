@@ -1,0 +1,2524 @@
+{
+  "columns": [
+    "CID",
+    "CrankID",
+    "ManufactureID",
+    "CrankDescription",
+    "CrankMoment",
+    "CrankScale",
+    "MeasurementType"
+  ],
+  "records": [
+    {
+      "CID": "1",
+      "CrankID": "C-42",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "45900",
+      "CrankScale": "2",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "2",
+      "CrankID": "C-48",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "51810",
+      "CrankScale": "3.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "3",
+      "CrankID": "C-49",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "31020",
+      "CrankScale": "3.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "4",
+      "CrankID": "C-54",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "81780",
+      "CrankScale": "3.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "5",
+      "CrankID": "C-64",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "84750",
+      "CrankScale": "3.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "6",
+      "CrankID": "C-65",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "47790",
+      "CrankScale": "3.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "7",
+      "CrankID": "C-74",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "132570",
+      "CrankScale": "4",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "8",
+      "CrankID": "C-75",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "45930",
+      "CrankScale": "3.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "9",
+      "CrankID": "C-100",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "329220",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "10",
+      "CrankID": "C-120",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "505520",
+      "CrankScale": "8",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "11",
+      "CrankID": "CO-36",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "34810",
+      "CrankScale": "2.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "12",
+      "CrankID": "K-76-36",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "174240",
+      "CrankScale": "3.75",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "13",
+      "CrankID": "K-76-320",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "182700",
+      "CrankScale": "3.75",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "14",
+      "CrankID": "K-99-43",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "405060",
+      "CrankScale": "5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "15",
+      "CrankID": "K-117-53",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "551200",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "16",
+      "CrankID": "KA-117-53",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "551200",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "17",
+      "CrankID": "KB-99-43",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "405060",
+      "CrankScale": "5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "18",
+      "CrankID": "KB-117-53",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "551200",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "19",
+      "CrankID": "KL-76-36",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "72900",
+      "CrankScale": "3.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "20",
+      "CrankID": "KL-99-43",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "251380",
+      "CrankScale": "5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "21",
+      "CrankID": "KLB-99-43",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "251380",
+      "CrankScale": "5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "22",
+      "CrankID": "KLB-117-53",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "397500",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "23",
+      "CrankID": "TF-85",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "164400",
+      "CrankScale": "4.5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "24",
+      "CrankID": "TF-86",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "210330",
+      "CrankScale": "5.5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "25",
+      "CrankID": "TF-99",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "170020",
+      "CrankScale": "5.5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "26",
+      "CrankID": "TF-99H",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "325540",
+      "CrankScale": "5.5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "27",
+      "CrankID": "TF-99J",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "301860",
+      "CrankScale": "4.5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "28",
+      "CrankID": "TF-119",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "301180",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "29",
+      "CrankID": "TF-119H",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "419400",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "30",
+      "CrankID": "TF-119J",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "386200",
+      "CrankScale": "5",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "31",
+      "CrankID": "TF-143",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "462000",
+      "CrankScale": "9",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "32",
+      "CrankID": "TF-143H",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "584000",
+      "CrankScale": "9",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "33",
+      "CrankID": "TF-143J",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "",
+      "CrankMoment": "562800",
+      "CrankScale": "6",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "34",
+      "CrankID": "P14-117-49",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "crank scale = 6.25 inch",
+      "CrankMoment": "506640",
+      "CrankScale": "6.25",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "35",
+      "CrankID": "P9-117-49 A",
+      "ManufactureID": "AMERICAN",
+      "CrankDescription": "crank scale = 4 inch",
+      "CrankMoment": "471440",
+      "CrankScale": "4",
+      "MeasurementType": "SCALE"
+    },
+    {
+      "CID": "101",
+      "CrankID": "A55L",
+      "ManufactureID": "AMPSCOT",
+      "CrankDescription": "",
+      "CrankMoment": "60000",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "102",
+      "CrankID": "A55",
+      "ManufactureID": "AMPSCOT",
+      "CrankDescription": "",
+      "CrankMoment": "76800",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "103",
+      "CrankID": "A80L",
+      "ManufactureID": "AMPSCOT",
+      "CrankDescription": "",
+      "CrankMoment": "109590",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "104",
+      "CrankID": "A80",
+      "ManufactureID": "AMPSCOT",
+      "CrankDescription": "",
+      "CrankMoment": "159100",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "105",
+      "CrankID": "A100",
+      "ManufactureID": "AMPSCOT",
+      "CrankDescription": "",
+      "CrankMoment": "235000",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "106",
+      "CrankID": "A120",
+      "ManufactureID": "AMPSCOT",
+      "CrankDescription": "",
+      "CrankMoment": "481700",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "107",
+      "CrankID": "A118",
+      "ManufactureID": "AMPSCOT",
+      "CrankDescription": "",
+      "CrankMoment": "511000",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "201",
+      "CrankID": "Darco Crank #1",
+      "ManufactureID": "DARCO",
+      "CrankDescription": "Unit: 912-365-192, 912-365-168, 912-305-168, 640-365-168, 640-305-168, 456-305-168",
+      "CrankMoment": "541310",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "202",
+      "CrankID": "Darco Crank #2",
+      "ManufactureID": "DARCO",
+      "CrankDescription": "Unit: 912-427-144, 912-365-144, 640-365-144, 640-305-144, 640-256-144, 456-305-144, 456-256-144, 456",
+      "CrankMoment": "452128",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "203",
+      "CrankID": "Darco Crank #3",
+      "ManufactureID": "DARCO",
+      "CrankDescription": "Unit: 640-305-120, 456-305-120, 456-256-120, 456-213-120, 456-256-100, 320-256-120, 320-213-120, 320",
+      "CrankMoment": "301455",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "204",
+      "CrankID": "Darco Crank #4",
+      "ManufactureID": "DARCO",
+      "CrankDescription": "Unit: 320-246-86, 228-185-144, 228-213-100, 228-246-86",
+      "CrankMoment": "159885",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "205",
+      "CrankID": "Darco Crank #5",
+      "ManufactureID": "DARCO",
+      "CrankDescription": "Unit: 320-213-86, 320-246-74, 228-173-100, 228-213-86, 228-200-74, 228-173-74, 160-173-100, 160-173-",
+      "CrankMoment": "149787",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "206",
+      "CrankID": "Darco Crank #6",
+      "ManufactureID": "DARCO",
+      "CrankDescription": "Unit: 160-173-74, 160-143-74, 114-119-86, 114-143-74, 114-173-64, 114-143-64",
+      "CrankMoment": "92259",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "301",
+      "CrankID": "CH112556",
+      "ManufactureID": "LUFKIN CHURCHILL CONVENTIONAL (CHURCHILL)",
+      "CrankDescription": "Unit: 456-305-168",
+      "CrankMoment": "309274",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "302",
+      "CrankID": "CH112556/110844",
+      "ManufactureID": "LUFKIN CHURCHILL CONVENTIONAL (CHURCHILL)",
+      "CrankDescription": "Unit: 456-365-144, 456-305-144, 456-365-120, 320-256-144, 320-119-144, 320-256-120, 320-305-100, 320",
+      "CrankMoment": "305256",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "303",
+      "CrankID": "CH11084/110908",
+      "ManufactureID": "LUFKIN CHURCHILL CONVENTIONAL (CHURCHILL)",
+      "CrankDescription": "Unit: 228-213-120, 228-173-100, 228-246-86, 228-213-86, 228-200-74, 160-173-120, 160-143-120",
+      "CrankMoment": "302960",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "304",
+      "CrankID": "CH12576/110900",
+      "ManufactureID": "LUFKIN CHURCHILL CONVENTIONAL (CHURCHILL)",
+      "CrankDescription": "Unit: 320-213-86, 160-173-100, 160-173-86, 160-200-74, 160-143-74, 160-173-64",
+      "CrankMoment": "151482",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "305",
+      "CrankID": "CH110284/116616",
+      "ManufactureID": "LUFKIN CHURCHILL CONVENTIONAL (CHURCHILL)",
+      "CrankDescription": "Unit: 160-119-100, 114-119-100, 114-119-86, 114-119-74, 114-119-64",
+      "CrankMoment": "149002",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "306",
+      "CrankID": "CH10295/112965",
+      "ManufactureID": "LUFKIN CHURCHILL CONVENTIONAL (CHURCHILL)",
+      "CrankDescription": "Unit: 114-133-54, 80-119-64, 80-133-54, 80-133-48, 80-109-48, 57-76-54, 57-109-48, 57-89-42",
+      "CrankMoment": "53864",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "401",
+      "CrankID": "54 in. crank",
+      "ManufactureID": "BAKER TORQMASTER",
+      "CrankDescription": "Unit: All 57-80 gearboxes",
+      "CrankMoment": "47693",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "402",
+      "CrankID": "68 in. crank",
+      "ManufactureID": "BAKER TORQMASTER",
+      "CrankDescription": "Unit: All 114 gearboxes, all 160 gearboxes except 160-200-74, 160-174-86, 160-213-86, 160-173-100",
+      "CrankMoment": "88788",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "403",
+      "CrankID": "78 in. crank",
+      "ManufactureID": "BAKER TORQMASTER",
+      "CrankDescription": "Unit: 160-200-74, 160-174-86, 160-213-86, 160-173-100, 320-213-86, all 228 gearboxes except 228-246-",
+      "CrankMoment": "170275",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "404",
+      "CrankID": "95 in. crank",
+      "ManufactureID": "BAKER TORQMASTER",
+      "CrankDescription": "Unit: 228-246-86, all 320 gearboxes (with 144, 120, and 100 in. stroke), all 456 gearboxes",
+      "CrankMoment": "263409",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "405",
+      "CrankID": "110 in. crank",
+      "ManufactureID": "BAKER TORQMASTER",
+      "CrankDescription": "Unit: All 640 and 912 gearboxes, all 168 and 192 in. stroke",
+      "CrankMoment": "521778",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "501",
+      "CrankID": "216130M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "396500",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "502",
+      "CrankID": "216130MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "874000",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "503",
+      "CrankID": "192130M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "351700",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "504",
+      "CrankID": "192130MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "905690",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "505",
+      "CrankID": "168108M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "178650",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "506",
+      "CrankID": "168108MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "439870",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "507",
+      "CrankID": "144108M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "231100",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "508",
+      "CrankID": "144108MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "489585",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "509",
+      "CrankID": "120108M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "264775",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "510",
+      "CrankID": "120108MR",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "348625",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "511",
+      "CrankID": "120108MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "522095",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "512",
+      "CrankID": "100108M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "289000",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "513",
+      "CrankID": "100108MR",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "380230",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "514",
+      "CrankID": "100108MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "553655",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "515",
+      "CrankID": "8686M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "146050",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "516",
+      "CrankID": "8686MR",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "186160",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "517",
+      "CrankID": "8686MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "329150",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "518",
+      "CrankID": "7486M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "148080",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "519",
+      "CrankID": "7486MR",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "189160",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "520",
+      "CrankID": "7486MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "331970",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "521",
+      "CrankID": "8662M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "72115",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "522",
+      "CrankID": "8662MR",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "113220",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "523",
+      "CrankID": "8662MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "166385",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "524",
+      "CrankID": "7462M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "77635",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "525",
+      "CrankID": "7462MR",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "119455",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "526",
+      "CrankID": "7462MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "172635",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "527",
+      "CrankID": "6462M",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "76575",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "528",
+      "CrankID": "6462MR",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "121795",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "529",
+      "CrankID": "6462MRO",
+      "ManufactureID": "LUFKIN MARKII",
+      "CrankDescription": "",
+      "CrankMoment": "174960",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "801",
+      "CrankID": "94100R",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "310605",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "802",
+      "CrankID": "94100ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "300637",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "803",
+      "CrankID": "82100R",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "313571",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "804",
+      "CrankID": "8292R",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "229810",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "805",
+      "CrankID": "8482ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "167584",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "806",
+      "CrankID": "7466ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "89227",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "807",
+      "CrankID": "7466R",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "89227",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "808",
+      "CrankID": "6466ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "89227",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "809",
+      "CrankID": "7460ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "68491",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "810",
+      "CrankID": "6460",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "78549",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "811",
+      "CrankID": "6460ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "68491",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "812",
+      "CrankID": "5452RO",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "62125",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "813",
+      "CrankID": "5452ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "40884",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "814",
+      "CrankID": "5452R",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "40884",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "815",
+      "CrankID": "4846ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "33306",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "816",
+      "CrankID": "4246CR",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "32135",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "817",
+      "CrankID": "4242C",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "30030",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "818",
+      "CrankID": "3636",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "23310",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "819",
+      "CrankID": "94110B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "463275",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "820",
+      "CrankID": "8495B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "324675",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "821",
+      "CrankID": "7478B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "183117",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "822",
+      "CrankID": "7468B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "130484",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "823",
+      "CrankID": "6468B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "130484",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "824",
+      "CrankID": "5456B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "70303",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "825",
+      "CrankID": "4850B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "66490",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "826",
+      "CrankID": "4246B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "43242",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "827",
+      "CrankID": "3644B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "30888",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "828",
+      "CrankID": "2436B",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "18318",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "829",
+      "CrankID": "94110CA/106110CA",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "470810",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "830",
+      "CrankID": "8495C",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "324456",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "831",
+      "CrankID": "7478C",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "185640",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "832",
+      "CrankID": "7468C",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "134370",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "833",
+      "CrankID": "6468C",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "134370",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "834",
+      "CrankID": "5456C",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "70490",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1001",
+      "CrankID": "94110B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "463275",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1002",
+      "CrankID": "8495B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "324675",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1003",
+      "CrankID": "7478B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "183117",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1004",
+      "CrankID": "7468B/6468B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "130484",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1005",
+      "CrankID": "5456B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "70303",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1006",
+      "CrankID": "4850B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "66490",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1007",
+      "CrankID": "4246B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "43242",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1008",
+      "CrankID": "3644B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "30888",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1009",
+      "CrankID": "2436B",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "18318",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1010",
+      "CrankID": "94110BX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "327265",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1011",
+      "CrankID": "94100ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "300637",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1012",
+      "CrankID": "8482ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "167584",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1013",
+      "CrankID": "8478R",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "153640",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1014",
+      "CrankID": "7466ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "89226",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1015",
+      "CrankID": "6460ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "68490",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1016",
+      "CrankID": "5452ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "40884",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1017",
+      "CrankID": "4846ROX",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "33306",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1018",
+      "CrankID": "3644BX",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "17971",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1019",
+      "CrankID": "LP8664",
+      "ManufactureID": "LUFKIN LOW PROFILE",
+      "CrankDescription": "",
+      "CrankMoment": "172800",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1020",
+      "CrankID": "LP6456",
+      "ManufactureID": "LUFKIN LOW PROFILE",
+      "CrankDescription": "",
+      "CrankMoment": "93713",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1021",
+      "CrankID": "LP5450",
+      "ManufactureID": "LUFKIN LOW PROFILE",
+      "CrankDescription": "",
+      "CrankMoment": "63960",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1022",
+      "CrankID": "8492RX",
+      "ManufactureID": "LUFKIN ROAD RUNNER",
+      "CrankDescription": "",
+      "CrankMoment": "362810",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1023",
+      "CrankID": "90110RMA",
+      "ManufactureID": "LUFKIN REVERSE MARK",
+      "CrankDescription": "",
+      "CrankMoment": "549085",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1024",
+      "CrankID": "7895RM",
+      "ManufactureID": "LUFKIN REVERSE MARK",
+      "CrankDescription": "",
+      "CrankMoment": "401760",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1025",
+      "CrankID": "7078RM",
+      "ManufactureID": "LUFKIN REVERSE MARK",
+      "CrankDescription": "",
+      "CrankMoment": "203345",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1026",
+      "CrankID": "5268RM",
+      "ManufactureID": "LUFKIN REVERSE MARK",
+      "CrankDescription": "",
+      "CrankMoment": "146985",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1027",
+      "CrankID": "106110C",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "470810",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1028",
+      "CrankID": "94110C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "470810",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1029",
+      "CrankID": "8495C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "324456",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1030",
+      "CrankID": "7478C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "185640",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1031",
+      "CrankID": "7468C/6468C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "134370",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1032",
+      "CrankID": "5456C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "70490",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1033",
+      "CrankID": "4850C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "66490",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1034",
+      "CrankID": "4246C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "43242",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1035",
+      "CrankID": "3644C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "30888",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1036",
+      "CrankID": "2436C",
+      "ManufactureID": "LUFKIN CONVENTIONAL2",
+      "CrankDescription": "",
+      "CrankMoment": "18318",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1038",
+      "CrankID": "144110CA",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "470810",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1039",
+      "CrankID": "120110CA",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "470810",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1040",
+      "CrankID": "114-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "65124",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1041",
+      "CrankID": "160-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "76982.4",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1042",
+      "CrankID": "228F-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "74368.8",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1043",
+      "CrankID": "228E-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "116253.6",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1044",
+      "CrankID": "228-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "223605.8",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1045",
+      "CrankID": "320B-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "297415.6",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1046",
+      "CrankID": "320C-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "308838.4",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1047",
+      "CrankID": "456-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "414814.4",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1050",
+      "CrankID": "640-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "411084.8",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1052",
+      "CrankID": "912-13-01",
+      "ManufactureID": "Sentry ZDPE",
+      "CrankDescription": "",
+      "CrankMoment": "472264",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1053",
+      "CrankID": "AQB20.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "27208",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1054",
+      "CrankID": "AQB21.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "34937",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1055",
+      "CrankID": "AQB31.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "115634",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1056",
+      "CrankID": "AQB34.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "78644.8",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1057",
+      "CrankID": "AQB34B.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "99842.4",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1058",
+      "CrankID": "AQB40.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "133597.2",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1059",
+      "CrankID": "AQB55.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "254084.4",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1060",
+      "CrankID": "AQB56.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "185744",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1061",
+      "CrankID": "AQB57.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "212271",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1062",
+      "CrankID": "AQB65.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "252525.6",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1063",
+      "CrankID": "AQB70.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "440028",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1064",
+      "CrankID": "AQB71.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "374360.4",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1065",
+      "CrankID": "AQB74.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "292101.8",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1066",
+      "CrankID": "AQB90.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "439620",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1067",
+      "CrankID": "AQB94.001",
+      "ManufactureID": "Sentry ZYZJ",
+      "CrankDescription": "",
+      "CrankMoment": "651596",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1068",
+      "CrankID": "CA32R425",
+      "ManufactureID": "Sentry Freet",
+      "CrankDescription": "",
+      "CrankMoment": "98710",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1069",
+      "CrankID": "CA37R475",
+      "ManufactureID": "Sentry Freet",
+      "CrankDescription": "",
+      "CrankMoment": "157496",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1070",
+      "CrankID": "CA37R175MM",
+      "ManufactureID": "Sentry Freet",
+      "CrankDescription": "",
+      "CrankMoment": "156847",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1071",
+      "CrankID": "CA43R175MM",
+      "ManufactureID": "Sentry Freet",
+      "CrankDescription": "",
+      "CrankMoment": "311290",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1072",
+      "CrankID": "CA48R200MM",
+      "ManufactureID": "Sentry Freet",
+      "CrankDescription": "",
+      "CrankMoment": "408801",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1073",
+      "CrankID": "CYJQB912-03-01",
+      "ManufactureID": "Sentry Freet",
+      "CrankDescription": "",
+      "CrankMoment": "420077",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1074",
+      "CrankID": "CYJQB912-01-01",
+      "ManufactureID": "Sentry Freet",
+      "CrankDescription": "",
+      "CrankMoment": "420077",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1075",
+      "CrankID": "QB1120-D90",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "32097.55",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1076",
+      "CrankID": "QB1270-D90",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "52007.388",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1077",
+      "CrankID": "QB1420-D110",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "70933.842",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1078",
+      "CrankID": "QB1420-D120",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "70933.842",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1079",
+      "CrankID": "QB1420-D90",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "70933.842",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1080",
+      "CrankID": "QB1720-D110",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "134281.826",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1081",
+      "CrankID": "QB1720-D120",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "134281.826",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1082",
+      "CrankID": "QB1720-D155",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "134281.826",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1083",
+      "CrankID": "QB1980-D120",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "226260.606",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1084",
+      "CrankID": "QB1980-D155",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "226260.606",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1085",
+      "CrankID": "QB1980-D175",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "226260.606",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1086",
+      "CrankID": "QB2250-D175",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "277097.239",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1087",
+      "CrankID": "QB2250-D180",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "277097.239",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1088",
+      "CrankID": "QB2520-D175",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "373171.68",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1089",
+      "CrankID": "QB2520-D180",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "373161.68",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1090",
+      "CrankID": "QB2520-D200",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "373161.68",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1091",
+      "CrankID": "QB2790-D200",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "463067.117",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1092",
+      "CrankID": "QB2790-D240",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "463067.117",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1093",
+      "CrankID": "QB2960-D220",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "463067.117",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1094",
+      "CrankID": "QB2960-D240",
+      "ManufactureID": "Sentry DPEG",
+      "CrankDescription": "",
+      "CrankMoment": "612334.222",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1095",
+      "CrankID": "SC292.10.001",
+      "ManufactureID": "Sentry Flexlift",
+      "CrankDescription": "",
+      "CrankMoment": "461709",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1096",
+      "CrankID": "SC303.10.001",
+      "ManufactureID": "Sentry Flexlift",
+      "CrankDescription": "",
+      "CrankMoment": "690597",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1097",
+      "CrankID": "SC304.10.001",
+      "ManufactureID": "Sentry Flexlift",
+      "CrankDescription": "",
+      "CrankMoment": "816207",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1098",
+      "CrankID": "SC305.10.001",
+      "ManufactureID": "Sentry Flexlift",
+      "CrankDescription": "",
+      "CrankMoment": "329268",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1099",
+      "CrankID": "SC310.10.001",
+      "ManufactureID": "Sentry Flexlift",
+      "CrankDescription": "",
+      "CrankMoment": "690597",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1100",
+      "CrankID": "SC339.10.001",
+      "ManufactureID": "Sentry Flexlift",
+      "CrankDescription": "",
+      "CrankMoment": "127190",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1101",
+      "CrankID": "8495CA",
+      "ManufactureID": "LUFKIN CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "324456",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1102",
+      "CrankID": "LPII5448",
+      "ManufactureID": "LUFKIN LOW PROFILE II",
+      "CrankDescription": "",
+      "CrankMoment": "128685",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1103",
+      "CrankID": "LPII6459",
+      "ManufactureID": "LUFKIN LOW PROFILE II",
+      "CrankDescription": "",
+      "CrankMoment": "151289",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1104",
+      "CrankID": "LPII7459",
+      "ManufactureID": "LUFKIN LOW PROFILE II",
+      "CrankDescription": "",
+      "CrankMoment": "151289",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1105",
+      "CrankID": "LPII8672",
+      "ManufactureID": "LUFKIN LOW PROFILE II",
+      "CrankDescription": "",
+      "CrankMoment": "319375",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1108",
+      "CrankID": "640.14.30.01A",
+      "ManufactureID": "SOGIANT",
+      "CrankDescription": "(L)",
+      "CrankMoment": "461029.89",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1109",
+      "CrankID": "640.14.35.01A",
+      "ManufactureID": "SOGIANT",
+      "CrankDescription": "(R)",
+      "CrankMoment": "461029.89",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1110",
+      "CrankID": "C1036",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star Conventional Cranks",
+      "CrankMoment": "46620",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1111",
+      "CrankID": "C1587",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star Conventional Cranks",
+      "CrankMoment": "90459",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1112",
+      "CrankID": "C1940",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star Conventional Cranks",
+      "CrankMoment": "129980",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1113",
+      "CrankID": "C3064",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star Conventional Cranks",
+      "CrankMoment": "261052.8",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1114",
+      "CrankID": "C4045",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star Conventional Cranks",
+      "CrankMoment": "376185",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1115",
+      "CrankID": "C4354",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star Conventional Cranks",
+      "CrankMoment": "431046",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1116",
+      "CrankID": "C4480",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star Conventional Cranks",
+      "CrankMoment": "439936",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1117",
+      "CrankID": "R4090",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star RM straight side cranks",
+      "CrankMoment": "350104",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1118",
+      "CrankID": "R4619",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star RM straight side cranks",
+      "CrankMoment": "392615",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1119",
+      "CrankID": "R5192",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star RM straight side cranks",
+      "CrankMoment": "441320",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1120",
+      "CrankID": "R5976",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star RM straight side cranks",
+      "CrankMoment": "603934.56",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1121",
+      "CrankID": "R6168",
+      "ManufactureID": "Lone Star ALS",
+      "CrankDescription": "Lone Star RM straight side cranks",
+      "CrankMoment": "621734.4",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1122",
+      "CrankID": "A55L",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "30000",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1123",
+      "CrankID": "A80L",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "60300",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1124",
+      "CrankID": "A80",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "75492",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1125",
+      "CrankID": "A100",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "132600",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1126",
+      "CrankID": "A118 Grp4",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "246345",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1127",
+      "CrankID": "A118 Grp5",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "247610",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1128",
+      "CrankID": "A80XL",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "54495",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1129",
+      "CrankID": "A80L2",
+      "ManufactureID": "Weatherford",
+      "CrankDescription": "Weatherford Cranks",
+      "CrankMoment": "64446",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1201",
+      "CrankID": "132125CA",
+      "ManufactureID": "LUFKIN NEW GEN.II",
+      "CrankDescription": "Units: CG-640D-365-168, CG-912D-365-168, CG-912D-365-192, CG-912D-427-168, CG-1280D-427-192, CG-1280D-365-240, CG-1824D-365-240",
+      "CrankMoment": "611886",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1202",
+      "CrankID": "118125RMG",
+      "ManufactureID": "LUFKIN NEW GEN.II",
+      "CrankDescription": "Units: RMG-640D-365-168, RMG-912D-427-168, RMG-912D-427-192",
+      "CrankMoment": "625757",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1210",
+      "CrankID": "GRC110",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C160D-173-100, C160D-200-74",
+      "CrankMoment": "152382",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1211",
+      "CrankID": "GRC120",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C456D-365-120, C456D-305-144, C456D-365-144, C456D-305-168, C640D-365-120, C640D-305-144, C640D-365-144, C640D-427-144, C640D-305-168, C640D-365-168, C912D-365-144, C912D-427-144, C912D-305-168, C912D-365-168",
+      "CrankMoment": "511470",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1212",
+      "CrankID": "GRC120A",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C640D-365-192, C912D-365-192",
+      "CrankMoment": "511470",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1213",
+      "CrankID": "GRC120B",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C912D-427-168",
+      "CrankMoment": "511771",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1214",
+      "CrankID": "GRC120C",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C912D-427-192",
+      "CrankMoment": "511771",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1215",
+      "CrankID": "GRC120D",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C1280D-365-192, C1280D-427-192",
+      "CrankMoment": "511771",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1216",
+      "CrankID": "GRC120E",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C320D-256-144",
+      "CrankMoment": "456265",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1217",
+      "CrankID": "GRC130",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C228D-173-120, C228D-246-86, C228-256-120, C320D-305-100, C320D-256-120, C320D-305-120",
+      "CrankMoment": "295744",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1218",
+      "CrankID": "GRC130A",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C456D-305-120, C640D-305-120",
+      "CrankMoment": "296180",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1219",
+      "CrankID": "GRC140",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C1280D-427-216, C1280D-365-240, C1280D-427-240",
+      "CrankMoment": "706848",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1220",
+      "CrankID": "GRC150R/150L",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: TM456-365-120, TM456-305-144",
+      "CrankMoment": "488235",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1221",
+      "CrankID": "GRC160R/160L",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: TM640D-365-144, TM912D-365-168",
+      "CrankMoment": "653283",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1222",
+      "CrankID": "GRC160AR/160AL",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: TM640D-427-144, TM640D-365-168, TM640D-427-168, TM912D-427-168, TM912D-427-192",
+      "CrankMoment": "662957",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1223",
+      "CrankID": "GRC160BR/160BL",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: TM1280D-427-192",
+      "CrankMoment": "657019",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1224",
+      "CrankID": "GRC170",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C114D-173-64",
+      "CrankMoment": "111164",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1225",
+      "CrankID": "GRC180",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C80D-133-54, C80D-119-64",
+      "CrankMoment": "41240",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1226",
+      "CrankID": "GRC190",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C228D-213-86, C228D-213-100",
+      "CrankMoment": "150692",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1227",
+      "CrankID": "GRC200",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C114D-143-64",
+      "CrankMoment": "82107",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1228",
+      "CrankID": "CA140A",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C1824D-427-216, C1824D-365-240, C1824D-427-240",
+      "CrankMoment": "670562",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1229",
+      "CrankID": "CCR06-01",
+      "ManufactureID": "LUFKIN LONG STROKE",
+      "CrankDescription": "Units: LS-2560-500-320",
+      "CrankMoment": "577282",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1230",
+      "CrankID": "CCR05-01",
+      "ManufactureID": "LUFKIN LONG STROKE",
+      "CrankDescription": "Units: LS-1824-500-300, LS-1824-470-300",
+      "CrankMoment": "572874",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1231",
+      "CrankID": "CCR04-01",
+      "ManufactureID": "LUFKIN LONG STROKE",
+      "CrankDescription": "Units: LS-1824-427-300, LS-1824-365-300",
+      "CrankMoment": "555922",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1232",
+      "CrankID": "CA210-LLS",
+      "ManufactureID": "LUFKIN LLS (SHORES SLS) SERIES",
+      "CrankDescription": "Units: C1824D-427-300",
+      "CrankMoment": "1029798",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1233",
+      "CrankID": "114C-13-01A",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "70549",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1234",
+      "CrankID": "CCR10-01A",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "100136",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1235",
+      "CrankID": "CCR09-01",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "232431",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1236",
+      "CrankID": "CCR11-01",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "321251",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1237",
+      "CrankID": "CCR02-01",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "333205",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1238",
+      "CrankID": "CCR03-01",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "318032",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1239",
+      "CrankID": "CCR12-01",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "415566",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1240",
+      "CrankID": "CCR15-01",
+      "ManufactureID": "LUFKIN SPRINT CONVENTIONAL",
+      "CrankDescription": "",
+      "CrankMoment": "416050",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    },
+    {
+      "CID": "1241",
+      "CrankID": "RMCR01-01",
+      "ManufactureID": "LUFKIN SPRINT REVERSE MARK",
+      "CrankDescription": "",
+      "CrankMoment": "448814",
+      "CrankScale": "0",
+      "MeasurementType": "NOT_SCALE"
+    }
+  ]
+}

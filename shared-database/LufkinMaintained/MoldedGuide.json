@@ -1,0 +1,314 @@
+{
+  "columns": [
+    "PK_MoldedGuideID",
+    "MoldedGuideID",
+    "MoldedGuideName"
+  ],
+  "records": [
+    {
+      "PK_MoldedGuideID": "1",
+      "MoldedGuideID": "1",
+      "MoldedGuideName": "Norris PPA-Standard"
+    },
+    {
+      "PK_MoldedGuideID": "2",
+      "MoldedGuideID": "2",
+      "MoldedGuideName": "Norris PPA-Sidewinder"
+    },
+    {
+      "PK_MoldedGuideID": "3",
+      "MoldedGuideID": "3",
+      "MoldedGuideName": "Norris PPS-Standard"
+    },
+    {
+      "PK_MoldedGuideID": "4",
+      "MoldedGuideID": "4",
+      "MoldedGuideName": "Norris PPS-Sidewinder"
+    },
+    {
+      "PK_MoldedGuideID": "5",
+      "MoldedGuideID": "5",
+      "MoldedGuideName": "Norris PPA Unfilled-Standard"
+    },
+    {
+      "PK_MoldedGuideID": "6",
+      "MoldedGuideID": "6",
+      "MoldedGuideName": "Norris NF-Standard"
+    },
+    {
+      "PK_MoldedGuideID": "7",
+      "MoldedGuideID": "7",
+      "MoldedGuideName": "Norris NF-Sidewinder"
+    },
+    {
+      "PK_MoldedGuideID": "8",
+      "MoldedGuideID": "8",
+      "MoldedGuideName": "R&M AF - Stealth"
+    },
+    {
+      "PK_MoldedGuideID": "9",
+      "MoldedGuideID": "9",
+      "MoldedGuideName": "R&M PPS - Stealth"
+    },
+    {
+      "PK_MoldedGuideID": "10",
+      "MoldedGuideID": "10",
+      "MoldedGuideName": "Norris PPA Unfilled-Sidewinder"
+    },
+    {
+      "PK_MoldedGuideID": "11",
+      "MoldedGuideID": "11",
+      "MoldedGuideName": "R&M AF - Stealth XL"
+    },
+    {
+      "PK_MoldedGuideID": "12",
+      "MoldedGuideID": "12",
+      "MoldedGuideName": "R&M SB1 - Stealth XL"
+    },
+    {
+      "PK_MoldedGuideID": "13",
+      "MoldedGuideID": "13",
+      "MoldedGuideName": "Patco DoublePlus"
+    },
+    {
+      "PK_MoldedGuideID": "14",
+      "MoldedGuideID": "14",
+      "MoldedGuideName": "Huber NETB"
+    },
+    {
+      "PK_MoldedGuideID": "15",
+      "MoldedGuideID": "15",
+      "MoldedGuideName": "R&M PPS - Stealth XL"
+    },
+    {
+      "PK_MoldedGuideID": "16",
+      "MoldedGuideID": "16",
+      "MoldedGuideName": "GuideCo GUIDEL"
+    },
+    {
+      "PK_MoldedGuideID": "17",
+      "MoldedGuideID": "17",
+      "MoldedGuideName": "WFT Cobra AF"
+    },
+    {
+      "PK_MoldedGuideID": "18",
+      "MoldedGuideID": "18",
+      "MoldedGuideName": "WFT Cobra PPS"
+    },
+    {
+      "PK_MoldedGuideID": "19",
+      "MoldedGuideID": "19",
+      "MoldedGuideName": "WFT King Cobra AF"
+    },
+    {
+      "PK_MoldedGuideID": "20",
+      "MoldedGuideID": "20",
+      "MoldedGuideName": "WFT King Cobra PPS"
+    },
+    {
+      "PK_MoldedGuideID": "21",
+      "MoldedGuideID": "21",
+      "MoldedGuideName": "WFT King Cobra LT AF"
+    },
+    {
+      "PK_MoldedGuideID": "22",
+      "MoldedGuideID": "22",
+      "MoldedGuideName": "WFT King Cobra LT PPS"
+    },
+    {
+      "PK_MoldedGuideID": "23",
+      "MoldedGuideID": "23",
+      "MoldedGuideName": "WFT Standard AF"
+    },
+    {
+      "PK_MoldedGuideID": "24",
+      "MoldedGuideID": "24",
+      "MoldedGuideName": "WFT Standard PPS"
+    },
+    {
+      "PK_MoldedGuideID": "25",
+      "MoldedGuideID": "25",
+      "MoldedGuideName": "WFT Slant AF"
+    },
+    {
+      "PK_MoldedGuideID": "26",
+      "MoldedGuideID": "26",
+      "MoldedGuideName": "WFT Slant PPS"
+    },
+    {
+      "PK_MoldedGuideID": "27",
+      "MoldedGuideID": "27",
+      "MoldedGuideName": "RFG MP Poly 2.0 in"
+    },
+    {
+      "PK_MoldedGuideID": "28",
+      "MoldedGuideID": "28",
+      "MoldedGuideName": "RFG MP Poly Standard 2.5 in"
+    },
+    {
+      "PK_MoldedGuideID": "29",
+      "MoldedGuideID": "29",
+      "MoldedGuideName": "RFG MP Poly Long 2.5 in"
+    },
+    {
+      "PK_MoldedGuideID": "30",
+      "MoldedGuideID": "30",
+      "MoldedGuideName": "Tenaris Helix PPS 40% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "31",
+      "MoldedGuideID": "31",
+      "MoldedGuideName": "Tenaris Helix PPS 30% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "32",
+      "MoldedGuideID": "32",
+      "MoldedGuideName": "Tenaris Helix PPA 33% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "33",
+      "MoldedGuideID": "33",
+      "MoldedGuideName": "Tenaris Helix PPA 00% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "34",
+      "MoldedGuideID": "34",
+      "MoldedGuideName": "Tenaris Helix PK 20% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "35",
+      "MoldedGuideID": "35",
+      "MoldedGuideName": "Tenaris Helix PA6 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "36",
+      "MoldedGuideID": "36",
+      "MoldedGuideName": "Tenaris TENFLOW PPS 40% 5 in"
+    },
+    {
+      "PK_MoldedGuideID": "37",
+      "MoldedGuideID": "37",
+      "MoldedGuideName": "Tenaris TENFLOW PPS 30% 5 in"
+    },
+    {
+      "PK_MoldedGuideID": "38",
+      "MoldedGuideID": "38",
+      "MoldedGuideName": "Tenaris TENFLOW PPA 33% 5 in"
+    },
+    {
+      "PK_MoldedGuideID": "39",
+      "MoldedGuideID": "39",
+      "MoldedGuideName": "Tenaris TENFLOW PPA 00% 5 in"
+    },
+    {
+      "PK_MoldedGuideID": "40",
+      "MoldedGuideID": "40",
+      "MoldedGuideName": "Tenaris TENFLOW PK 20% 5 in"
+    },
+    {
+      "PK_MoldedGuideID": "41",
+      "MoldedGuideID": "41",
+      "MoldedGuideName": "Tenaris TENFLOW PA6 5 in"
+    },
+    {
+      "PK_MoldedGuideID": "42",
+      "MoldedGuideID": "42",
+      "MoldedGuideName": "Tenaris TENFLOW PPS 40% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "43",
+      "MoldedGuideID": "43",
+      "MoldedGuideName": "Tenaris TENFLOW PPS 30% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "44",
+      "MoldedGuideID": "44",
+      "MoldedGuideName": "Tenaris TENFLOW PPA 33% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "45",
+      "MoldedGuideID": "45",
+      "MoldedGuideName": "Tenaris TENFLOW PPA 00% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "46",
+      "MoldedGuideID": "46",
+      "MoldedGuideName": "Tenaris TENFLOW PK 20% 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "47",
+      "MoldedGuideID": "47",
+      "MoldedGuideName": "Tenaris TENFLOW PA6 7 in"
+    },
+    {
+      "PK_MoldedGuideID": "48",
+      "MoldedGuideID": "48",
+      "MoldedGuideName": "Tenaris TENFLOW PPS 40% 9 in"
+    },
+    {
+      "PK_MoldedGuideID": "49",
+      "MoldedGuideID": "49",
+      "MoldedGuideName": "Tenaris TENFLOW PPS 30% 9 in"
+    },
+    {
+      "PK_MoldedGuideID": "50",
+      "MoldedGuideID": "50",
+      "MoldedGuideName": "Tenaris TENFLOW PPA 33% 9 in"
+    },
+    {
+      "PK_MoldedGuideID": "51",
+      "MoldedGuideID": "51",
+      "MoldedGuideName": "Tenaris TENFLOW PPA 00% 9 in"
+    },
+    {
+      "PK_MoldedGuideID": "52",
+      "MoldedGuideID": "52",
+      "MoldedGuideName": "Tenaris TENFLOW PK 20% 9 in"
+    },
+    {
+      "PK_MoldedGuideID": "53",
+      "MoldedGuideID": "53",
+      "MoldedGuideName": "Tenaris TENFLOW PA6 9 in"
+    },
+    {
+      "PK_MoldedGuideID": "54",
+      "MoldedGuideID": "54",
+      "MoldedGuideName": "LUFKIN Rods Bullet PPS(US Rod)"
+    },
+    {
+      "PK_MoldedGuideID": "55",
+      "MoldedGuideID": "55",
+      "MoldedGuideName": "LUFKIN Rods Bullet EX PPS(US Rod)"
+    },
+    {
+      "PK_MoldedGuideID": "56",
+      "MoldedGuideID": "56",
+      "MoldedGuideName": "LUFKIN Rods Bullet PPS-Max(US Rod)"
+    },
+    {
+      "PK_MoldedGuideID": "57",
+      "MoldedGuideID": "57",
+      "MoldedGuideName": "LUFKIN Rods Bullet EX PPS-Max(US Rod)"
+    },
+    {
+      "PK_MoldedGuideID": "58",
+      "MoldedGuideID": "58",
+      "MoldedGuideName": "LUFKIN Rods Bullet PPA(US Rod)"
+    },
+    {
+      "PK_MoldedGuideID": "59",
+      "MoldedGuideID": "59",
+      "MoldedGuideName": "LUFKIN Rods Bullet EX PPA(US Rod)"
+    },
+    {
+      "PK_MoldedGuideID": "60",
+      "MoldedGuideID": "60",
+      "MoldedGuideName": "LUFKIN Rods Bullet PPAU(US Rod)"
+    },
+    {
+      "PK_MoldedGuideID": "61",
+      "MoldedGuideID": "61",
+      "MoldedGuideName": "LUFKIN Rods Bullet PPAF(US Rod)"
+    }
+  ]
+}

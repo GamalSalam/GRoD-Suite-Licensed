@@ -1,0 +1,453 @@
+{
+  "source": "DbExport",
+  "format": "JSON records with original CSV values preserved as strings",
+  "tables": [
+    {
+      "table": "CBal\\AuxiliaryWeights",
+      "columns": [
+        "AID",
+        "AuxiliaryWeightID",
+        "AuxiliaryWeight"
+      ],
+      "rows": 184
+    },
+    {
+      "table": "CBal\\Cranks",
+      "columns": [
+        "CID",
+        "CrankID",
+        "ManufactureID",
+        "CrankDescription",
+        "CrankMoment",
+        "CrankScale",
+        "MeasurementType"
+      ],
+      "rows": 279
+    },
+    {
+      "table": "CBal\\CranksMasterAuxiliaryWeights",
+      "columns": [
+        "FRID",
+        "RID",
+        "AID",
+        "AuxiliaryWeightDCG"
+      ],
+      "rows": 5276
+    },
+    {
+      "table": "CBal\\CranksMasterWeights",
+      "columns": [
+        "RID",
+        "CID",
+        "MID",
+        "MasterWeightDCG",
+        "MaxPossibleMovingDistance"
+      ],
+      "rows": 3589
+    },
+    {
+      "table": "CBal\\MasterWeights",
+      "columns": [
+        "MID",
+        "MasterWeightID",
+        "MasterWeight"
+      ],
+      "rows": 305
+    },
+    {
+      "table": "LufkinMaintained\\EmpiricalTaperDesignInfo",
+      "columns": [
+        "ID",
+        "RodNumber",
+        "PumpDiameter",
+        "RodType",
+        "RodCount",
+        "RodDiameter1",
+        "RodDiameter2",
+        "RodDiameter3",
+        "RodDiameter4",
+        "RodDiameter5",
+        "RodDiameter6",
+        "RodWeight1",
+        "RodWeight2",
+        "RodWeight3",
+        "RodWeight4",
+        "RodWeight5",
+        "RodWeight6",
+        "RodLength1",
+        "RodLength2",
+        "RodLength3",
+        "RodLength4",
+        "RodLength5",
+        "RodLength6",
+        "RodModulus1",
+        "RodModulus2",
+        "RodModulus3",
+        "RodModulus4",
+        "RodModulus5",
+        "RodModulus6",
+        "NumLumps1",
+        "NumLumps2",
+        "NumLumps3",
+        "NumLumps4",
+        "NumLumps5",
+        "NumLumps6"
+      ],
+      "rows": 186
+    },
+    {
+      "table": "LufkinMaintained\\FiberGlassRod",
+      "columns": [
+        "ID",
+        "FiberGlassRodTypeID",
+        "MinStressLimit",
+        "StressRange",
+        "StressCalcFactor",
+        "StressFactor",
+        "StressMultiplyFactor"
+      ],
+      "rows": 8
+    },
+    {
+      "table": "LufkinMaintained\\LufkinRods",
+      "columns": [
+        "RodID",
+        "RodName",
+        "Tensile",
+        "Modulus",
+        "isSteel",
+        "RodEnum",
+        "B3",
+        "CoeffForB3",
+        "CoeffForRodMinStress",
+        "B4",
+        "RodGroup",
+        "IsTaperForAddingMoldedGuides",
+        "FiberCalcTypeID"
+      ],
+      "rows": 130
+    },
+    {
+      "table": "LufkinMaintained\\LufkinTapers",
+      "columns": [
+        "TaperID",
+        "RodID",
+        "TaperSize",
+        "TaperWeight",
+        "isDiscontinued",
+        "SteelTypeOption",
+        "isSinkerBar",
+        "isRegularRod"
+      ],
+      "rows": 761
+    },
+    {
+      "table": "LufkinMaintained\\MappedRodDesignValues",
+      "columns": [
+        "ID",
+        "MappedID",
+        "DiamNumber",
+        "PercentRodLength"
+      ],
+      "rows": 429
+    },
+    {
+      "table": "LufkinMaintained\\MoldedGuide",
+      "columns": [
+        "PK_MoldedGuideID",
+        "MoldedGuideID",
+        "MoldedGuideName"
+      ],
+      "rows": 61
+    },
+    {
+      "table": "LufkinMaintained\\MoldedGuideRodDiameter",
+      "columns": [
+        "PK_RodDiameterID",
+        "FK_MoldedGuideID",
+        "RodDiameterID",
+        "RodDiameter",
+        "IsComparisonNormal"
+      ],
+      "rows": 222
+    },
+    {
+      "table": "LufkinMaintained\\Motors",
+      "columns": [
+        "ID",
+        "MotorDescription",
+        "MotorID",
+        "TorqueMode",
+        "SynchSpeed",
+        "RotorInertia",
+        "NumTorques",
+        "AvgSpeed",
+        "SpeedIncrement",
+        "FirstTorqueSpeed",
+        "LockedRotorTorque",
+        "RefTorque",
+        "PowerRating",
+        "ManufactureCode",
+        "Torque1",
+        "Torque2",
+        "Torque3",
+        "Torque4",
+        "Torque5",
+        "Torque6",
+        "Torque7",
+        "Torque8",
+        "Torque9",
+        "Torque10",
+        "Torque11",
+        "Torque12",
+        "Torque13",
+        "Torque14",
+        "Torque15",
+        "Torque16",
+        "Torque17",
+        "Torque18",
+        "Torque19",
+        "Torque20",
+        "Torque21",
+        "DBType",
+        "HasElectricData",
+        "MotorAMPSRating",
+        "MotorVoltsRating",
+        "AMPSCount",
+        "MotorRPM",
+        "MotorAMPS",
+        "MotorPowerFactor"
+      ],
+      "rows": 140
+    },
+    {
+      "table": "LufkinMaintained\\PumpingUnits",
+      "columns": [
+        "ID",
+        "RecordID",
+        "UnitID",
+        "UnitDescription",
+        "UnitType",
+        "ManufactureCode",
+        "CBalPhaseAngle_OR_DistSprocketCenters",
+        "NumCrankHoles",
+        "CBalTorque",
+        "M",
+        "S",
+        "K",
+        "C_OR_DrumDiameter",
+        "P_OR_DrumInertia",
+        "A_OR_ChainWeight",
+        "I_OR_WeightBoxWeight",
+        "DimR1_OR_TransMechWeight",
+        "DimR2_OR_BeltingStretch",
+        "DimR3_OR_BeltWeight",
+        "DimR4_OR_SprocketRadius",
+        "DimR5_OR_SprocketInertia",
+        "ReducerSpeedRatio",
+        "CrankInertia",
+        "SlowGearInertia",
+        "TotalReducerInertia",
+        "ArticulatingInertia",
+        "StructureUnbalance",
+        "ReducerRating",
+        "StructureRating",
+        "DBType",
+        "Official",
+        "MaximumStroke",
+        "CrankID",
+        "Lcb",
+        "B",
+        "D",
+        "E",
+        "MaxBeamWeights",
+        "isEstimatedInertia"
+      ],
+      "rows": 2484
+    },
+    {
+      "table": "LufkinMaintained\\RodLengthPercents",
+      "columns": [
+        "ID",
+        "RodID",
+        "Diam1",
+        "Diam2",
+        "Diam3",
+        "Diam4",
+        "Diam5",
+        "Diam6",
+        "Diam7"
+      ],
+      "rows": 0
+    },
+    {
+      "table": "LufkinMaintained\\TubingODWeight",
+      "columns": [
+        "PK_TubingODID",
+        "FK_RodDiameterID",
+        "TubingOD",
+        "ConditionalOperator",
+        "Weight",
+        "IsDefaultWeight"
+      ],
+      "rows": 514
+    },
+    {
+      "table": "LufkinMaintained\\VersionInfo",
+      "columns": [
+        "ID",
+        "Major",
+        "Minor",
+        "Revision",
+        "Build"
+      ],
+      "rows": 1
+    },
+    {
+      "table": "UserCBal\\AuxiliaryWeights",
+      "columns": [
+        "AID",
+        "AuxiliaryWeightID",
+        "AuxiliaryWeight"
+      ],
+      "rows": 0
+    },
+    {
+      "table": "UserCBal\\Cranks",
+      "columns": [
+        "CID",
+        "CrankID",
+        "ManufactureID",
+        "CrankDescription",
+        "CrankMoment",
+        "CrankScale",
+        "MeasurementType"
+      ],
+      "rows": 0
+    },
+    {
+      "table": "UserCBal\\CranksMasterAuxiliaryWeights",
+      "columns": [
+        "FRID",
+        "RID",
+        "AID",
+        "AuxiliaryWeightDCG"
+      ],
+      "rows": 0
+    },
+    {
+      "table": "UserCBal\\CranksMasterWeights",
+      "columns": [
+        "RID",
+        "CID",
+        "MID",
+        "MasterWeightDCG",
+        "MaxPossibleMovingDistance"
+      ],
+      "rows": 0
+    },
+    {
+      "table": "UserCBal\\MasterWeights",
+      "columns": [
+        "MID",
+        "MasterWeightID",
+        "MasterWeight"
+      ],
+      "rows": 0
+    },
+    {
+      "table": "UserMaintained\\Motors",
+      "columns": [
+        "ID",
+        "MotorDescription",
+        "MotorID",
+        "TorqueMode",
+        "SynchSpeed",
+        "RotorInertia",
+        "NumTorques",
+        "AvgSpeed",
+        "SpeedIncrement",
+        "FirstTorqueSpeed",
+        "LockedRotorTorque",
+        "RefTorque",
+        "PowerRating",
+        "ManufactureCode",
+        "Torque1",
+        "Torque2",
+        "Torque3",
+        "Torque4",
+        "Torque5",
+        "Torque6",
+        "Torque7",
+        "Torque8",
+        "Torque9",
+        "Torque10",
+        "Torque11",
+        "Torque12",
+        "Torque13",
+        "Torque14",
+        "Torque15",
+        "Torque16",
+        "Torque17",
+        "Torque18",
+        "Torque19",
+        "Torque20",
+        "Torque21",
+        "DBType",
+        "HasElectricData",
+        "MotorAMPSRating",
+        "MotorVoltsRating",
+        "AMPSCount",
+        "MotorRPM",
+        "MotorAMPS",
+        "MotorPowerFactor"
+      ],
+      "rows": 0
+    },
+    {
+      "table": "UserMaintained\\PumpingUnits",
+      "columns": [
+        "ID",
+        "RecordID",
+        "UnitID",
+        "UnitDescription",
+        "UnitType",
+        "ManufactureCode",
+        "CBalPhaseAngle_OR_DistSprocketCenters",
+        "NumCrankHoles",
+        "CBalTorque",
+        "M",
+        "S",
+        "K",
+        "C_OR_DrumDiameter",
+        "P_OR_DrumInertia",
+        "A_OR_ChainWeight",
+        "I_OR_WeightBoxWeight",
+        "DimR1_OR_TransMechWeight",
+        "DimR2_OR_BeltingStretch",
+        "DimR3_OR_BeltWeight",
+        "DimR4_OR_SprocketRadius",
+        "DimR5_OR_SprocketInertia",
+        "ReducerSpeedRatio",
+        "CrankInertia",
+        "SlowGearInertia",
+        "TotalReducerInertia",
+        "ArticulatingInertia",
+        "StructureUnbalance",
+        "ReducerRating",
+        "StructureRating",
+        "DBType",
+        "Official",
+        "MaximumStroke",
+        "CrankID",
+        "Lcb",
+        "B",
+        "D",
+        "E",
+        "MaxBeamWeights",
+        "isEstimatedInertia"
+      ],
+      "rows": 0
+    }
+  ]
+}

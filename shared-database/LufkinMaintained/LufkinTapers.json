@@ -1,0 +1,7624 @@
+{
+  "columns": [
+    "TaperID",
+    "RodID",
+    "TaperSize",
+    "TaperWeight",
+    "isDiscontinued",
+    "SteelTypeOption",
+    "isSinkerBar",
+    "isRegularRod"
+  ],
+  "records": [
+    {
+      "TaperID": "122",
+      "RodID": "1",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "123",
+      "RodID": "1",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "124",
+      "RodID": "1",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "125",
+      "RodID": "1",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "126",
+      "RodID": "1",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "127",
+      "RodID": "1",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "128",
+      "RodID": "1",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "129",
+      "RodID": "1",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "130",
+      "RodID": "1",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "131",
+      "RodID": "1",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "132",
+      "RodID": "1",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "133",
+      "RodID": "1",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "134",
+      "RodID": "2",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "135",
+      "RodID": "2",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "136",
+      "RodID": "2",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "137",
+      "RodID": "2",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "138",
+      "RodID": "2",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "139",
+      "RodID": "2",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "140",
+      "RodID": "2",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "141",
+      "RodID": "2",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "142",
+      "RodID": "2",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "143",
+      "RodID": "2",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "144",
+      "RodID": "2",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "145",
+      "RodID": "2",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "146",
+      "RodID": "3",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "147",
+      "RodID": "3",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "148",
+      "RodID": "3",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "149",
+      "RodID": "3",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "150",
+      "RodID": "3",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "151",
+      "RodID": "3",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "152",
+      "RodID": "3",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "153",
+      "RodID": "3",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "154",
+      "RodID": "3",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "155",
+      "RodID": "3",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "156",
+      "RodID": "3",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "157",
+      "RodID": "3",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "158",
+      "RodID": "8",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "159",
+      "RodID": "8",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "160",
+      "RodID": "8",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "161",
+      "RodID": "8",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "162",
+      "RodID": "8",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "163",
+      "RodID": "8",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "164",
+      "RodID": "8",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "165",
+      "RodID": "8",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "166",
+      "RodID": "8",
+      "TaperSize": "1.5",
+      "TaperWeight": "6.23",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "167",
+      "RodID": "8",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "168",
+      "RodID": "8",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "169",
+      "RodID": "8",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "170",
+      "RodID": "9",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "171",
+      "RodID": "9",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "172",
+      "RodID": "9",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "173",
+      "RodID": "9",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "174",
+      "RodID": "9",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "175",
+      "RodID": "9",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "176",
+      "RodID": "9",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "177",
+      "RodID": "9",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "178",
+      "RodID": "9",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "179",
+      "RodID": "9",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "180",
+      "RodID": "9",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "181",
+      "RodID": "9",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "182",
+      "RodID": "10",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "183",
+      "RodID": "10",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "184",
+      "RodID": "10",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "185",
+      "RodID": "10",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "186",
+      "RodID": "10",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "187",
+      "RodID": "10",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "188",
+      "RodID": "10",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "189",
+      "RodID": "10",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "190",
+      "RodID": "10",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "191",
+      "RodID": "10",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "192",
+      "RodID": "10",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "193",
+      "RodID": "10",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "194",
+      "RodID": "11",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "195",
+      "RodID": "11",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "196",
+      "RodID": "11",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "197",
+      "RodID": "11",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "198",
+      "RodID": "11",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "199",
+      "RodID": "11",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "200",
+      "RodID": "11",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "201",
+      "RodID": "11",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "202",
+      "RodID": "11",
+      "TaperSize": "1.5",
+      "TaperWeight": "6.23",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "203",
+      "RodID": "11",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "204",
+      "RodID": "11",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "205",
+      "RodID": "11",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "206",
+      "RodID": "12",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "207",
+      "RodID": "12",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "208",
+      "RodID": "12",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "209",
+      "RodID": "12",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "210",
+      "RodID": "12",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "211",
+      "RodID": "12",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "212",
+      "RodID": "12",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "213",
+      "RodID": "12",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "214",
+      "RodID": "12",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "215",
+      "RodID": "12",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "216",
+      "RodID": "12",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "217",
+      "RodID": "12",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "218",
+      "RodID": "13",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "219",
+      "RodID": "13",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "220",
+      "RodID": "13",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "221",
+      "RodID": "13",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "222",
+      "RodID": "13",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "223",
+      "RodID": "13",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "224",
+      "RodID": "13",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "225",
+      "RodID": "13",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "226",
+      "RodID": "13",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "227",
+      "RodID": "13",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "228",
+      "RodID": "13",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "229",
+      "RodID": "13",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "230",
+      "RodID": "16",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "231",
+      "RodID": "16",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "232",
+      "RodID": "16",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "233",
+      "RodID": "16",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "234",
+      "RodID": "16",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "235",
+      "RodID": "16",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "236",
+      "RodID": "16",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "237",
+      "RodID": "16",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "238",
+      "RodID": "16",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "239",
+      "RodID": "16",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "240",
+      "RodID": "16",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "241",
+      "RodID": "16",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "242",
+      "RodID": "15",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "243",
+      "RodID": "15",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "244",
+      "RodID": "15",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "245",
+      "RodID": "15",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "246",
+      "RodID": "15",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "247",
+      "RodID": "15",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "248",
+      "RodID": "15",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "249",
+      "RodID": "15",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "250",
+      "RodID": "15",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "251",
+      "RodID": "15",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "252",
+      "RodID": "15",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "253",
+      "RodID": "15",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "254",
+      "RodID": "14",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "255",
+      "RodID": "14",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "256",
+      "RodID": "14",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "257",
+      "RodID": "14",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "258",
+      "RodID": "14",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "259",
+      "RodID": "14",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "260",
+      "RodID": "14",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "261",
+      "RodID": "14",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "262",
+      "RodID": "14",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "263",
+      "RodID": "14",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "264",
+      "RodID": "14",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "265",
+      "RodID": "14",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "266",
+      "RodID": "17",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "267",
+      "RodID": "17",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "268",
+      "RodID": "17",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "269",
+      "RodID": "17",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "270",
+      "RodID": "17",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "271",
+      "RodID": "17",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "272",
+      "RodID": "17",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "273",
+      "RodID": "17",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "274",
+      "RodID": "17",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "275",
+      "RodID": "17",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "276",
+      "RodID": "17",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "277",
+      "RodID": "17",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "278",
+      "RodID": "18",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "279",
+      "RodID": "18",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "280",
+      "RodID": "18",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "281",
+      "RodID": "18",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "282",
+      "RodID": "18",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "283",
+      "RodID": "18",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "284",
+      "RodID": "18",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "285",
+      "RodID": "18",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "286",
+      "RodID": "18",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "287",
+      "RodID": "18",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "288",
+      "RodID": "18",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "289",
+      "RodID": "18",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "290",
+      "RodID": "19",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "291",
+      "RodID": "19",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "292",
+      "RodID": "19",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "293",
+      "RodID": "19",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "294",
+      "RodID": "19",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "295",
+      "RodID": "19",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "296",
+      "RodID": "19",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "297",
+      "RodID": "19",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "298",
+      "RodID": "19",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "299",
+      "RodID": "19",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "300",
+      "RodID": "19",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "301",
+      "RodID": "19",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "302",
+      "RodID": "29",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "303",
+      "RodID": "29",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "304",
+      "RodID": "29",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "305",
+      "RodID": "29",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "306",
+      "RodID": "29",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "307",
+      "RodID": "29",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "308",
+      "RodID": "29",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "309",
+      "RodID": "29",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "310",
+      "RodID": "29",
+      "TaperSize": "1.5",
+      "TaperWeight": "6.23",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "311",
+      "RodID": "29",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "312",
+      "RodID": "29",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "313",
+      "RodID": "29",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "314",
+      "RodID": "31",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "315",
+      "RodID": "31",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "316",
+      "RodID": "31",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "317",
+      "RodID": "31",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "318",
+      "RodID": "31",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "319",
+      "RodID": "31",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "320",
+      "RodID": "31",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "321",
+      "RodID": "31",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "322",
+      "RodID": "31",
+      "TaperSize": "1.5",
+      "TaperWeight": "6.23",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "323",
+      "RodID": "31",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "324",
+      "RodID": "31",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "325",
+      "RodID": "31",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "326",
+      "RodID": "32",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "327",
+      "RodID": "32",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "328",
+      "RodID": "32",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "329",
+      "RodID": "32",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "330",
+      "RodID": "32",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "331",
+      "RodID": "32",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "332",
+      "RodID": "32",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "333",
+      "RodID": "32",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "334",
+      "RodID": "32",
+      "TaperSize": "1.5",
+      "TaperWeight": "6.23",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "335",
+      "RodID": "32",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "336",
+      "RodID": "32",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "337",
+      "RodID": "32",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "338",
+      "RodID": "33",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "339",
+      "RodID": "33",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "340",
+      "RodID": "33",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "341",
+      "RodID": "33",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "342",
+      "RodID": "33",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "343",
+      "RodID": "33",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "344",
+      "RodID": "33",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "345",
+      "RodID": "33",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "346",
+      "RodID": "33",
+      "TaperSize": "1.5",
+      "TaperWeight": "6.23",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "347",
+      "RodID": "33",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "348",
+      "RodID": "33",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "349",
+      "RodID": "33",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "350",
+      "RodID": "34",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "351",
+      "RodID": "34",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "352",
+      "RodID": "34",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "353",
+      "RodID": "34",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "354",
+      "RodID": "34",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "355",
+      "RodID": "34",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "356",
+      "RodID": "34",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "357",
+      "RodID": "34",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "358",
+      "RodID": "34",
+      "TaperSize": "1.5",
+      "TaperWeight": "6.23",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "359",
+      "RodID": "34",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "360",
+      "RodID": "34",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "361",
+      "RodID": "34",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "364",
+      "RodID": "36",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "365",
+      "RodID": "36",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "366",
+      "RodID": "36",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "374",
+      "RodID": "41",
+      "TaperSize": "0.5",
+      "TaperWeight": "0.72",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "375",
+      "RodID": "41",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "376",
+      "RodID": "41",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "377",
+      "RodID": "41",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "378",
+      "RodID": "41",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "379",
+      "RodID": "41",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "380",
+      "RodID": "41",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "381",
+      "RodID": "41",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "382",
+      "RodID": "41",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "383",
+      "RodID": "41",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "384",
+      "RodID": "41",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "385",
+      "RodID": "41",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "387",
+      "RodID": "42",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "388",
+      "RodID": "42",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "389",
+      "RodID": "42",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "390",
+      "RodID": "42",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "391",
+      "RodID": "42",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "392",
+      "RodID": "42",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "393",
+      "RodID": "42",
+      "TaperSize": "1.375",
+      "TaperWeight": "5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "394",
+      "RodID": "42",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "395",
+      "RodID": "42",
+      "TaperSize": "1.625",
+      "TaperWeight": "7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "396",
+      "RodID": "42",
+      "TaperSize": "1.75",
+      "TaperWeight": "8.2",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "397",
+      "RodID": "42",
+      "TaperSize": "2",
+      "TaperWeight": "10.7",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "398",
+      "RodID": "4",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "399",
+      "RodID": "4",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "400",
+      "RodID": "4",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "401",
+      "RodID": "4",
+      "TaperSize": "0.9375",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "402",
+      "RodID": "4",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "403",
+      "RodID": "4",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "404",
+      "RodID": "4",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "405",
+      "RodID": "4",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "406",
+      "RodID": "5",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "407",
+      "RodID": "5",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "408",
+      "RodID": "5",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "409",
+      "RodID": "5",
+      "TaperSize": "0.9375",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "410",
+      "RodID": "5",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "411",
+      "RodID": "5",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "412",
+      "RodID": "5",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "413",
+      "RodID": "5",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "414",
+      "RodID": "6",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "415",
+      "RodID": "6",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "416",
+      "RodID": "6",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "417",
+      "RodID": "6",
+      "TaperSize": "0.9375",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "418",
+      "RodID": "6",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "419",
+      "RodID": "6",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "420",
+      "RodID": "6",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "421",
+      "RodID": "6",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "422",
+      "RodID": "7",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "423",
+      "RodID": "7",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "424",
+      "RodID": "7",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "425",
+      "RodID": "7",
+      "TaperSize": "0.9375",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "426",
+      "RodID": "7",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "427",
+      "RodID": "7",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "428",
+      "RodID": "7",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "429",
+      "RodID": "7",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "430",
+      "RodID": "37",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "431",
+      "RodID": "37",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "432",
+      "RodID": "37",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "433",
+      "RodID": "37",
+      "TaperSize": "0.9375",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "434",
+      "RodID": "37",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "435",
+      "RodID": "37",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "436",
+      "RodID": "37",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "437",
+      "RodID": "37",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "438",
+      "RodID": "38",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "439",
+      "RodID": "38",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "440",
+      "RodID": "38",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "441",
+      "RodID": "38",
+      "TaperSize": "0.9375",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "442",
+      "RodID": "38",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "443",
+      "RodID": "38",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "444",
+      "RodID": "38",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "445",
+      "RodID": "38",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "446",
+      "RodID": "39",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "447",
+      "RodID": "39",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "448",
+      "RodID": "39",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "449",
+      "RodID": "39",
+      "TaperSize": "0.9375",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "450",
+      "RodID": "39",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "451",
+      "RodID": "39",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "452",
+      "RodID": "39",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "453",
+      "RodID": "39",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "454",
+      "RodID": "27",
+      "TaperSize": "0.625",
+      "TaperWeight": "0.212",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "455",
+      "RodID": "20",
+      "TaperSize": "0.74",
+      "TaperWeight": "0.4831",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "456",
+      "RodID": "20",
+      "TaperSize": "0.75",
+      "TaperWeight": "0.45",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "457",
+      "RodID": "20",
+      "TaperSize": "0.86",
+      "TaperWeight": "0.62",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "458",
+      "RodID": "20",
+      "TaperSize": "0.865",
+      "TaperWeight": "0.6108",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "459",
+      "RodID": "20",
+      "TaperSize": "0.875",
+      "TaperWeight": "0.61",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "460",
+      "RodID": "20",
+      "TaperSize": "0.98",
+      "TaperWeight": "0.848",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "462",
+      "RodID": "20",
+      "TaperSize": "1.17",
+      "TaperWeight": "1.217",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "463",
+      "RodID": "20",
+      "TaperSize": "1.175",
+      "TaperWeight": "1.185",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "464",
+      "RodID": "20",
+      "TaperSize": "1.2",
+      "TaperWeight": "1.1",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "466",
+      "RodID": "20",
+      "TaperSize": "1.465",
+      "TaperWeight": "2.36",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "467",
+      "RodID": "20",
+      "TaperSize": "1.5",
+      "TaperWeight": "2.36",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "468",
+      "RodID": "25",
+      "TaperSize": "0.74",
+      "TaperWeight": "0.4831",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "469",
+      "RodID": "25",
+      "TaperSize": "0.75",
+      "TaperWeight": "0.45",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "470",
+      "RodID": "25",
+      "TaperSize": "0.86",
+      "TaperWeight": "0.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "471",
+      "RodID": "25",
+      "TaperSize": "0.865",
+      "TaperWeight": "0.6108",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "472",
+      "RodID": "25",
+      "TaperSize": "0.875",
+      "TaperWeight": "0.61",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "473",
+      "RodID": "25",
+      "TaperSize": "0.98",
+      "TaperWeight": "0.848",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "474",
+      "RodID": "25",
+      "TaperSize": "0.99",
+      "TaperWeight": "0.8188",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "475",
+      "RodID": "25",
+      "TaperSize": "1.17",
+      "TaperWeight": "1.217",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "476",
+      "RodID": "25",
+      "TaperSize": "1.175",
+      "TaperWeight": "1.185",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "477",
+      "RodID": "25",
+      "TaperSize": "1.2",
+      "TaperWeight": "1.1",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "478",
+      "RodID": "25",
+      "TaperSize": "1.24",
+      "TaperWeight": "1.2879",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "479",
+      "RodID": "25",
+      "TaperSize": "1.465",
+      "TaperWeight": "2.36",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "480",
+      "RodID": "25",
+      "TaperSize": "1.5",
+      "TaperWeight": "2.36",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "481",
+      "RodID": "24",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "482",
+      "RodID": "24",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "483",
+      "RodID": "24",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "484",
+      "RodID": "24",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.34",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "485",
+      "RodID": "21",
+      "TaperSize": "0.75",
+      "TaperWeight": "0.51",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "486",
+      "RodID": "21",
+      "TaperSize": "0.875",
+      "TaperWeight": "0.69",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "487",
+      "RodID": "21",
+      "TaperSize": "1",
+      "TaperWeight": "0.89",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "488",
+      "RodID": "21",
+      "TaperSize": "1.125",
+      "TaperWeight": "1.09",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "489",
+      "RodID": "21",
+      "TaperSize": "1.25",
+      "TaperWeight": "1.4",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "490",
+      "RodID": "22",
+      "TaperSize": "0.75",
+      "TaperWeight": "0.46",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "491",
+      "RodID": "22",
+      "TaperSize": "0.87",
+      "TaperWeight": "0.65",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "492",
+      "RodID": "22",
+      "TaperSize": "0.976",
+      "TaperWeight": "0.87",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "493",
+      "RodID": "22",
+      "TaperSize": "1.25",
+      "TaperWeight": "1.35",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "494",
+      "RodID": "26",
+      "TaperSize": "0.735",
+      "TaperWeight": "0.484",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "495",
+      "RodID": "26",
+      "TaperSize": "0.85",
+      "TaperWeight": "0.61",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "496",
+      "RodID": "26",
+      "TaperSize": "0.98",
+      "TaperWeight": "0.82",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "497",
+      "RodID": "26",
+      "TaperSize": "1.1",
+      "TaperWeight": "1.09",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "498",
+      "RodID": "26",
+      "TaperSize": "1.225",
+      "TaperWeight": "1.29",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "499",
+      "RodID": "23",
+      "TaperSize": "0.75",
+      "TaperWeight": "0.512",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "500",
+      "RodID": "23",
+      "TaperSize": "0.875",
+      "TaperWeight": "0.667",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "501",
+      "RodID": "23",
+      "TaperSize": "1",
+      "TaperWeight": "0.843",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "502",
+      "RodID": "23",
+      "TaperSize": "1.25",
+      "TaperWeight": "1.363",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "503",
+      "RodID": "28",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "504",
+      "RodID": "28",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "505",
+      "RodID": "28",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "506",
+      "RodID": "28",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "507",
+      "RodID": "28",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "508",
+      "RodID": "35",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "509",
+      "RodID": "35",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "510",
+      "RodID": "35",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "511",
+      "RodID": "35",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "512",
+      "RodID": "35",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "513",
+      "RodID": "30",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "514",
+      "RodID": "30",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "515",
+      "RodID": "30",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "516",
+      "RodID": "30",
+      "TaperSize": "1.0625",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "517",
+      "RodID": "30",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "518",
+      "RodID": "40",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "519",
+      "RodID": "40",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "520",
+      "RodID": "40",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "522",
+      "RodID": "43",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "523",
+      "RodID": "43",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "524",
+      "RodID": "43",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "525",
+      "RodID": "43",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "526",
+      "RodID": "43",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "527",
+      "RodID": "43",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "528",
+      "RodID": "44",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "529",
+      "RodID": "44",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "530",
+      "RodID": "44",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "531",
+      "RodID": "44",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "532",
+      "RodID": "45",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "533",
+      "RodID": "45",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "536",
+      "RodID": "46",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "537",
+      "RodID": "46",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "538",
+      "RodID": "46",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "539",
+      "RodID": "46",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "540",
+      "RodID": "46",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "541",
+      "RodID": "47",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "542",
+      "RodID": "47",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "543",
+      "RodID": "47",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "544",
+      "RodID": "48",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "545",
+      "RodID": "48",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "546",
+      "RodID": "48",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "547",
+      "RodID": "48",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "549",
+      "RodID": "49",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "550",
+      "RodID": "49",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "551",
+      "RodID": "49",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "552",
+      "RodID": "43",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "553",
+      "RodID": "50",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "554",
+      "RodID": "50",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "555",
+      "RodID": "50",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "556",
+      "RodID": "50",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "557",
+      "RodID": "50",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "558",
+      "RodID": "52",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "559",
+      "RodID": "52",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "560",
+      "RodID": "52",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "561",
+      "RodID": "51",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "562",
+      "RodID": "51",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "563",
+      "RodID": "51",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "564",
+      "RodID": "51",
+      "TaperSize": "1.15625",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "565",
+      "RodID": "53",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "566",
+      "RodID": "53",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "567",
+      "RodID": "53",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "568",
+      "RodID": "53",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "569",
+      "RodID": "54",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "570",
+      "RodID": "54",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "571",
+      "RodID": "54",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "572",
+      "RodID": "54",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "573",
+      "RodID": "55",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "574",
+      "RodID": "55",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "575",
+      "RodID": "55",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "576",
+      "RodID": "55",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.68",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "577",
+      "RodID": "56",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "578",
+      "RodID": "56",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "579",
+      "RodID": "56",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "580",
+      "RodID": "56",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "581",
+      "RodID": "57",
+      "TaperSize": "0.8125",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "582",
+      "RodID": "57",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "583",
+      "RodID": "57",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "584",
+      "RodID": "57",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "585",
+      "RodID": "58",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.599",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "586",
+      "RodID": "58",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "587",
+      "RodID": "58",
+      "TaperSize": "1",
+      "TaperWeight": "2.782",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "588",
+      "RodID": "59",
+      "TaperSize": "0.98",
+      "TaperWeight": "0.8188",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "589",
+      "RodID": "59",
+      "TaperSize": "1.225",
+      "TaperWeight": "1.2879",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "590",
+      "RodID": "47",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "591",
+      "RodID": "47",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "592",
+      "RodID": "44",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "593",
+      "RodID": "46",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "594",
+      "RodID": "47",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "595",
+      "RodID": "47",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "596",
+      "RodID": "44",
+      "TaperSize": "1.25",
+      "TaperWeight": "4.172",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "597",
+      "RodID": "44",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "598",
+      "RodID": "46",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "599",
+      "RodID": "50",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "600",
+      "RodID": "50",
+      "TaperSize": "1.5",
+      "TaperWeight": "6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "601",
+      "RodID": "59",
+      "TaperSize": "0.858",
+      "TaperWeight": "0.6108",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "602",
+      "RodID": "59",
+      "TaperSize": "0.735",
+      "TaperWeight": "0.484",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "640",
+      "RodID": "66",
+      "TaperSize": "0.735",
+      "TaperWeight": "0.484",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "641",
+      "RodID": "66",
+      "TaperSize": "0.858",
+      "TaperWeight": "0.6108",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "642",
+      "RodID": "66",
+      "TaperSize": "0.98",
+      "TaperWeight": "0.8188",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "643",
+      "RodID": "66",
+      "TaperSize": "1.225",
+      "TaperWeight": "1.2879",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "644",
+      "RodID": "67",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "645",
+      "RodID": "67",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "646",
+      "RodID": "67",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "647",
+      "RodID": "67",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "648",
+      "RodID": "67",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "649",
+      "RodID": "68",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "650",
+      "RodID": "68",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "651",
+      "RodID": "68",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "652",
+      "RodID": "68",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "653",
+      "RodID": "68",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "654",
+      "RodID": "69",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "655",
+      "RodID": "69",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "656",
+      "RodID": "69",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "657",
+      "RodID": "69",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "658",
+      "RodID": "69",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "659",
+      "RodID": "70",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "660",
+      "RodID": "70",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "661",
+      "RodID": "70",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "662",
+      "RodID": "70",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "663",
+      "RodID": "70",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "664",
+      "RodID": "71",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "665",
+      "RodID": "71",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "666",
+      "RodID": "71",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "667",
+      "RodID": "71",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "668",
+      "RodID": "71",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "669",
+      "RodID": "72",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "670",
+      "RodID": "72",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "671",
+      "RodID": "72",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "672",
+      "RodID": "73",
+      "TaperSize": "1",
+      "TaperWeight": "0.82",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "673",
+      "RodID": "73",
+      "TaperSize": "1.25",
+      "TaperWeight": "1.29",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "674",
+      "RodID": "74",
+      "TaperSize": "1",
+      "TaperWeight": "0.885",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "675",
+      "RodID": "74",
+      "TaperSize": "1.25",
+      "TaperWeight": "1.396",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "676",
+      "RodID": "75",
+      "TaperSize": "0.625",
+      "TaperWeight": "0.333",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "677",
+      "RodID": "76",
+      "TaperSize": "0.99",
+      "TaperWeight": "0.8188",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "678",
+      "RodID": "76",
+      "TaperSize": "1.24",
+      "TaperWeight": "1.2879",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "679",
+      "RodID": "77",
+      "TaperSize": "0.75",
+      "TaperWeight": "0.43125",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "0"
+    },
+    {
+      "TaperID": "680",
+      "RodID": "78",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.12",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "681",
+      "RodID": "78",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.64",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "682",
+      "RodID": "78",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.24",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "683",
+      "RodID": "78",
+      "TaperSize": "1",
+      "TaperWeight": "2.92",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "684",
+      "RodID": "79",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.12",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "685",
+      "RodID": "79",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.64",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "686",
+      "RodID": "79",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.24",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "687",
+      "RodID": "79",
+      "TaperSize": "1",
+      "TaperWeight": "2.92",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "689",
+      "RodID": "80",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.12",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "690",
+      "RodID": "80",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.64",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "691",
+      "RodID": "80",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.24",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "692",
+      "RodID": "80",
+      "TaperSize": "1",
+      "TaperWeight": "2.92",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "0",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "693",
+      "RodID": "81",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "694",
+      "RodID": "81",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "695",
+      "RodID": "81",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "696",
+      "RodID": "81",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "697",
+      "RodID": "82",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "698",
+      "RodID": "82",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "699",
+      "RodID": "82",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "700",
+      "RodID": "82",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "701",
+      "RodID": "83",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "702",
+      "RodID": "83",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "703",
+      "RodID": "83",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "704",
+      "RodID": "83",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "705",
+      "RodID": "84",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "706",
+      "RodID": "84",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "707",
+      "RodID": "84",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "708",
+      "RodID": "84",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "709",
+      "RodID": "85",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "710",
+      "RodID": "85",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "711",
+      "RodID": "85",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "712",
+      "RodID": "85",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "713",
+      "RodID": "86",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "714",
+      "RodID": "86",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "715",
+      "RodID": "86",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "716",
+      "RodID": "86",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "717",
+      "RodID": "87",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "718",
+      "RodID": "87",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "719",
+      "RodID": "87",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "720",
+      "RodID": "87",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "721",
+      "RodID": "88",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "722",
+      "RodID": "88",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "723",
+      "RodID": "88",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "724",
+      "RodID": "88",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "725",
+      "RodID": "89",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "726",
+      "RodID": "89",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "727",
+      "RodID": "89",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "728",
+      "RodID": "89",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "729",
+      "RodID": "90",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "730",
+      "RodID": "90",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "731",
+      "RodID": "90",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "732",
+      "RodID": "90",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "733",
+      "RodID": "91",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "734",
+      "RodID": "91",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "735",
+      "RodID": "91",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "736",
+      "RodID": "91",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "1",
+      "SteelTypeOption": "2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "737",
+      "RodID": "92",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.49",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "738",
+      "RodID": "92",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "739",
+      "RodID": "92",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "740",
+      "RodID": "92",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "741",
+      "RodID": "93",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.49",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "742",
+      "RodID": "93",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "743",
+      "RodID": "93",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "744",
+      "RodID": "93",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "745",
+      "RodID": "94",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.49",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "746",
+      "RodID": "94",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "747",
+      "RodID": "94",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "748",
+      "RodID": "94",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "749",
+      "RodID": "95",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.49",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "750",
+      "RodID": "95",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "751",
+      "RodID": "95",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "752",
+      "RodID": "95",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "753",
+      "RodID": "96",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.49",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "754",
+      "RodID": "96",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "755",
+      "RodID": "96",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "756",
+      "RodID": "96",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "757",
+      "RodID": "97",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "758",
+      "RodID": "97",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "759",
+      "RodID": "97",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "760",
+      "RodID": "97",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "761",
+      "RodID": "97",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "762",
+      "RodID": "98",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "763",
+      "RodID": "98",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "764",
+      "RodID": "98",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "765",
+      "RodID": "99",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.14",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "766",
+      "RodID": "99",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.632",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "767",
+      "RodID": "99",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.192",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "768",
+      "RodID": "99",
+      "TaperSize": "1",
+      "TaperWeight": "2.912",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "769",
+      "RodID": "99",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.612",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "770",
+      "RodID": "100",
+      "TaperSize": "1.322",
+      "TaperWeight": "4.6",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1, 2, 3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "800",
+      "RodID": "101",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.13",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "801",
+      "RodID": "101",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "802",
+      "RodID": "101",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "803",
+      "RodID": "101",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "804",
+      "RodID": "101",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "805",
+      "RodID": "102",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.63",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "806",
+      "RodID": "102",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.22",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "807",
+      "RodID": "102",
+      "TaperSize": "1",
+      "TaperWeight": "2.9",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "808",
+      "RodID": "103",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.63",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "809",
+      "RodID": "103",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.22",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "810",
+      "RodID": "103",
+      "TaperSize": "1",
+      "TaperWeight": "2.9",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "811",
+      "RodID": "104",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "812",
+      "RodID": "104",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "813",
+      "RodID": "104",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "814",
+      "RodID": "104",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "815",
+      "RodID": "105",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "816",
+      "RodID": "105",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "817",
+      "RodID": "105",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "818",
+      "RodID": "105",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "819",
+      "RodID": "106",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "820",
+      "RodID": "106",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "821",
+      "RodID": "106",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "822",
+      "RodID": "107",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "823",
+      "RodID": "107",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "824",
+      "RodID": "107",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "825",
+      "RodID": "107",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "826",
+      "RodID": "108",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "827",
+      "RodID": "108",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "828",
+      "RodID": "108",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "829",
+      "RodID": "109",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "830",
+      "RodID": "109",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "831",
+      "RodID": "109",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "832",
+      "RodID": "109",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "833",
+      "RodID": "110",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "834",
+      "RodID": "110",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "835",
+      "RodID": "110",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "836",
+      "RodID": "110",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "837",
+      "RodID": "111",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "838",
+      "RodID": "111",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "839",
+      "RodID": "111",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "840",
+      "RodID": "111",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "841",
+      "RodID": "112",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "842",
+      "RodID": "112",
+      "TaperSize": "1",
+      "TaperWeight": "2.98",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "843",
+      "RodID": "112",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.69",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "844",
+      "RodID": "113",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "845",
+      "RodID": "113",
+      "TaperSize": "1",
+      "TaperWeight": "2.98",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "846",
+      "RodID": "113",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.69",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "847",
+      "RodID": "114",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "848",
+      "RodID": "114",
+      "TaperSize": "1",
+      "TaperWeight": "2.98",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "849",
+      "RodID": "114",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.69",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "850",
+      "RodID": "115",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "851",
+      "RodID": "115",
+      "TaperSize": "1",
+      "TaperWeight": "2.98",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "852",
+      "RodID": "115",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.69",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "853",
+      "RodID": "116",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "854",
+      "RodID": "116",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "855",
+      "RodID": "116",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "856",
+      "RodID": "116",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "857",
+      "RodID": "116",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "858",
+      "RodID": "117",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "859",
+      "RodID": "117",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "860",
+      "RodID": "117",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "861",
+      "RodID": "117",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "862",
+      "RodID": "117",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "863",
+      "RodID": "118",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "864",
+      "RodID": "118",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "865",
+      "RodID": "118",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "866",
+      "RodID": "118",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "867",
+      "RodID": "118",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "868",
+      "RodID": "119",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "869",
+      "RodID": "119",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "870",
+      "RodID": "119",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "871",
+      "RodID": "119",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "872",
+      "RodID": "119",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "873",
+      "RodID": "120",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "874",
+      "RodID": "120",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "875",
+      "RodID": "120",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "876",
+      "RodID": "120",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "877",
+      "RodID": "120",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "878",
+      "RodID": "121",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "879",
+      "RodID": "121",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "880",
+      "RodID": "121",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "881",
+      "RodID": "121",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "882",
+      "RodID": "121",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "885",
+      "RodID": "125",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.62",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "886",
+      "RodID": "125",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.19",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "887",
+      "RodID": "125",
+      "TaperSize": "1",
+      "TaperWeight": "2.89",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "891",
+      "RodID": "126",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "892",
+      "RodID": "126",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "893",
+      "RodID": "126",
+      "TaperSize": "0.938",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "894",
+      "RodID": "126",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "895",
+      "RodID": "126",
+      "TaperSize": "1.063",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "896",
+      "RodID": "126",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "897",
+      "RodID": "127",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "898",
+      "RodID": "127",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "899",
+      "RodID": "127",
+      "TaperSize": "0.938",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "900",
+      "RodID": "127",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "901",
+      "RodID": "127",
+      "TaperSize": "1.063",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "902",
+      "RodID": "127",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "903",
+      "RodID": "128",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "904",
+      "RodID": "128",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "905",
+      "RodID": "128",
+      "TaperSize": "0.938",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "906",
+      "RodID": "128",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "907",
+      "RodID": "128",
+      "TaperSize": "1.063",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "908",
+      "RodID": "128",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "909",
+      "RodID": "129",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "910",
+      "RodID": "129",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "911",
+      "RodID": "129",
+      "TaperSize": "0.938",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "912",
+      "RodID": "129",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "913",
+      "RodID": "129",
+      "TaperSize": "1.063",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "914",
+      "RodID": "129",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "915",
+      "RodID": "130",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "916",
+      "RodID": "130",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "917",
+      "RodID": "130",
+      "TaperSize": "0.938",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "918",
+      "RodID": "130",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "919",
+      "RodID": "130",
+      "TaperSize": "1.063",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "920",
+      "RodID": "130",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "921",
+      "RodID": "131",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "922",
+      "RodID": "131",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "923",
+      "RodID": "131",
+      "TaperSize": "0.938",
+      "TaperWeight": "2.35",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "924",
+      "RodID": "131",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "925",
+      "RodID": "131",
+      "TaperSize": "1.063",
+      "TaperWeight": "3.01",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "926",
+      "RodID": "131",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.38",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "927",
+      "RodID": "132",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "928",
+      "RodID": "132",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "929",
+      "RodID": "132",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "930",
+      "RodID": "132",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "931",
+      "RodID": "133",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "932",
+      "RodID": "133",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "933",
+      "RodID": "133",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "934",
+      "RodID": "133",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "935",
+      "RodID": "134",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "936",
+      "RodID": "134",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "937",
+      "RodID": "134",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "938",
+      "RodID": "134",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "939",
+      "RodID": "135",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "940",
+      "RodID": "135",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "941",
+      "RodID": "135",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "942",
+      "RodID": "135",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "943",
+      "RodID": "136",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "944",
+      "RodID": "136",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "945",
+      "RodID": "136",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "946",
+      "RodID": "136",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "947",
+      "RodID": "137",
+      "TaperSize": "0.813",
+      "TaperWeight": "1.76",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "948",
+      "RodID": "137",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.04",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "949",
+      "RodID": "137",
+      "TaperSize": "1",
+      "TaperWeight": "2.67",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "950",
+      "RodID": "137",
+      "TaperSize": "1.156",
+      "TaperWeight": "3.57",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "951",
+      "RodID": "138",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "952",
+      "RodID": "138",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "953",
+      "RodID": "138",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "954",
+      "RodID": "138",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "955",
+      "RodID": "138",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "956",
+      "RodID": "104",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "957",
+      "RodID": "105",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "958",
+      "RodID": "106",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "959",
+      "RodID": "106",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "960",
+      "RodID": "107",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "961",
+      "RodID": "108",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "962",
+      "RodID": "108",
+      "TaperSize": "1.1875",
+      "TaperWeight": "3.78",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "963",
+      "RodID": "109",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "964",
+      "RodID": "110",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "965",
+      "RodID": "111",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.5",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "966",
+      "RodID": "139",
+      "TaperSize": "0.625",
+      "TaperWeight": "1.114",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "967",
+      "RodID": "139",
+      "TaperSize": "0.75",
+      "TaperWeight": "1.634",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "968",
+      "RodID": "139",
+      "TaperSize": "0.875",
+      "TaperWeight": "2.224",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "969",
+      "RodID": "139",
+      "TaperSize": "1",
+      "TaperWeight": "2.904",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    },
+    {
+      "TaperID": "970",
+      "RodID": "139",
+      "TaperSize": "1.125",
+      "TaperWeight": "3.676",
+      "isDiscontinued": "0",
+      "SteelTypeOption": "1,2,3",
+      "isSinkerBar": "1",
+      "isRegularRod": "1"
+    }
+  ]
+}

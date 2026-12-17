@@ -1,0 +1,85 @@
+{
+  "columns": [
+    "ID",
+    "FiberGlassRodTypeID",
+    "MinStressLimit",
+    "StressRange",
+    "StressCalcFactor",
+    "StressFactor",
+    "StressMultiplyFactor"
+  ],
+  "records": [
+    {
+      "ID": "1",
+      "FiberGlassRodTypeID": "66",
+      "MinStressLimit": "0",
+      "StressRange": "5000",
+      "StressCalcFactor": "22500,27500",
+      "StressFactor": "0.25",
+      "StressMultiplyFactor": "1"
+    },
+    {
+      "ID": "2",
+      "FiberGlassRodTypeID": "20",
+      "MinStressLimit": "1000",
+      "StressRange": "6300",
+      "StressCalcFactor": "14500,27500",
+      "StressFactor": "2.1,0.25",
+      "StressMultiplyFactor": "1"
+    },
+    {
+      "ID": "3",
+      "FiberGlassRodTypeID": "59",
+      "MinStressLimit": "0",
+      "StressRange": "",
+      "StressCalcFactor": "27500",
+      "StressFactor": "0.3125",
+      "StressMultiplyFactor": "1"
+    },
+    {
+      "ID": "4",
+      "FiberGlassRodTypeID": "73",
+      "MinStressLimit": "1000",
+      "StressRange": "",
+      "StressCalcFactor": "32500",
+      "StressFactor": "0.35",
+      "StressMultiplyFactor": "1"
+    },
+    {
+      "ID": "5",
+      "FiberGlassRodTypeID": "74",
+      "MinStressLimit": "1000",
+      "StressRange": "5000,10332,35000",
+      "StressCalcFactor": "16500,25000,29666",
+      "StressFactor": "2.1,0.875,0.2162",
+      "StressMultiplyFactor": "1"
+    },
+    {
+      "ID": "6",
+      "FiberGlassRodTypeID": "75",
+      "MinStressLimit": "0",
+      "StressRange": "",
+      "StressCalcFactor": "119898",
+      "StressFactor": "0.148",
+      "StressMultiplyFactor": "1"
+    },
+    {
+      "ID": "7",
+      "FiberGlassRodTypeID": "76",
+      "MinStressLimit": "0",
+      "StressRange": "6300",
+      "StressCalcFactor": "14500,27750",
+      "StressFactor": "2.1,0.25",
+      "StressMultiplyFactor": "1"
+    },
+    {
+      "ID": "8",
+      "FiberGlassRodTypeID": "77",
+      "MinStressLimit": "0",
+      "StressRange": "0",
+      "StressCalcFactor": "47000",
+      "StressFactor": "0",
+      "StressMultiplyFactor": "0"
+    }
+  ]
+}

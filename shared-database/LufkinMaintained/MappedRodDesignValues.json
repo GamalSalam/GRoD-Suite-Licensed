@@ -1,0 +1,2584 @@
+{
+  "columns": [
+    "ID",
+    "MappedID",
+    "DiamNumber",
+    "PercentRodLength"
+  ],
+  "records": [
+    {
+      "ID": "1",
+      "MappedID": "1",
+      "DiamNumber": "5",
+      "PercentRodLength": "1"
+    },
+    {
+      "ID": "2",
+      "MappedID": "2",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.446"
+    },
+    {
+      "ID": "3",
+      "MappedID": "2",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.554"
+    },
+    {
+      "ID": "4",
+      "MappedID": "3",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.495"
+    },
+    {
+      "ID": "5",
+      "MappedID": "3",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.505"
+    },
+    {
+      "ID": "6",
+      "MappedID": "4",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.564"
+    },
+    {
+      "ID": "7",
+      "MappedID": "4",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.436"
+    },
+    {
+      "ID": "8",
+      "MappedID": "5",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.646"
+    },
+    {
+      "ID": "9",
+      "MappedID": "5",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.354"
+    },
+    {
+      "ID": "10",
+      "MappedID": "6",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.737"
+    },
+    {
+      "ID": "11",
+      "MappedID": "6",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.263"
+    },
+    {
+      "ID": "12",
+      "MappedID": "7",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.834"
+    },
+    {
+      "ID": "13",
+      "MappedID": "7",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.166"
+    },
+    {
+      "ID": "14",
+      "MappedID": "8",
+      "DiamNumber": "4",
+      "PercentRodLength": "1"
+    },
+    {
+      "ID": "15",
+      "MappedID": "9",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.333"
+    },
+    {
+      "ID": "16",
+      "MappedID": "9",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.332"
+    },
+    {
+      "ID": "17",
+      "MappedID": "9",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.335"
+    },
+    {
+      "ID": "18",
+      "MappedID": "10",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.372"
+    },
+    {
+      "ID": "19",
+      "MappedID": "10",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.359"
+    },
+    {
+      "ID": "20",
+      "MappedID": "10",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.269"
+    },
+    {
+      "ID": "21",
+      "MappedID": "11",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.423"
+    },
+    {
+      "ID": "22",
+      "MappedID": "11",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.404"
+    },
+    {
+      "ID": "23",
+      "MappedID": "11",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.173"
+    },
+    {
+      "ID": "24",
+      "MappedID": "12",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.344"
+    },
+    {
+      "ID": "25",
+      "MappedID": "12",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.656"
+    },
+    {
+      "ID": "26",
+      "MappedID": "13",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.373"
+    },
+    {
+      "ID": "27",
+      "MappedID": "13",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.627"
+    },
+    {
+      "ID": "28",
+      "MappedID": "14",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.418"
+    },
+    {
+      "ID": "29",
+      "MappedID": "14",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.582"
+    },
+    {
+      "ID": "30",
+      "MappedID": "15",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.429"
+    },
+    {
+      "ID": "31",
+      "MappedID": "15",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.531"
+    },
+    {
+      "ID": "32",
+      "MappedID": "16",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.52"
+    },
+    {
+      "ID": "33",
+      "MappedID": "16",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.48"
+    },
+    {
+      "ID": "34",
+      "MappedID": "17",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.584"
+    },
+    {
+      "ID": "35",
+      "MappedID": "17",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.416"
+    },
+    {
+      "ID": "36",
+      "MappedID": "18",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.652"
+    },
+    {
+      "ID": "37",
+      "MappedID": "18",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.348"
+    },
+    {
+      "ID": "38",
+      "MappedID": "19",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.725"
+    },
+    {
+      "ID": "39",
+      "MappedID": "19",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.275"
+    },
+    {
+      "ID": "40",
+      "MappedID": "20",
+      "DiamNumber": "3",
+      "PercentRodLength": "1"
+    },
+    {
+      "ID": "41",
+      "MappedID": "21",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.27"
+    },
+    {
+      "ID": "42",
+      "MappedID": "21",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.274"
+    },
+    {
+      "ID": "43",
+      "MappedID": "21",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.456"
+    },
+    {
+      "ID": "44",
+      "MappedID": "22",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.294"
+    },
+    {
+      "ID": "45",
+      "MappedID": "22",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.298"
+    },
+    {
+      "ID": "46",
+      "MappedID": "22",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.408"
+    },
+    {
+      "ID": "47",
+      "MappedID": "23",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.333"
+    },
+    {
+      "ID": "48",
+      "MappedID": "23",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.333"
+    },
+    {
+      "ID": "49",
+      "MappedID": "23",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.334"
+    },
+    {
+      "ID": "50",
+      "MappedID": "24",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.375"
+    },
+    {
+      "ID": "51",
+      "MappedID": "24",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.37"
+    },
+    {
+      "ID": "52",
+      "MappedID": "24",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.255"
+    },
+    {
+      "ID": "53",
+      "MappedID": "25",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.424"
+    },
+    {
+      "ID": "54",
+      "MappedID": "25",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.413"
+    },
+    {
+      "ID": "55",
+      "MappedID": "25",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.163"
+    },
+    {
+      "ID": "56",
+      "MappedID": "26",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.285"
+    },
+    {
+      "ID": "57",
+      "MappedID": "26",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.715"
+    },
+    {
+      "ID": "58",
+      "MappedID": "27",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.306"
+    },
+    {
+      "ID": "59",
+      "MappedID": "27",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.694"
+    },
+    {
+      "ID": "60",
+      "MappedID": "28",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.338"
+    },
+    {
+      "ID": "61",
+      "MappedID": "28",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.662"
+    },
+    {
+      "ID": "62",
+      "MappedID": "29",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.375"
+    },
+    {
+      "ID": "63",
+      "MappedID": "29",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.625"
+    },
+    {
+      "ID": "64",
+      "MappedID": "30",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.417"
+    },
+    {
+      "ID": "65",
+      "MappedID": "30",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.583"
+    },
+    {
+      "ID": "66",
+      "MappedID": "31",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.465"
+    },
+    {
+      "ID": "67",
+      "MappedID": "31",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.535"
+    },
+    {
+      "ID": "68",
+      "MappedID": "32",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.508"
+    },
+    {
+      "ID": "69",
+      "MappedID": "32",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.492"
+    },
+    {
+      "ID": "70",
+      "MappedID": "33",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.565"
+    },
+    {
+      "ID": "71",
+      "MappedID": "33",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.435"
+    },
+    {
+      "ID": "72",
+      "MappedID": "34",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.687"
+    },
+    {
+      "ID": "73",
+      "MappedID": "34",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.313"
+    },
+    {
+      "ID": "74",
+      "MappedID": "35",
+      "DiamNumber": "2",
+      "PercentRodLength": "1"
+    },
+    {
+      "ID": "75",
+      "MappedID": "36",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.226"
+    },
+    {
+      "ID": "76",
+      "MappedID": "36",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.231"
+    },
+    {
+      "ID": "77",
+      "MappedID": "36",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.543"
+    },
+    {
+      "ID": "78",
+      "MappedID": "37",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.243"
+    },
+    {
+      "ID": "79",
+      "MappedID": "37",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.245"
+    },
+    {
+      "ID": "80",
+      "MappedID": "37",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.512"
+    },
+    {
+      "ID": "81",
+      "MappedID": "38",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.268"
+    },
+    {
+      "ID": "82",
+      "MappedID": "38",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.27"
+    },
+    {
+      "ID": "83",
+      "MappedID": "38",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.462"
+    },
+    {
+      "ID": "84",
+      "MappedID": "39",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.294"
+    },
+    {
+      "ID": "85",
+      "MappedID": "39",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "86",
+      "MappedID": "39",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.406"
+    },
+    {
+      "ID": "87",
+      "MappedID": "40",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.328"
+    },
+    {
+      "ID": "88",
+      "MappedID": "40",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.333"
+    },
+    {
+      "ID": "89",
+      "MappedID": "40",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.339"
+    },
+    {
+      "ID": "90",
+      "MappedID": "41",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.369"
+    },
+    {
+      "ID": "91",
+      "MappedID": "41",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.36"
+    },
+    {
+      "ID": "92",
+      "MappedID": "41",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.271"
+    },
+    {
+      "ID": "93",
+      "MappedID": "42",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.406"
+    },
+    {
+      "ID": "94",
+      "MappedID": "42",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.397"
+    },
+    {
+      "ID": "95",
+      "MappedID": "42",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.197"
+    },
+    {
+      "ID": "96",
+      "MappedID": "43",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.243"
+    },
+    {
+      "ID": "97",
+      "MappedID": "43",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.757"
+    },
+    {
+      "ID": "98",
+      "MappedID": "44",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.257"
+    },
+    {
+      "ID": "99",
+      "MappedID": "44",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.743"
+    },
+    {
+      "ID": "100",
+      "MappedID": "45",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.277"
+    },
+    {
+      "ID": "101",
+      "MappedID": "45",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.723"
+    },
+    {
+      "ID": "102",
+      "MappedID": "46",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.303"
+    },
+    {
+      "ID": "103",
+      "MappedID": "46",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.697"
+    },
+    {
+      "ID": "104",
+      "MappedID": "47",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.332"
+    },
+    {
+      "ID": "105",
+      "MappedID": "47",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.668"
+    },
+    {
+      "ID": "106",
+      "MappedID": "48",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.364"
+    },
+    {
+      "ID": "107",
+      "MappedID": "48",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.636"
+    },
+    {
+      "ID": "108",
+      "MappedID": "49",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.399"
+    },
+    {
+      "ID": "109",
+      "MappedID": "49",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.601"
+    },
+    {
+      "ID": "110",
+      "MappedID": "50",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.439"
+    },
+    {
+      "ID": "111",
+      "MappedID": "50",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.561"
+    },
+    {
+      "ID": "112",
+      "MappedID": "51",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.516"
+    },
+    {
+      "ID": "113",
+      "MappedID": "51",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.484"
+    },
+    {
+      "ID": "114",
+      "MappedID": "52",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.612"
+    },
+    {
+      "ID": "115",
+      "MappedID": "52",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.388"
+    },
+    {
+      "ID": "116",
+      "MappedID": "53",
+      "DiamNumber": "1",
+      "PercentRodLength": "1"
+    },
+    {
+      "ID": "117",
+      "MappedID": "54",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "118",
+      "MappedID": "54",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "119",
+      "MappedID": "55",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "120",
+      "MappedID": "55",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "121",
+      "MappedID": "56",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "122",
+      "MappedID": "56",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "123",
+      "MappedID": "57",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "124",
+      "MappedID": "57",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "125",
+      "MappedID": "58",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "126",
+      "MappedID": "58",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "127",
+      "MappedID": "59",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "128",
+      "MappedID": "59",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "129",
+      "MappedID": "60",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "130",
+      "MappedID": "60",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "131",
+      "MappedID": "61",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "132",
+      "MappedID": "61",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "133",
+      "MappedID": "62",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "134",
+      "MappedID": "62",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "135",
+      "MappedID": "63",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "136",
+      "MappedID": "63",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "137",
+      "MappedID": "64",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "138",
+      "MappedID": "64",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "139",
+      "MappedID": "65",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "140",
+      "MappedID": "65",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "141",
+      "MappedID": "66",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "142",
+      "MappedID": "66",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "143",
+      "MappedID": "67",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "144",
+      "MappedID": "67",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "145",
+      "MappedID": "68",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "146",
+      "MappedID": "68",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "147",
+      "MappedID": "69",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "148",
+      "MappedID": "69",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "149",
+      "MappedID": "70",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "150",
+      "MappedID": "70",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "151",
+      "MappedID": "71",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "152",
+      "MappedID": "71",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "153",
+      "MappedID": "72",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "154",
+      "MappedID": "72",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "155",
+      "MappedID": "73",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "156",
+      "MappedID": "73",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "157",
+      "MappedID": "74",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "158",
+      "MappedID": "74",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "159",
+      "MappedID": "75",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "160",
+      "MappedID": "75",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "161",
+      "MappedID": "76",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "162",
+      "MappedID": "76",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "163",
+      "MappedID": "77",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "164",
+      "MappedID": "77",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "165",
+      "MappedID": "78",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "166",
+      "MappedID": "78",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "167",
+      "MappedID": "79",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "168",
+      "MappedID": "79",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "169",
+      "MappedID": "80",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "170",
+      "MappedID": "80",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "171",
+      "MappedID": "81",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "172",
+      "MappedID": "81",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "173",
+      "MappedID": "82",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "174",
+      "MappedID": "82",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "175",
+      "MappedID": "83",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "176",
+      "MappedID": "83",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.35"
+    },
+    {
+      "ID": "177",
+      "MappedID": "83",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.35"
+    },
+    {
+      "ID": "178",
+      "MappedID": "84",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "179",
+      "MappedID": "84",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "180",
+      "MappedID": "84",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "181",
+      "MappedID": "85",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "182",
+      "MappedID": "85",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "183",
+      "MappedID": "85",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "184",
+      "MappedID": "86",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "185",
+      "MappedID": "86",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "186",
+      "MappedID": "86",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "187",
+      "MappedID": "87",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "188",
+      "MappedID": "87",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "189",
+      "MappedID": "88",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "190",
+      "MappedID": "88",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "191",
+      "MappedID": "89",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "192",
+      "MappedID": "89",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "193",
+      "MappedID": "90",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "194",
+      "MappedID": "90",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "195",
+      "MappedID": "91",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "196",
+      "MappedID": "91",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "197",
+      "MappedID": "92",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "198",
+      "MappedID": "92",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "199",
+      "MappedID": "93",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "200",
+      "MappedID": "93",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "201",
+      "MappedID": "94",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "202",
+      "MappedID": "94",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "203",
+      "MappedID": "95",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "204",
+      "MappedID": "95",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "205",
+      "MappedID": "96",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "206",
+      "MappedID": "96",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "207",
+      "MappedID": "97",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "208",
+      "MappedID": "97",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.35"
+    },
+    {
+      "ID": "209",
+      "MappedID": "97",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.35"
+    },
+    {
+      "ID": "210",
+      "MappedID": "98",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "211",
+      "MappedID": "98",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "212",
+      "MappedID": "98",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "213",
+      "MappedID": "99",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "214",
+      "MappedID": "99",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "215",
+      "MappedID": "99",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "216",
+      "MappedID": "100",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "217",
+      "MappedID": "100",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "218",
+      "MappedID": "100",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "219",
+      "MappedID": "101",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "220",
+      "MappedID": "101",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.15"
+    },
+    {
+      "ID": "221",
+      "MappedID": "101",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.15"
+    },
+    {
+      "ID": "222",
+      "MappedID": "102",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "223",
+      "MappedID": "102",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.24"
+    },
+    {
+      "ID": "224",
+      "MappedID": "102",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.23"
+    },
+    {
+      "ID": "225",
+      "MappedID": "102",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.23"
+    },
+    {
+      "ID": "226",
+      "MappedID": "103",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "227",
+      "MappedID": "103",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "228",
+      "MappedID": "103",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "229",
+      "MappedID": "103",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "230",
+      "MappedID": "104",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "231",
+      "MappedID": "104",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.17"
+    },
+    {
+      "ID": "232",
+      "MappedID": "104",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.17"
+    },
+    {
+      "ID": "233",
+      "MappedID": "104",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.16"
+    },
+    {
+      "ID": "234",
+      "MappedID": "105",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "235",
+      "MappedID": "105",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.14"
+    },
+    {
+      "ID": "236",
+      "MappedID": "105",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.13"
+    },
+    {
+      "ID": "237",
+      "MappedID": "105",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.13"
+    },
+    {
+      "ID": "238",
+      "MappedID": "106",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "239",
+      "MappedID": "106",
+      "DiamNumber": "7",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "240",
+      "MappedID": "107",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "241",
+      "MappedID": "107",
+      "DiamNumber": "7",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "242",
+      "MappedID": "108",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "243",
+      "MappedID": "108",
+      "DiamNumber": "7",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "244",
+      "MappedID": "109",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "245",
+      "MappedID": "109",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "246",
+      "MappedID": "110",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "247",
+      "MappedID": "110",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "248",
+      "MappedID": "111",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "249",
+      "MappedID": "111",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "250",
+      "MappedID": "112",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "251",
+      "MappedID": "112",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "252",
+      "MappedID": "113",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "253",
+      "MappedID": "113",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "254",
+      "MappedID": "114",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "255",
+      "MappedID": "114",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "256",
+      "MappedID": "115",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "257",
+      "MappedID": "115",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "258",
+      "MappedID": "116",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "259",
+      "MappedID": "116",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "260",
+      "MappedID": "117",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "261",
+      "MappedID": "117",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "262",
+      "MappedID": "118",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "263",
+      "MappedID": "118",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "264",
+      "MappedID": "119",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "265",
+      "MappedID": "119",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "266",
+      "MappedID": "120",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "267",
+      "MappedID": "120",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "268",
+      "MappedID": "121",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "269",
+      "MappedID": "121",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "270",
+      "MappedID": "122",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "271",
+      "MappedID": "122",
+      "DiamNumber": "6",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "272",
+      "MappedID": "123",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "273",
+      "MappedID": "123",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "274",
+      "MappedID": "124",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "275",
+      "MappedID": "124",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "276",
+      "MappedID": "125",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "277",
+      "MappedID": "125",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "278",
+      "MappedID": "126",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.935"
+    },
+    {
+      "ID": "279",
+      "MappedID": "126",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.065"
+    },
+    {
+      "ID": "280",
+      "MappedID": "127",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.881"
+    },
+    {
+      "ID": "281",
+      "MappedID": "127",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.119"
+    },
+    {
+      "ID": "282",
+      "MappedID": "128",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.469"
+    },
+    {
+      "ID": "283",
+      "MappedID": "128",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.458"
+    },
+    {
+      "ID": "284",
+      "MappedID": "128",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.0072"
+    },
+    {
+      "ID": "285",
+      "MappedID": "129",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.823"
+    },
+    {
+      "ID": "286",
+      "MappedID": "129",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.177"
+    },
+    {
+      "ID": "287",
+      "MappedID": "130",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.222"
+    },
+    {
+      "ID": "288",
+      "MappedID": "130",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.224"
+    },
+    {
+      "ID": "289",
+      "MappedID": "130",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.224"
+    },
+    {
+      "ID": "290",
+      "MappedID": "130",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "291",
+      "MappedID": "131",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.239"
+    },
+    {
+      "ID": "292",
+      "MappedID": "131",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.242"
+    },
+    {
+      "ID": "293",
+      "MappedID": "131",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.243"
+    },
+    {
+      "ID": "294",
+      "MappedID": "131",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.276"
+    },
+    {
+      "ID": "295",
+      "MappedID": "132",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.267"
+    },
+    {
+      "ID": "296",
+      "MappedID": "132",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.274"
+    },
+    {
+      "ID": "297",
+      "MappedID": "132",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.268"
+    },
+    {
+      "ID": "298",
+      "MappedID": "132",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.192"
+    },
+    {
+      "ID": "299",
+      "MappedID": "133",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.296"
+    },
+    {
+      "ID": "300",
+      "MappedID": "133",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.304"
+    },
+    {
+      "ID": "301",
+      "MappedID": "133",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.295"
+    },
+    {
+      "ID": "302",
+      "MappedID": "133",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.105"
+    },
+    {
+      "ID": "303",
+      "MappedID": "134",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.445"
+    },
+    {
+      "ID": "304",
+      "MappedID": "134",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.433"
+    },
+    {
+      "ID": "305",
+      "MappedID": "134",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.122"
+    },
+    {
+      "ID": "306",
+      "MappedID": "135",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.836"
+    },
+    {
+      "ID": "307",
+      "MappedID": "135",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.164"
+    },
+    {
+      "ID": "308",
+      "MappedID": "136",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.191"
+    },
+    {
+      "ID": "309",
+      "MappedID": "136",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.192"
+    },
+    {
+      "ID": "310",
+      "MappedID": "136",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.195"
+    },
+    {
+      "ID": "311",
+      "MappedID": "136",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.423"
+    },
+    {
+      "ID": "312",
+      "MappedID": "137",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.205"
+    },
+    {
+      "ID": "313",
+      "MappedID": "137",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.205"
+    },
+    {
+      "ID": "314",
+      "MappedID": "137",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.207"
+    },
+    {
+      "ID": "315",
+      "MappedID": "137",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.383"
+    },
+    {
+      "ID": "316",
+      "MappedID": "138",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.224"
+    },
+    {
+      "ID": "317",
+      "MappedID": "138",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.225"
+    },
+    {
+      "ID": "318",
+      "MappedID": "138",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.228"
+    },
+    {
+      "ID": "319",
+      "MappedID": "138",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.323"
+    },
+    {
+      "ID": "320",
+      "MappedID": "139",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.248"
+    },
+    {
+      "ID": "321",
+      "MappedID": "139",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.251"
+    },
+    {
+      "ID": "322",
+      "MappedID": "139",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.251"
+    },
+    {
+      "ID": "323",
+      "MappedID": "139",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "324",
+      "MappedID": "140",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.271"
+    },
+    {
+      "ID": "325",
+      "MappedID": "140",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.279"
+    },
+    {
+      "ID": "326",
+      "MappedID": "140",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.274"
+    },
+    {
+      "ID": "327",
+      "MappedID": "140",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.176"
+    },
+    {
+      "ID": "328",
+      "MappedID": "141",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.296"
+    },
+    {
+      "ID": "329",
+      "MappedID": "141",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.307"
+    },
+    {
+      "ID": "330",
+      "MappedID": "141",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.298"
+    },
+    {
+      "ID": "331",
+      "MappedID": "141",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.098"
+    },
+    {
+      "ID": "332",
+      "MappedID": "142",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.196"
+    },
+    {
+      "ID": "333",
+      "MappedID": "142",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.2"
+    },
+    {
+      "ID": "334",
+      "MappedID": "142",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.603"
+    },
+    {
+      "ID": "335",
+      "MappedID": "143",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.208"
+    },
+    {
+      "ID": "336",
+      "MappedID": "143",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.212"
+    },
+    {
+      "ID": "337",
+      "MappedID": "143",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.58"
+    },
+    {
+      "ID": "338",
+      "MappedID": "144",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.225"
+    },
+    {
+      "ID": "339",
+      "MappedID": "144",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.23"
+    },
+    {
+      "ID": "340",
+      "MappedID": "144",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.545"
+    },
+    {
+      "ID": "341",
+      "MappedID": "145",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.245"
+    },
+    {
+      "ID": "342",
+      "MappedID": "145",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "343",
+      "MappedID": "145",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.505"
+    },
+    {
+      "ID": "344",
+      "MappedID": "146",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.268"
+    },
+    {
+      "ID": "345",
+      "MappedID": "146",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.274"
+    },
+    {
+      "ID": "346",
+      "MappedID": "146",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.457"
+    },
+    {
+      "ID": "347",
+      "MappedID": "147",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.294"
+    },
+    {
+      "ID": "348",
+      "MappedID": "147",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.302"
+    },
+    {
+      "ID": "349",
+      "MappedID": "147",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.404"
+    },
+    {
+      "ID": "350",
+      "MappedID": "148",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.325"
+    },
+    {
+      "ID": "351",
+      "MappedID": "148",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.331"
+    },
+    {
+      "ID": "352",
+      "MappedID": "148",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.344"
+    },
+    {
+      "ID": "353",
+      "MappedID": "149",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.361"
+    },
+    {
+      "ID": "354",
+      "MappedID": "149",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.353"
+    },
+    {
+      "ID": "355",
+      "MappedID": "149",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.286"
+    },
+    {
+      "ID": "356",
+      "MappedID": "150",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.429"
+    },
+    {
+      "ID": "357",
+      "MappedID": "150",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.419"
+    },
+    {
+      "ID": "358",
+      "MappedID": "150",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.152"
+    },
+    {
+      "ID": "359",
+      "MappedID": "151",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.212"
+    },
+    {
+      "ID": "360",
+      "MappedID": "151",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.788"
+    },
+    {
+      "ID": "361",
+      "MappedID": "152",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.222"
+    },
+    {
+      "ID": "362",
+      "MappedID": "152",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.778"
+    },
+    {
+      "ID": "363",
+      "MappedID": "153",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.238"
+    },
+    {
+      "ID": "364",
+      "MappedID": "153",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.762"
+    },
+    {
+      "ID": "365",
+      "MappedID": "154",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.257"
+    },
+    {
+      "ID": "366",
+      "MappedID": "154",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.743"
+    },
+    {
+      "ID": "367",
+      "MappedID": "155",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.277"
+    },
+    {
+      "ID": "368",
+      "MappedID": "155",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.723"
+    },
+    {
+      "ID": "369",
+      "MappedID": "156",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.301"
+    },
+    {
+      "ID": "370",
+      "MappedID": "156",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.699"
+    },
+    {
+      "ID": "371",
+      "MappedID": "157",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.327"
+    },
+    {
+      "ID": "372",
+      "MappedID": "157",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.673"
+    },
+    {
+      "ID": "373",
+      "MappedID": "158",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.356"
+    },
+    {
+      "ID": "374",
+      "MappedID": "158",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.644"
+    },
+    {
+      "ID": "375",
+      "MappedID": "159",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.422"
+    },
+    {
+      "ID": "376",
+      "MappedID": "159",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.578"
+    },
+    {
+      "ID": "377",
+      "MappedID": "160",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.497"
+    },
+    {
+      "ID": "378",
+      "MappedID": "160",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.503"
+    },
+    {
+      "ID": "379",
+      "MappedID": "161",
+      "DiamNumber": "0",
+      "PercentRodLength": "0.657"
+    },
+    {
+      "ID": "380",
+      "MappedID": "161",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.343"
+    },
+    {
+      "ID": "381",
+      "MappedID": "162",
+      "DiamNumber": "0",
+      "PercentRodLength": "1"
+    },
+    {
+      "ID": "382",
+      "MappedID": "192",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "383",
+      "MappedID": "192",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "384",
+      "MappedID": "193",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "385",
+      "MappedID": "193",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "386",
+      "MappedID": "194",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "387",
+      "MappedID": "194",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "388",
+      "MappedID": "195",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "389",
+      "MappedID": "195",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "390",
+      "MappedID": "196",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "391",
+      "MappedID": "196",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "392",
+      "MappedID": "197",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "393",
+      "MappedID": "197",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "394",
+      "MappedID": "198",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "395",
+      "MappedID": "198",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "396",
+      "MappedID": "199",
+      "DiamNumber": "3",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "397",
+      "MappedID": "199",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "398",
+      "MappedID": "200",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "399",
+      "MappedID": "200",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "400",
+      "MappedID": "201",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "401",
+      "MappedID": "201",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "402",
+      "MappedID": "202",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "403",
+      "MappedID": "202",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "404",
+      "MappedID": "203",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "405",
+      "MappedID": "203",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "406",
+      "MappedID": "204",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "407",
+      "MappedID": "204",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "408",
+      "MappedID": "205",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "409",
+      "MappedID": "205",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "410",
+      "MappedID": "206",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.6"
+    },
+    {
+      "ID": "411",
+      "MappedID": "206",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.4"
+    },
+    {
+      "ID": "412",
+      "MappedID": "207",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "413",
+      "MappedID": "207",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "414",
+      "MappedID": "208",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.7"
+    },
+    {
+      "ID": "415",
+      "MappedID": "208",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.3"
+    },
+    {
+      "ID": "416",
+      "MappedID": "209",
+      "DiamNumber": "2",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "417",
+      "MappedID": "209",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "418",
+      "MappedID": "210",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "419",
+      "MappedID": "210",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "420",
+      "MappedID": "211",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "421",
+      "MappedID": "211",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.5"
+    },
+    {
+      "ID": "422",
+      "MappedID": "212",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "423",
+      "MappedID": "212",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "424",
+      "MappedID": "213",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.67"
+    },
+    {
+      "ID": "425",
+      "MappedID": "213",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.33"
+    },
+    {
+      "ID": "426",
+      "MappedID": "214",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "427",
+      "MappedID": "214",
+      "DiamNumber": "5",
+      "PercentRodLength": "0.25"
+    },
+    {
+      "ID": "428",
+      "MappedID": "215",
+      "DiamNumber": "1",
+      "PercentRodLength": "0.75"
+    },
+    {
+      "ID": "429",
+      "MappedID": "215",
+      "DiamNumber": "4",
+      "PercentRodLength": "0.25"
+    }
+  ]
+}

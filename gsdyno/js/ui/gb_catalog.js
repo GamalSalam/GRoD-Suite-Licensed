@@ -36,33 +36,44 @@
     if (!key) return null;
     if (custom.units[key]) return Object.assign({ custom: true }, custom.units[key]);
     const u = server.units.find((x) => x.unitKey === key);
-    return u ? { unitKey: u.unitKey, unitDesc: u.unitDesc, custom: false } : null;
+    return u ? Object.assign({ custom: false }, u) : null;
   }
   function getStrokes(key) {
     if (!key) return [];
     const map = new Map();
-    (server.strokes[key] || []).forEach((sl) => map.set(sl, { sl, r: null, custom: false }));
+    (server.strokes[key] || []).forEach((stroke) => map.set(stroke.sl, { ...stroke, custom: false }));
     (custom.strokes[key] || []).forEach((s) => map.set(s.sl, { sl: s.sl, r: s.r, custom: true }));
     return Array.from(map.values()).sort((a, b) => b.sl - a.sl);
   }
-  function getCounterweights() {
+  function getCounterweights(unitKey = '') {
     const map = new Map();
+    const units = unitKey ? server.units.filter((u) => u.unitKey === unitKey) : server.units;
+    units.forEach((u) => (u.masterWeights || []).forEach((c) => map.set(c.id, Object.assign({ cwType: c.name, weight: c.weightLb, armLength: 0 }, c))));
     server.counterweights.forEach((c) => map.set(c.cwType, c));
-    Object.values(custom.counterweights).forEach((c) => map.set(c.cwType, c));
+    const isSharedUnit = unitKey && server.units.some((u) => u.unitKey === unitKey);
+    if (!isSharedUnit) Object.values(custom.counterweights).forEach((c) => map.set(c.cwType, c));
     return Array.from(map.values());
   }
-  const getCounterweight = (t) => (t ? getCounterweights().find((c) => c.cwType === t) || null : null);
+  const getCounterweight = (t, unitKey = '') => (t ? getCounterweights(unitKey).find((c) => String(c.id ?? c.cwType) === String(t) || c.cwType === t) || null : null);
+  function getAuxiliaryWeights(unitKey, masterId) {
+    const unit = server.units.find((u) => u.unitKey === unitKey);
+    const master = unit?.masterWeights?.find((w) => String(w.id) === String(masterId));
+    return master?.auxWeights || [];
+  }
+  function getAuxiliaryWeight(id, unitKey, masterId) {
+    return getAuxiliaryWeights(unitKey, masterId).find((w) => String(w.id) === String(id)) || null;
+  }
 
   function getSummary() {
     const nCustom = Object.keys(custom.units).length + Object.keys(custom.counterweights).length;
     return {
-      source: nCustom ? `secure server + ${nCustom} custom` : 'secure server',
+      source: nCustom ? `shared database + ${nCustom} custom` : 'shared database',
       unitCount: getUnits().length,
       cwCount: getCounterweights().length
     };
   }
 
-  /* Fields that identify unit + stroke in a request (geometry never leaves the server for built-in units) */
+  /* Shared catalog geometry is sent to the protected solver with each request. */
   function unitStrokeFields(unitKey, strokeLength) {
     const u = getUnit(unitKey);
     if (!u) return {};
@@ -72,16 +83,20 @@
       const { unitKey: uk, unitDesc, gbRating, structLoad, A, P, C, I, K, crankLength, crankEffect, B_Unbal } = u;
       out.customUnit = { unitKey: uk, unitDesc, gbRating, structLoad, A, P, C, I, K, crankLength, crankEffect, B_Unbal };
     } else {
-      out.unitKey = unitKey;
+      const { unitKey: uk, unitDesc, gbRating, structLoad, A, P, C, I, K, crankLength, crankEffect, B_Unbal } = u;
+      out.customUnit = { unitKey: uk, unitDesc, gbRating, structLoad, A, P, C, I, K, crankLength, crankEffect, B_Unbal };
     }
-    if (st && st.custom) out.customStroke = { sl: st.sl, r: st.r };
-    else if (st) out.strokeLength = st.sl;
+    if (st) out.customStroke = { sl: st.sl, r: st.r };
     return out;
   }
 
   async function initDatabases(onUpdated) {
-    const cat = await root.GSDyno.Remote.catalog();
-    server = { units: cat.units || [], strokes: cat.strokes || {}, counterweights: cat.counterweights || [] };
+    const units = await root.SharedDatabase.gsdynoCatalog();
+    server = {
+      units,
+      strokes: Object.fromEntries(units.map((u) => [u.unitKey, u.strokes])),
+      counterweights: []
+    };
     if (typeof onUpdated === 'function') onUpdated(getSummary());
     return getSummary();
   }
@@ -148,6 +163,7 @@
   GSDyno.GBDatabase = {
     initDatabases, importDatabaseText, addUnit, addStroke, addCounterweight,
     exportDatabaseObject, downloadDatabaseJSON, getSummary,
-    getUnits, getUnit, getStrokes, getCounterweights, getCounterweight, unitStrokeFields
+    getUnits, getUnit, getStrokes, getCounterweights, getCounterweight,
+    getAuxiliaryWeights, getAuxiliaryWeight, unitStrokeFields
   };
 })(window);

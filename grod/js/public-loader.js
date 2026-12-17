@@ -5,6 +5,7 @@
   });
   try {
     await window.GRoDRemote.bootstrap();
+    window.GRoD.CBAL_DATABASE = await window.SharedDatabase.counterbalance();
     for (const file of ['js/ui/public-units.js', 'js/ui/catalog-client.js', 'js/ui/gsdiagParsers.js', 'js/ui/charts.js', 'js/ui/report.js']) await load(file);
     window.GRoDRemote.attachFunctions();
     for (const file of ['js/ui/app.js', 'js/ui/wizard.js']) await load(file);

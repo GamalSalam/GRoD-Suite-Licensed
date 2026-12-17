@@ -163,23 +163,75 @@ function populateStaticDropdowns() {
 }
 
 function syncCrankCatalogUI(crankId) {
-  const c = (CRANK_CATALOG || []).find((x) => x.id === crankId) || CRANK_CATALOG[3] || CRANK_CATALOG[0];
+  const db = GRoD.CBAL_DATABASE;
+  const cranks = db?.cranks || [];
+  const c = cranks.find((x) => String(x.id) === String(crankId)) || cranks[0];
   if (!c) return;
   if ($('cbal_crankId')) $('cbal_crankId').value = c.id;
-  setField('cbal_crankM', c.crankMomentM, null, 3);
-  setField('cbal_crankLen', c.crankLengthIn, null, 1);
+  setField('cbal_crankM', c.crankMoment / 1000, null, 3);
+  if ($('cbal_crankScale')) $('cbal_crankScale').value = c.crankScale || 0;
+  const crankOpts = $('cbal_crankId');
+  if (crankOpts && crankOpts.options.length !== cranks.length) {
+    crankOpts.replaceChildren(...cranks.map((item) => {
+      const option = document.createElement('option');
+      option.value = item.id;
+      option.textContent = `${item.crankId} — ${item.manufacturer}`;
+      return option;
+    }));
+    crankOpts.value = c.id;
+  }
+  const fillMaster = (id) => {
+    const select = $(id);
+    if (!select) return;
+    select.replaceChildren(...c.masterWeights.map((weight) => {
+      const option = document.createElement('option');
+      option.value = weight.id;
+      option.textContent = `${weight.name} (${weight.weightLb.toLocaleString()} lb)`;
+      return option;
+    }));
+  };
+  fillMaster('cbal_masterSel');
+  fillMaster('cbal_auxSel');
+  populateCbalAuxSelect('cbal_aux1Sel', 'cbal_masterSel');
+  populateCbalAuxSelect('cbal_aux2Sel', 'cbal_auxSel');
+  refreshCbalWeightFields();
+}
 
-  const cwList = COUNTERWEIGHT_CATALOG && COUNTERWEIGHT_CATALOG.length > 0 ? COUNTERWEIGHT_CATALOG : (c.masterWeights || []);
-  const cwOptsHtml = cwList.map((w, i) => `<option value="${i}">${w.label}</option>`).join('');
-  if ($('cbal_masterSel')) $('cbal_masterSel').innerHTML = cwOptsHtml;
-  if ($('cbal_auxSel')) $('cbal_auxSel').innerHTML = cwOptsHtml;
+function populateCbalAuxSelect(selectId, masterId) {
+  const select = $(selectId);
+  const crank = (GRoD.CBAL_DATABASE?.cranks || []).find((item) => String(item.id) === String($('cbal_crankId')?.value));
+  const master = crank?.masterWeights.find((item) => String(item.id) === String($(masterId)?.value));
+  if (!select) return;
+  const previous = select.value;
+  const options = [new Option('None', '')];
+  for (const weight of (master?.auxWeights || [])) {
+    const option = document.createElement('option');
+    option.value = weight.id;
+    option.textContent = `${weight.name} (${weight.weightLb.toLocaleString()} lb)`;
+    options.push(option);
+  }
+  select.replaceChildren(...options);
+  select.value = options.some((option) => option.value === previous) ? previous : '';
+}
 
-  const defM = Math.min(cwList.length - 1, 3); // e.g., ORO
-  const defA = 0; // None by default for Side 2
-  if ($('cbal_masterSel')) $('cbal_masterSel').value = String(defM);
-  if ($('cbal_auxSel')) $('cbal_auxSel').value = String(defA);
-  setField('cbal_masterW', cwList[defM]?.weightLb ?? cwList[defM]?.weight ?? 0, null, 0);
-  setField('cbal_auxW', cwList[defA]?.weightLb ?? cwList[defA]?.weight ?? 0, null, 0);
+function getCbalSelections() {
+  const crank = (GRoD.CBAL_DATABASE?.cranks || []).find((item) => String(item.id) === String($('cbal_crankId')?.value));
+  const master = (selectId) => crank?.masterWeights.find((item) => String(item.id) === String($(selectId)?.value)) || null;
+  const auxiliary = (masterItem, selectId) => masterItem?.auxWeights.find((item) => String(item.id) === String($(selectId)?.value)) || null;
+  const master1 = master('cbal_masterSel'), master2 = master('cbal_auxSel');
+  return {
+    crank, master1, master2,
+    aux1: auxiliary(master1, 'cbal_aux1Sel'),
+    aux2: auxiliary(master2, 'cbal_aux2Sel')
+  };
+}
+
+function refreshCbalWeightFields() {
+  const { master1, master2, aux1, aux2 } = getCbalSelections();
+  setField('cbal_masterW', master1?.weightLb || 0, null, 0);
+  setField('cbal_auxW', master2?.weightLb || 0, null, 0);
+  setField('cbal_aux1W', aux1?.weightLb || 0, null, 0);
+  setField('cbal_aux2W', aux2?.weightLb || 0, null, 0);
 }
 
 function populateCrankHolesForUnit(unitObj, activeStrokeIn = 0) {
@@ -1075,106 +1127,109 @@ function renderIprPanel(iprResult, pumpRateBpd) {
  * CBal Optimizer UI (Exact GRoD_V02 Section 3 Step 4 Formulas)
  * ============================================================================ */
 function runCBalOptimizerUI() {
-  const cObj = (CRANK_CATALOG || []).find((x) => x.id === $('cbal_crankId')?.value) || CRANK_CATALOG[3] || CRANK_CATALOG[0];
-  const cwList = COUNTERWEIGHT_CATALOG && COUNTERWEIGHT_CATALOG.length > 0 ? COUNTERWEIGHT_CATALOG : (cObj?.masterWeights || []);
-  const idx1 = parseInt($('cbal_masterSel')?.value, 10) || 0;
-  const idx2 = parseInt($('cbal_auxSel')?.value, 10) || 0;
-  const cw1Base = cwList[idx1] || { id: 'None', weight: 0, weightLb: 0, armLength: 0 };
-  const cw2Base = cwList[idx2] || { id: 'None', weight: 0, weightLb: 0, armLength: 0 };
-
-  const rawCrankM = parseFloat($('cbal_crankM')?.value);
-  const crankEffect = (Number.isFinite(rawCrankM) ? rawCrankM : (cObj?.crankMomentM ?? 470.81)) * 1000; // in-lbs
-  const rawCrankLen = parseFloat($('cbal_crankLen')?.value);
-  const crankLength = Number.isFinite(rawCrankLen) && rawCrankLen > 0 ? rawCrankLen : (cObj?.crankLengthIn || 110);
-  const w1 = parseFloat($('cbal_masterW')?.value);
-  const w2 = parseFloat($('cbal_auxW')?.value);
-  const cw1 = { id: cw1Base.id, weight: Number.isFinite(w1) ? w1 : (cw1Base.weightLb ?? cw1Base.weight ?? 0), armLength: cw1Base.armLength || 0 };
-  const cw2 = { id: cw2Base.id, weight: Number.isFinite(w2) ? w2 : (cw2Base.weightLb ?? cw2Base.weight ?? 0), armLength: cw2Base.armLength || 0 };
-
-  const rawPos1 = parseFloat($('cbal_curPos')?.value);
-  const rawPos2 = parseFloat($('cbal_pos2')?.value);
-  const cwMove1 = Number.isFinite(rawPos1) ? rawPos1 : 0;
-  const cwMove2 = Number.isFinite(rawPos2) ? rawPos2 : 0;
-
-  const momentArm1 = cw1.weight > 0 ? Math.max(0, crankLength - (cw1.armLength / 2) - cwMove1) : 0;
-  const momentArm2 = cw2.weight > 0 ? Math.max(0, crankLength - (cw2.armLength / 2) - cwMove2) : 0;
-  const moment1 = (2 * cw1.weight) * momentArm1;
-  const moment2 = (2 * cw2.weight) * momentArm2;
-  const existingM = crankEffect + moment1 + moment2; // in-lbs
-
-  const maxArm1 = cw1.weight > 0 ? Math.max(0, crankLength - (cw1.armLength / 2)) : 0;
-  const maxArm2 = cw2.weight > 0 ? Math.max(0, crankLength - (cw2.armLength / 2)) : 0;
-  const minMoment = crankEffect;
-  const maxMoment = crankEffect + (2 * cw1.weight) * maxArm1 + (2 * cw2.weight) * maxArm2;
+  const { crank: cObj, master1, master2, aux1, aux2 } = getCbalSelections();
+  if (!cObj) return;
+  refreshCbalWeightFields();
+  const crankEffect = cObj.crankMoment;
+  const side = (master, aux, positionId) => {
+    const positionInput = $(positionId);
+    const rawMove = parseFloat($(positionId)?.value);
+    const requestedMove = Number.isFinite(rawMove) ? Math.max(0, rawMove) : 0;
+    const maxMove = Math.max(0, master?.maxMoveIn || 0);
+    const move = Math.min(requestedMove, maxMove);
+    if (positionInput) {
+      positionInput.min = '0';
+      positionInput.max = String(maxMove);
+      if (requestedMove !== move) positionInput.value = String(move);
+    }
+    return {
+      id: master?.name || 'None', weight: master?.weightLb || 0,
+      dcg: master?.dcgIn || 0, maxMove,
+      requestedMove, move,
+      auxId: aux?.name || 'None', auxWeight: aux?.weightLb || 0, auxDcg: aux?.dcgIn || 0
+    };
+  };
+  const s1 = side(master1, aux1, 'cbal_curPos');
+  const s2 = side(master2, aux2, 'cbal_pos2');
+  const cw1 = { id: s1.id, weight: s1.weight, armLength: 0 };
+  const cw2 = { id: s2.id, weight: s2.weight, armLength: 0 };
+  const crankLength = Math.max(1, s1.dcg, s2.dcg, s1.auxDcg, s2.auxDcg);
+  cw1.armLength = Math.max(0, 2 * (crankLength - s1.dcg));
+  cw2.armLength = Math.max(0, 2 * (crankLength - s2.dcg));
+  const cwMove1 = s1.move, cwMove2 = s2.move;
+  // Each selector represents one weight on its side; fixed AuxWT moments and movable CounterWT moments are all included.
+  const mainMoment = (item, move = 0) => item.weight > 0 ? item.weight * Math.max(0, item.dcg - move) : 0;
+  const auxMoment = (item) => item.auxWeight > 0 ? item.auxWeight * item.auxDcg : 0;
+  const fixedMoment = crankEffect + auxMoment(s1) + auxMoment(s2);
+  const existingM = fixedMoment + mainMoment(s1, s1.move) + mainMoment(s2, s2.move);
+  const maxMoment = fixedMoment + mainMoment(s1) + mainMoment(s2);
+  const minMoment = fixedMoment + mainMoment(s1, s1.maxMove) + mainMoment(s2, s2.maxMove);
 
   const rawTargetM = parseFloat($('cbal_targetM')?.value);
   const targetMInLb = (Number.isFinite(rawTargetM) ? rawTargetM : (existingM / 1000)) * 1000;
-  const delta = Math.max(0, Math.abs(targetMInLb) - crankEffect);
-
-  const clampMv = (v, cw) => cw.weight > 0 ? Math.max(0, Math.min(Math.max(0, crankLength - (cw.armLength / 2)), v)) : 0;
+  const delta = Math.max(0, maxMoment - targetMInLb);
+  const clampMv = (value, item) => item.weight > 0 ? Math.max(0, Math.min(item.maxMove, value)) : 0;
 
   // Read optional Input Movements (blank = Auto-Solve; numeric = Fix that side)
   const inEl1 = $('cbal_inMove1');
   const inEl2 = $('cbal_inMove2');
   if (inEl1) {
-    inEl1.disabled = !(cw1.weight > 0);
+    inEl1.disabled = !(s1.weight > 0);
     if (cw1.weight <= 0) inEl1.value = '';
   }
   if (inEl2) {
-    inEl2.disabled = !(cw2.weight > 0);
+    inEl2.disabled = !(s2.weight > 0);
     if (cw2.weight <= 0) inEl2.value = '';
   }
   const strIn1 = String(inEl1?.value || '').trim();
   const strIn2 = String(inEl2?.value || '').trim();
   const valIn1 = parseFloat(strIn1);
   const valIn2 = parseFloat(strIn2);
-  const hasIn1 = cw1.weight > 0 && strIn1 !== '' && Number.isFinite(valIn1);
-  const hasIn2 = cw2.weight > 0 && strIn2 !== '' && Number.isFinite(valIn2);
+  const hasIn1 = s1.weight > 0 && strIn1 !== '' && Number.isFinite(valIn1);
+  const hasIn2 = s2.weight > 0 && strIn2 !== '' && Number.isFinite(valIn2);
 
   let mv1 = 0, mv2 = 0, out1 = 0, out2 = 0;
-  if (cw1.weight > 0 && cw2.weight > 0) {
+  if (s1.weight > 0 && s2.weight > 0) {
     if (hasIn1 && !hasIn2) {
       mv1 = valIn1;
-      out1 = clampMv(mv1, cw1);
-      const m1Fixed = (2 * cw1.weight) * Math.max(0, maxArm1 - out1);
-      const rem = Math.max(0, delta - m1Fixed);
-      mv2 = maxArm2 - rem / (2 * cw2.weight);
-      out2 = clampMv(mv2, cw2);
+      out1 = clampMv(mv1, s1);
+      const m1Fixed = mainMoment(s1, out1);
+      const rem = Math.max(0, targetMInLb - fixedMoment - m1Fixed);
+      mv2 = s2.dcg - rem / s2.weight;
+      out2 = clampMv(mv2, s2);
     } else if (!hasIn1 && hasIn2) {
       mv2 = valIn2;
-      out2 = clampMv(mv2, cw2);
-      const m2Fixed = (2 * cw2.weight) * Math.max(0, maxArm2 - out2);
-      const rem = Math.max(0, delta - m2Fixed);
-      mv1 = maxArm1 - rem / (2 * cw1.weight);
-      out1 = clampMv(mv1, cw1);
+      out2 = clampMv(mv2, s2);
+      const m2Fixed = mainMoment(s2, out2);
+      const rem = Math.max(0, targetMInLb - fixedMoment - m2Fixed);
+      mv1 = s1.dcg - rem / s1.weight;
+      out1 = clampMv(mv1, s1);
     } else if (hasIn1 && hasIn2) {
       mv1 = valIn1;
       mv2 = valIn2;
-      out1 = clampMv(mv1, cw1);
-      out2 = clampMv(mv2, cw2);
+      out1 = clampMv(mv1, s1);
+      out2 = clampMv(mv2, s2);
     } else {
-      const mvBoth = (2 * cw1.weight * maxArm1 + 2 * cw2.weight * maxArm2 - delta) / (2 * (cw1.weight + cw2.weight));
-      mv1 = mvBoth;
-      mv2 = mvBoth;
-      out1 = clampMv(mv1, cw1);
-      out2 = clampMv(mv2, cw2);
+      const sideTarget = Math.max(0, targetMInLb - fixedMoment) / 2;
+      mv1 = s1.dcg - sideTarget / s1.weight;
+      mv2 = s2.dcg - sideTarget / s2.weight;
+      out1 = clampMv(mv1, s1);
+      out2 = clampMv(mv2, s2);
     }
-  } else if (cw1.weight > 0) {
-    mv1 = hasIn1 ? valIn1 : (maxArm1 - delta / (2 * cw1.weight));
-    out1 = clampMv(mv1, cw1);
+  } else if (s1.weight > 0) {
+    mv1 = hasIn1 ? valIn1 : (s1.dcg - (targetMInLb - fixedMoment) / s1.weight);
+    out1 = clampMv(mv1, s1);
     mv2 = 0;
     out2 = 0;
-  } else if (cw2.weight > 0) {
+  } else if (s2.weight > 0) {
     mv1 = 0;
     out1 = 0;
-    mv2 = hasIn2 ? valIn2 : (maxArm2 - delta / (2 * cw2.weight));
-    out2 = clampMv(mv2, cw2);
+    mv2 = hasIn2 ? valIn2 : (s2.dcg - (targetMInLb - fixedMoment) / s2.weight);
+    out2 = clampMv(mv2, s2);
   }
 
-  const balancedOutputM = crankEffect
-    + (cw1.weight > 0 ? (2 * cw1.weight) * Math.max(0, maxArm1 - out1) : 0)
-    + (cw2.weight > 0 ? (2 * cw2.weight) * Math.max(0, maxArm2 - out2) : 0);
-  const feasible = Math.abs(targetMInLb) >= minMoment && Math.abs(targetMInLb) <= maxMoment;
+  const balancedOutputM = fixedMoment + mainMoment(s1, out1) + mainMoment(s2, out2);
+  const feasible = targetMInLb >= minMoment && targetMInLb <= maxMoment;
 
   lastCBalOut = {
     existingM,
@@ -1197,8 +1252,8 @@ function runCBalOptimizerUI() {
     const tag = isFixed ? ' <span style="color:var(--text-muted);font-size:10px;">(fixed)</span>' : '';
     return `<strong>${outVal.toFixed(2)} in</strong>${clampedNote}${tag}`;
   };
-  if ($('cbal_outCw1')) $('cbal_outCw1').textContent = cw1.weight > 0 ? `${cw1.id} (${cw1.weight.toLocaleString()} lb)` : 'None (0 lb)';
-  if ($('cbal_outCw2')) $('cbal_outCw2').textContent = cw2.weight > 0 ? `${cw2.id} (${cw2.weight.toLocaleString()} lb)` : 'None (0 lb)';
+  if ($('cbal_outCw1')) $('cbal_outCw1').textContent = `${cw1.weight > 0 ? `${cw1.id} (${cw1.weight.toLocaleString()} lb)` : 'None'} + ${s1.auxWeight > 0 ? `${s1.auxId} (${s1.auxWeight.toLocaleString()} lb)` : 'no AuxWT'}`;
+  if ($('cbal_outCw2')) $('cbal_outCw2').textContent = `${cw2.weight > 0 ? `${cw2.id} (${cw2.weight.toLocaleString()} lb)` : 'None'} + ${s2.auxWeight > 0 ? `${s2.auxId} (${s2.auxWeight.toLocaleString()} lb)` : 'no AuxWT'}`;
   if ($('cbal_outMove1')) $('cbal_outMove1').innerHTML = fmtOutCell(cw1, out1, mv1, hasIn1);
   if ($('cbal_outMove2')) $('cbal_outMove2').innerHTML = fmtOutCell(cw2, out2, mv2, hasIn2);
 
@@ -1215,7 +1270,7 @@ function runCBalOptimizerUI() {
     $('chartCbalGraphic').innerHTML = `
       <svg viewBox="0 0 320 144" aria-label="Crank Counterweight Geometry">
         <rect x="0" y="0" width="320" height="144" fill="transparent"/>
-        <text x="12" y="16" fill="var(--chart-label)" font-size="9.5">Crank Length: ${crankLength}" | S1 Move: ${cwMove1.toFixed(1)}" | S2 Move: ${cwMove2.toFixed(1)}"</text>
+        <text x="12" y="16" fill="var(--chart-label)" font-size="9.5">Master CG distance | S1 Move: ${cwMove1.toFixed(1)}" | S2 Move: ${cwMove2.toFixed(1)}"</text>
 
         <!-- Side 1 Counterweight Box ABOVE Crank Arm -->
         ${cw1.weight > 0
@@ -2421,20 +2476,23 @@ function wireEvents() {
   // CBal Controls (auto-calculate immediately on any weight or position change)
   $('cbal_crankId')?.addEventListener('change', (e) => {
     syncCrankCatalogUI(e.target.value);
-    state.unit.crankID = e.target.value;
     runCBalOptimizerUI();
   });
   $('cbal_masterSel')?.addEventListener('change', (e) => {
-    const cw = COUNTERWEIGHT_CATALOG[parseInt(e.target.value, 10)];
-    if (cw) setField('cbal_masterW', cw.weightLb ?? cw.weight ?? 0, null, 0);
+    populateCbalAuxSelect('cbal_aux1Sel', 'cbal_masterSel');
+    refreshCbalWeightFields();
     runCBalOptimizerUI();
   });
   $('cbal_auxSel')?.addEventListener('change', (e) => {
-    const cw = COUNTERWEIGHT_CATALOG[parseInt(e.target.value, 10)];
-    if (cw) setField('cbal_auxW', cw.weightLb ?? cw.weight ?? 0, null, 0);
+    populateCbalAuxSelect('cbal_aux2Sel', 'cbal_auxSel');
+    refreshCbalWeightFields();
     runCBalOptimizerUI();
   });
-  ['cbal_crankM', 'cbal_crankLen', 'cbal_masterW', 'cbal_auxW', 'cbal_curPos', 'cbal_pos2', 'cbal_targetM', 'cbal_inMove1', 'cbal_inMove2'].forEach((id) => {
+  ['cbal_aux1Sel', 'cbal_aux2Sel'].forEach((id) => $(id)?.addEventListener('change', () => {
+    refreshCbalWeightFields();
+    runCBalOptimizerUI();
+  }));
+  ['cbal_curPos', 'cbal_pos2', 'cbal_targetM', 'cbal_inMove1', 'cbal_inMove2'].forEach((id) => {
     $(id)?.addEventListener('change', runCBalOptimizerUI);
     $(id)?.addEventListener('input', runCBalOptimizerUI);
   });

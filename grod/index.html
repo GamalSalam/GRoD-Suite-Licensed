@@ -843,14 +843,18 @@
       <div class="form-grid" style="grid-template-columns:repeat(2, minmax(0, 1fr));">
         <div class="field" style="grid-column:1 / -1;"><label for="cbal_crankId">Crank Model (ID)</label><select id="cbal_crankId"></select></div>
         <div class="field"><label for="cbal_masterSel">Side 1 / CounterWT</label><select id="cbal_masterSel"></select></div>
-        <div class="field"><label for="cbal_auxSel">Side 2 / Counter WT</label><select id="cbal_auxSel"></select></div>
-        <div class="field"><label for="cbal_curPos">Side 1 Pos from End (in)</label><input type="number" id="cbal_curPos" value="15" /></div>
-        <div class="field"><label for="cbal_pos2">Side 2 Pos from End (in)</label><input type="number" id="cbal_pos2" value="15" /></div>
-        <div class="field"><label for="cbal_masterW">Side 1 Weight (lb ea)</label><input type="number" id="cbal_masterW" value="3397" readonly class="input-locked" title="Auto-set from Side 1 / CounterWT selection" /></div>
-        <div class="field"><label for="cbal_auxW">Side 2 Weight (lb ea)</label><input type="number" id="cbal_auxW" value="0" readonly class="input-locked" title="Auto-set from Side 2 / Counter WT selection" /></div>
-        <div class="field"><label for="cbal_crankM">Crank Effect / Moment (M in-lbf)</label><input type="number" id="cbal_crankM" value="470.81" readonly class="input-locked" title="Auto-set from Crank Model selection" /></div>
-        <div class="field"><label for="cbal_crankLen">Crank Length (in)</label><input type="number" id="cbal_crankLen" value="110" readonly class="input-locked" title="Auto-set from Crank Model selection" /></div>
-        <div class="field" style="grid-column:1 / -1;"><label for="cbal_targetM">Balanced Target M (M in-lbf)</label><input type="number" id="cbal_targetM" value="1540" /></div>
+        <div class="field"><label for="cbal_auxSel">Side 2 / CounterWT</label><select id="cbal_auxSel"></select></div>
+        <div class="field"><label for="cbal_aux1Sel">Side 1 / AuxWT</label><select id="cbal_aux1Sel"></select></div>
+        <div class="field"><label for="cbal_aux2Sel">Side 2 / AuxWT</label><select id="cbal_aux2Sel"></select></div>
+        <div class="field"><label for="cbal_curPos">Side 1 Master Move (in)</label><input type="number" id="cbal_curPos" value="0" min="0" step="0.1" /></div>
+        <div class="field"><label for="cbal_pos2">Side 2 Master Move (in)</label><input type="number" id="cbal_pos2" value="0" min="0" step="0.1" /></div>
+        <div class="field"><label for="cbal_masterW">Side 1 CounterWT (lb)</label><input type="number" id="cbal_masterW" value="0" readonly class="input-locked" /></div>
+        <div class="field"><label for="cbal_auxW">Side 2 CounterWT (lb)</label><input type="number" id="cbal_auxW" value="0" readonly class="input-locked" /></div>
+        <div class="field"><label for="cbal_aux1W">Side 1 AuxWT (lb)</label><input type="number" id="cbal_aux1W" value="0" readonly class="input-locked" /></div>
+        <div class="field"><label for="cbal_aux2W">Side 2 AuxWT (lb)</label><input type="number" id="cbal_aux2W" value="0" readonly class="input-locked" /></div>
+        <div class="field"><label for="cbal_crankM">Crank Moment (thousand in-lb)</label><input type="number" id="cbal_crankM" value="0" readonly class="input-locked" title="From the shared crank database" /></div>
+        <div class="field"><label for="cbal_crankScale">Crank Scale</label><input type="number" id="cbal_crankScale" value="0" readonly class="input-locked" title="From the shared crank database" /></div>
+        <div class="field" style="grid-column:1 / -1;"><label for="cbal_targetM">Target Moment (thousand in-lb)</label><input type="number" id="cbal_targetM" value="" placeholder="Blank uses the existing moment" /></div>
       </div>
       <div class="sub-panel" style="margin-top:12px;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;flex-wrap:wrap;gap:6px;">
@@ -1046,6 +1050,7 @@
   <div id="printReportContainer" class="print-only-report"></div>
 
   <script src="../js/cloudflare-config.js"></script>
+  <script src="../js/shared-database.js"></script>
   <script src="js/ui/remote-client.js"></script>
   <script src="js/public-loader.js"></script>
 </body>

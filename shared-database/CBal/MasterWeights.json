@@ -1,0 +1,1534 @@
+{
+  "columns": [
+    "MID",
+    "MasterWeightID",
+    "MasterWeight"
+  ],
+  "records": [
+    {
+      "MID": "1",
+      "MasterWeightID": "YJR/YJL",
+      "MasterWeight": "4680"
+    },
+    {
+      "MID": "2",
+      "MasterWeightID": "X",
+      "MasterWeight": "3470"
+    },
+    {
+      "MID": "3",
+      "MasterWeightID": "XJR/XJL",
+      "MasterWeight": "3170"
+    },
+    {
+      "MID": "4",
+      "MasterWeightID": "S",
+      "MasterWeight": "2585"
+    },
+    {
+      "MID": "5",
+      "MasterWeightID": "R",
+      "MasterWeight": "2060"
+    },
+    {
+      "MID": "6",
+      "MasterWeightID": "RJR/RJL",
+      "MasterWeight": "1830"
+    },
+    {
+      "MID": "7",
+      "MasterWeightID": "P",
+      "MasterWeight": "1720"
+    },
+    {
+      "MID": "8",
+      "MasterWeightID": "N",
+      "MasterWeight": "1560"
+    },
+    {
+      "MID": "9",
+      "MasterWeightID": "PJR/PJL",
+      "MasterWeight": "1520"
+    },
+    {
+      "MID": "10",
+      "MasterWeightID": "L",
+      "MasterWeight": "1225"
+    },
+    {
+      "MID": "11",
+      "MasterWeightID": "J",
+      "MasterWeight": "1060"
+    },
+    {
+      "MID": "12",
+      "MasterWeightID": "H",
+      "MasterWeight": "870"
+    },
+    {
+      "MID": "13",
+      "MasterWeightID": "F",
+      "MasterWeight": "715"
+    },
+    {
+      "MID": "14",
+      "MasterWeightID": "D",
+      "MasterWeight": "550"
+    },
+    {
+      "MID": "15",
+      "MasterWeightID": "B",
+      "MasterWeight": "400"
+    },
+    {
+      "MID": "16",
+      "MasterWeightID": "A",
+      "MasterWeight": "250"
+    },
+    {
+      "MID": "17",
+      "MasterWeightID": "T27A-57",
+      "MasterWeight": "1570"
+    },
+    {
+      "MID": "18",
+      "MasterWeightID": "T20A-57",
+      "MasterWeight": "1100"
+    },
+    {
+      "MID": "19",
+      "MasterWeightID": "T17A-57",
+      "MasterWeight": "995"
+    },
+    {
+      "MID": "20",
+      "MasterWeightID": "T14A-52",
+      "MasterWeight": "770"
+    },
+    {
+      "MID": "21",
+      "MasterWeightID": "T12D-57",
+      "MasterWeight": "550"
+    },
+    {
+      "MID": "22",
+      "MasterWeightID": "YJ",
+      "MasterWeight": "4680"
+    },
+    {
+      "MID": "23",
+      "MasterWeightID": "D",
+      "MasterWeight": "550"
+    },
+    {
+      "MID": "24",
+      "MasterWeightID": "F",
+      "MasterWeight": "715"
+    },
+    {
+      "MID": "25",
+      "MasterWeightID": "H",
+      "MasterWeight": "870"
+    },
+    {
+      "MID": "26",
+      "MasterWeightID": "J",
+      "MasterWeight": "1060"
+    },
+    {
+      "MID": "27",
+      "MasterWeightID": "L",
+      "MasterWeight": "1225"
+    },
+    {
+      "MID": "28",
+      "MasterWeightID": "N",
+      "MasterWeight": "1560"
+    },
+    {
+      "MID": "29",
+      "MasterWeightID": "PJ",
+      "MasterWeight": "1520"
+    },
+    {
+      "MID": "30",
+      "MasterWeightID": "RJ",
+      "MasterWeight": "1830"
+    },
+    {
+      "MID": "31",
+      "MasterWeightID": "XJ",
+      "MasterWeight": "3170"
+    },
+    {
+      "MID": "101",
+      "MasterWeightID": "B",
+      "MasterWeight": "450"
+    },
+    {
+      "MID": "102",
+      "MasterWeightID": "D",
+      "MasterWeight": "525"
+    },
+    {
+      "MID": "103",
+      "MasterWeightID": "F",
+      "MasterWeight": "725"
+    },
+    {
+      "MID": "104",
+      "MasterWeightID": "H",
+      "MasterWeight": "860"
+    },
+    {
+      "MID": "105",
+      "MasterWeightID": "J",
+      "MasterWeight": "1050"
+    },
+    {
+      "MID": "106",
+      "MasterWeightID": "L",
+      "MasterWeight": "1260"
+    },
+    {
+      "MID": "107",
+      "MasterWeightID": "N",
+      "MasterWeight": "1550"
+    },
+    {
+      "MID": "108",
+      "MasterWeightID": "P",
+      "MasterWeight": "1900"
+    },
+    {
+      "MID": "109",
+      "MasterWeightID": "R",
+      "MasterWeight": "2100"
+    },
+    {
+      "MID": "110",
+      "MasterWeightID": "S",
+      "MasterWeight": "2900"
+    },
+    {
+      "MID": "111",
+      "MasterWeightID": "X",
+      "MasterWeight": "3560"
+    },
+    {
+      "MID": "112",
+      "MasterWeightID": "Y",
+      "MasterWeight": "4345"
+    },
+    {
+      "MID": "113",
+      "MasterWeightID": "YY",
+      "MasterWeight": "5400"
+    },
+    {
+      "MID": "201",
+      "MasterWeightID": "MW# 1(heaviest)",
+      "MasterWeight": "5460"
+    },
+    {
+      "MID": "202",
+      "MasterWeightID": "MW# 2",
+      "MasterWeight": "4380"
+    },
+    {
+      "MID": "203",
+      "MasterWeightID": "MW# 3",
+      "MasterWeight": "3750"
+    },
+    {
+      "MID": "204",
+      "MasterWeightID": "MW# 4",
+      "MasterWeight": "3395"
+    },
+    {
+      "MID": "205",
+      "MasterWeightID": "MW# 5",
+      "MasterWeight": "2755"
+    },
+    {
+      "MID": "206",
+      "MasterWeightID": "MW# 6",
+      "MasterWeight": "2200"
+    },
+    {
+      "MID": "207",
+      "MasterWeightID": "MW# 7",
+      "MasterWeight": "1650"
+    },
+    {
+      "MID": "208",
+      "MasterWeightID": "MW# 8(lightest)",
+      "MasterWeight": "1100"
+    },
+    {
+      "MID": "301",
+      "MasterWeightID": "4500M",
+      "MasterWeight": "4749"
+    },
+    {
+      "MID": "302",
+      "MasterWeightID": "2400M",
+      "MasterWeight": "2444"
+    },
+    {
+      "MID": "303",
+      "MasterWeightID": "1200M",
+      "MasterWeight": "1181"
+    },
+    {
+      "MID": "304",
+      "MasterWeightID": "750M",
+      "MasterWeight": "778"
+    },
+    {
+      "MID": "305",
+      "MasterWeightID": "240M",
+      "MasterWeight": "240"
+    },
+    {
+      "MID": "401",
+      "MasterWeightID": "7501",
+      "MasterWeight": "1337"
+    },
+    {
+      "MID": "402",
+      "MasterWeightID": "7502",
+      "MasterWeight": "1337"
+    },
+    {
+      "MID": "403",
+      "MasterWeightID": "7507",
+      "MasterWeight": "830"
+    },
+    {
+      "MID": "404",
+      "MasterWeightID": "7508",
+      "MasterWeight": "830"
+    },
+    {
+      "MID": "405",
+      "MasterWeightID": "7521",
+      "MasterWeight": "585"
+    },
+    {
+      "MID": "406",
+      "MasterWeightID": "7522",
+      "MasterWeight": "585"
+    },
+    {
+      "MID": "407",
+      "MasterWeightID": "7526",
+      "MasterWeight": "1724"
+    },
+    {
+      "MID": "408",
+      "MasterWeightID": "7527",
+      "MasterWeight": "1724"
+    },
+    {
+      "MID": "409",
+      "MasterWeightID": "7545",
+      "MasterWeight": "415"
+    },
+    {
+      "MID": "410",
+      "MasterWeightID": "7546",
+      "MasterWeight": "415"
+    },
+    {
+      "MID": "411",
+      "MasterWeightID": "7572",
+      "MasterWeight": "1262"
+    },
+    {
+      "MID": "412",
+      "MasterWeightID": "7573",
+      "MasterWeight": "1262"
+    },
+    {
+      "MID": "413",
+      "MasterWeightID": "7576",
+      "MasterWeight": "1576"
+    },
+    {
+      "MID": "414",
+      "MasterWeightID": "7577",
+      "MasterWeight": "1576"
+    },
+    {
+      "MID": "415",
+      "MasterWeightID": "7555",
+      "MasterWeight": "916"
+    },
+    {
+      "MID": "416",
+      "MasterWeightID": "7556",
+      "MasterWeight": "916"
+    },
+    {
+      "MID": "501",
+      "MasterWeightID": "13ORO",
+      "MasterWeight": "4841"
+    },
+    {
+      "MID": "502",
+      "MasterWeightID": "OOROL",
+      "MasterWeight": "4898"
+    },
+    {
+      "MID": "503",
+      "MasterWeightID": "OORO",
+      "MasterWeight": "3894"
+    },
+    {
+      "MID": "504",
+      "MasterWeightID": "OOR",
+      "MasterWeight": "3894"
+    },
+    {
+      "MID": "505",
+      "MasterWeightID": "ORO",
+      "MasterWeight": "3397"
+    },
+    {
+      "MID": "506",
+      "MasterWeightID": "OR or O",
+      "MasterWeight": "3397"
+    },
+    {
+      "MID": "507",
+      "MasterWeightID": "OARO",
+      "MasterWeight": "2700"
+    },
+    {
+      "MID": "508",
+      "MasterWeightID": "1RO",
+      "MasterWeight": "2075"
+    },
+    {
+      "MID": "509",
+      "MasterWeightID": "1R or 1",
+      "MasterWeight": "2075"
+    },
+    {
+      "MID": "510",
+      "MasterWeightID": "2RO",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "511",
+      "MasterWeightID": "2R",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "512",
+      "MasterWeightID": "2",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "513",
+      "MasterWeightID": "3CRO",
+      "MasterWeight": "1327"
+    },
+    {
+      "MID": "514",
+      "MasterWeightID": "3CR",
+      "MasterWeight": "1327"
+    },
+    {
+      "MID": "515",
+      "MasterWeightID": "5ARO",
+      "MasterWeight": "913"
+    },
+    {
+      "MID": "516",
+      "MasterWeightID": "5AR",
+      "MasterWeight": "913"
+    },
+    {
+      "MID": "517",
+      "MasterWeightID": "5RO",
+      "MasterWeight": "784"
+    },
+    {
+      "MID": "518",
+      "MasterWeightID": "5R",
+      "MasterWeight": "784"
+    },
+    {
+      "MID": "519",
+      "MasterWeightID": "5",
+      "MasterWeight": "784"
+    },
+    {
+      "MID": "520",
+      "MasterWeightID": "5CRO",
+      "MasterWeight": "662"
+    },
+    {
+      "MID": "521",
+      "MasterWeightID": "5CR",
+      "MasterWeight": "662"
+    },
+    {
+      "MID": "522",
+      "MasterWeightID": "6RO",
+      "MasterWeight": "504"
+    },
+    {
+      "MID": "523",
+      "MasterWeightID": "6R",
+      "MasterWeight": "504"
+    },
+    {
+      "MID": "524",
+      "MasterWeightID": "6",
+      "MasterWeight": "504"
+    },
+    {
+      "MID": "525",
+      "MasterWeightID": "7RO",
+      "MasterWeight": "315"
+    },
+    {
+      "MID": "526",
+      "MasterWeightID": "7R",
+      "MasterWeight": "315"
+    },
+    {
+      "MID": "527",
+      "MasterWeightID": "7",
+      "MasterWeight": "315"
+    },
+    {
+      "MID": "801",
+      "MasterWeightID": "13ORO",
+      "MasterWeight": "4841"
+    },
+    {
+      "MID": "802",
+      "MasterWeightID": "OOROL",
+      "MasterWeight": "4898"
+    },
+    {
+      "MID": "803",
+      "MasterWeightID": "OORO",
+      "MasterWeight": "3894"
+    },
+    {
+      "MID": "804",
+      "MasterWeightID": "OOR",
+      "MasterWeight": "3894"
+    },
+    {
+      "MID": "805",
+      "MasterWeightID": "ORO",
+      "MasterWeight": "3397"
+    },
+    {
+      "MID": "806",
+      "MasterWeightID": "OR or O",
+      "MasterWeight": "3397"
+    },
+    {
+      "MID": "807",
+      "MasterWeightID": "OARO",
+      "MasterWeight": "2700"
+    },
+    {
+      "MID": "808",
+      "MasterWeightID": "1RO",
+      "MasterWeight": "2075"
+    },
+    {
+      "MID": "809",
+      "MasterWeightID": "1R or 1",
+      "MasterWeight": "2075"
+    },
+    {
+      "MID": "810",
+      "MasterWeightID": "2RO",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "811",
+      "MasterWeightID": "2R",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "812",
+      "MasterWeightID": "2",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "813",
+      "MasterWeightID": "3CRO",
+      "MasterWeight": "1327"
+    },
+    {
+      "MID": "814",
+      "MasterWeightID": "3CR",
+      "MasterWeight": "1327"
+    },
+    {
+      "MID": "815",
+      "MasterWeightID": "5ARO",
+      "MasterWeight": "913"
+    },
+    {
+      "MID": "816",
+      "MasterWeightID": "5AR",
+      "MasterWeight": "913"
+    },
+    {
+      "MID": "817",
+      "MasterWeightID": "5RO",
+      "MasterWeight": "784"
+    },
+    {
+      "MID": "818",
+      "MasterWeightID": "5R",
+      "MasterWeight": "784"
+    },
+    {
+      "MID": "819",
+      "MasterWeightID": "5",
+      "MasterWeight": "784"
+    },
+    {
+      "MID": "820",
+      "MasterWeightID": "5CRO",
+      "MasterWeight": "662"
+    },
+    {
+      "MID": "821",
+      "MasterWeightID": "5CR",
+      "MasterWeight": "662"
+    },
+    {
+      "MID": "822",
+      "MasterWeightID": "6RO",
+      "MasterWeight": "504"
+    },
+    {
+      "MID": "823",
+      "MasterWeightID": "6R",
+      "MasterWeight": "504"
+    },
+    {
+      "MID": "824",
+      "MasterWeightID": "6",
+      "MasterWeight": "504"
+    },
+    {
+      "MID": "825",
+      "MasterWeightID": "7RO",
+      "MasterWeight": "315"
+    },
+    {
+      "MID": "826",
+      "MasterWeightID": "7R",
+      "MasterWeight": "315"
+    },
+    {
+      "MID": "827",
+      "MasterWeightID": "7",
+      "MasterWeight": "315"
+    },
+    {
+      "MID": "1001",
+      "MasterWeightID": "OORO",
+      "MasterWeight": "3894"
+    },
+    {
+      "MID": "1002",
+      "MasterWeightID": "ORO",
+      "MasterWeight": "3397"
+    },
+    {
+      "MID": "1003",
+      "MasterWeightID": "OARO",
+      "MasterWeight": "2700"
+    },
+    {
+      "MID": "1004",
+      "MasterWeightID": "1RO",
+      "MasterWeight": "2075"
+    },
+    {
+      "MID": "1005",
+      "MasterWeightID": "2RO",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "1006",
+      "MasterWeightID": "3CRO",
+      "MasterWeight": "1327"
+    },
+    {
+      "MID": "1007",
+      "MasterWeightID": "5ARO",
+      "MasterWeight": "913"
+    },
+    {
+      "MID": "1008",
+      "MasterWeightID": "5CRO",
+      "MasterWeight": "662"
+    },
+    {
+      "MID": "1009",
+      "MasterWeightID": "6RO",
+      "MasterWeight": "504"
+    },
+    {
+      "MID": "1010",
+      "MasterWeightID": "7RO",
+      "MasterWeight": "315"
+    },
+    {
+      "MID": "1011",
+      "MasterWeightID": "114-13-02",
+      "MasterWeight": "723"
+    },
+    {
+      "MID": "1012",
+      "MasterWeightID": "114C-13-02",
+      "MasterWeight": "1534"
+    },
+    {
+      "MID": "1013",
+      "MasterWeightID": "160-13-02",
+      "MasterWeight": "877"
+    },
+    {
+      "MID": "1014",
+      "MasterWeightID": "160E-13-02",
+      "MasterWeight": "1281"
+    },
+    {
+      "MID": "1015",
+      "MasterWeightID": "228-13-02",
+      "MasterWeight": "1538"
+    },
+    {
+      "MID": "1016",
+      "MasterWeightID": "228E-13-02",
+      "MasterWeight": "1650"
+    },
+    {
+      "MID": "1017",
+      "MasterWeightID": "228F-13-02",
+      "MasterWeight": "1168"
+    },
+    {
+      "MID": "1018",
+      "MasterWeightID": "320B-13-02",
+      "MasterWeight": "2580"
+    },
+    {
+      "MID": "1019",
+      "MasterWeightID": "320C-13-02",
+      "MasterWeight": "1446"
+    },
+    {
+      "MID": "1020",
+      "MasterWeightID": "320E-13-02",
+      "MasterWeight": "2750"
+    },
+    {
+      "MID": "1021",
+      "MasterWeightID": "320F-13-02",
+      "MasterWeight": "2226"
+    },
+    {
+      "MID": "1022",
+      "MasterWeightID": "320H-13-02",
+      "MasterWeight": "1684"
+    },
+    {
+      "MID": "1023",
+      "MasterWeightID": "456-13-02",
+      "MasterWeight": "2535"
+    },
+    {
+      "MID": "1024",
+      "MasterWeightID": "456B-13-02",
+      "MasterWeight": "2877"
+    },
+    {
+      "MID": "1025",
+      "MasterWeightID": "456E-13-02",
+      "MasterWeight": "3179"
+    },
+    {
+      "MID": "1026",
+      "MasterWeightID": "640-13-02",
+      "MasterWeight": "4343"
+    },
+    {
+      "MID": "1027",
+      "MasterWeightID": "912-13-02",
+      "MasterWeight": "5588"
+    },
+    {
+      "MID": "1028",
+      "MasterWeightID": "912C-13-02",
+      "MasterWeight": "4597"
+    },
+    {
+      "MID": "1029",
+      "MasterWeightID": "ATYPZ.003",
+      "MasterWeight": "672"
+    },
+    {
+      "MID": "1030",
+      "MasterWeightID": "ATYPZ.003B",
+      "MasterWeight": "617"
+    },
+    {
+      "MID": "1031",
+      "MasterWeightID": "ATYPZ.004",
+      "MasterWeight": "838"
+    },
+    {
+      "MID": "1032",
+      "MasterWeightID": "ATYPZ.004A",
+      "MasterWeight": "992"
+    },
+    {
+      "MID": "1033",
+      "MasterWeightID": "ATYPZ.005",
+      "MasterWeight": "1102"
+    },
+    {
+      "MID": "1034",
+      "MasterWeightID": "ATYPZ.006A",
+      "MasterWeight": "1323"
+    },
+    {
+      "MID": "1035",
+      "MasterWeightID": "ATYPZ.007",
+      "MasterWeight": "1536"
+    },
+    {
+      "MID": "1036",
+      "MasterWeightID": "ATYPZ.008",
+      "MasterWeight": "1764"
+    },
+    {
+      "MID": "1037",
+      "MasterWeightID": "ATYPZ.009",
+      "MasterWeight": "2000"
+    },
+    {
+      "MID": "1038",
+      "MasterWeightID": "ATYPZ.010",
+      "MasterWeight": "2315"
+    },
+    {
+      "MID": "1039",
+      "MasterWeightID": "ATYPZ.011",
+      "MasterWeight": "2442"
+    },
+    {
+      "MID": "1040",
+      "MasterWeightID": "ATYPZ.012",
+      "MasterWeight": "2659"
+    },
+    {
+      "MID": "1041",
+      "MasterWeightID": "ATYPZ.013",
+      "MasterWeight": "2880"
+    },
+    {
+      "MID": "1042",
+      "MasterWeightID": "ATYPZ.014",
+      "MasterWeight": "3104"
+    },
+    {
+      "MID": "1043",
+      "MasterWeightID": "ATYPZ.016",
+      "MasterWeight": "3545"
+    },
+    {
+      "MID": "1044",
+      "MasterWeightID": "ATYPZ.017",
+      "MasterWeight": "3748"
+    },
+    {
+      "MID": "1045",
+      "MasterWeightID": "ATYPZ.019",
+      "MasterWeight": "4206"
+    },
+    {
+      "MID": "1046",
+      "MasterWeightID": "ATYPZ.021",
+      "MasterWeight": "4630"
+    },
+    {
+      "MID": "1047",
+      "MasterWeightID": "ATYPZ.023",
+      "MasterWeight": "5071"
+    },
+    {
+      "MID": "1048",
+      "MasterWeightID": "ATYPZ.024",
+      "MasterWeight": "5291"
+    },
+    {
+      "MID": "1049",
+      "MasterWeightID": "CW13",
+      "MasterWeight": "760"
+    },
+    {
+      "MID": "1050",
+      "MasterWeightID": "CW15",
+      "MasterWeight": "1624"
+    },
+    {
+      "MID": "1051",
+      "MasterWeightID": "CW16",
+      "MasterWeight": "2145"
+    },
+    {
+      "MID": "1052",
+      "MasterWeightID": "CW17",
+      "MasterWeight": "3631"
+    },
+    {
+      "MID": "1053",
+      "MasterWeightID": "CW18",
+      "MasterWeight": "5260"
+    },
+    {
+      "MID": "1054",
+      "MasterWeightID": "PK06",
+      "MasterWeight": "1321"
+    },
+    {
+      "MID": "1055",
+      "MasterWeightID": "PK12",
+      "MasterWeight": "2116"
+    },
+    {
+      "MID": "1056",
+      "MasterWeightID": "PK16",
+      "MasterWeight": "2924"
+    },
+    {
+      "MID": "1057",
+      "MasterWeightID": "PK19",
+      "MasterWeight": "4173"
+    },
+    {
+      "MID": "1058",
+      "MasterWeightID": "PK20",
+      "MasterWeight": "5101"
+    },
+    {
+      "MID": "1059",
+      "MasterWeightID": "PZ1120",
+      "MasterWeight": "640"
+    },
+    {
+      "MID": "1060",
+      "MasterWeightID": "PZ1270",
+      "MasterWeight": "850"
+    },
+    {
+      "MID": "1061",
+      "MasterWeightID": "PZ1420",
+      "MasterWeight": "1200"
+    },
+    {
+      "MID": "1062",
+      "MasterWeightID": "PZ1420A",
+      "MasterWeight": "1270"
+    },
+    {
+      "MID": "1063",
+      "MasterWeightID": "PZ1720",
+      "MasterWeight": "1650"
+    },
+    {
+      "MID": "1064",
+      "MasterWeightID": "PZ1720A",
+      "MasterWeight": "1300"
+    },
+    {
+      "MID": "1065",
+      "MasterWeightID": "PZ1720B",
+      "MasterWeight": "1050"
+    },
+    {
+      "MID": "1066",
+      "MasterWeightID": "PZ1980",
+      "MasterWeight": "2370"
+    },
+    {
+      "MID": "1067",
+      "MasterWeightID": "PZ1980A",
+      "MasterWeight": "1950"
+    },
+    {
+      "MID": "1068",
+      "MasterWeightID": "PZ1980B",
+      "MasterWeight": "2070"
+    },
+    {
+      "MID": "1069",
+      "MasterWeightID": "PZ2250",
+      "MasterWeight": "2730"
+    },
+    {
+      "MID": "1070",
+      "MasterWeightID": "PZ2250B",
+      "MasterWeight": "3300"
+    },
+    {
+      "MID": "1071",
+      "MasterWeightID": "PZ2250C",
+      "MasterWeight": "3000"
+    },
+    {
+      "MID": "1072",
+      "MasterWeightID": "PZ2520",
+      "MasterWeight": "3350"
+    },
+    {
+      "MID": "1073",
+      "MasterWeightID": "PZ2520A",
+      "MasterWeight": "3990"
+    },
+    {
+      "MID": "1074",
+      "MasterWeightID": "PZ2790",
+      "MasterWeight": "4050"
+    },
+    {
+      "MID": "1075",
+      "MasterWeightID": "PZ2790A",
+      "MasterWeight": "4400"
+    },
+    {
+      "MID": "1076",
+      "MasterWeightID": "PZ2790B",
+      "MasterWeight": "5180"
+    },
+    {
+      "MID": "1077",
+      "MasterWeightID": "PZ2790C",
+      "MasterWeight": "3970"
+    },
+    {
+      "MID": "1078",
+      "MasterWeightID": "ATYPZ.006",
+      "MasterWeight": "1114"
+    },
+    {
+      "MID": "1079",
+      "MasterWeightID": "SC303.10.002",
+      "MasterWeight": "1767"
+    },
+    {
+      "MID": "1080",
+      "MasterWeightID": "SC304.10.002",
+      "MasterWeight": "1767"
+    },
+    {
+      "MID": "1081",
+      "MasterWeightID": "SC339.10.002",
+      "MasterWeight": "573"
+    },
+    {
+      "MID": "1083",
+      "MasterWeightID": "3CH",
+      "MasterWeight": "2407"
+    },
+    {
+      "MID": "1084",
+      "MasterWeightID": "2H",
+      "MasterWeight": "2815"
+    },
+    {
+      "MID": "1085",
+      "MasterWeightID": "1H",
+      "MasterWeight": "3391"
+    },
+    {
+      "MID": "1086",
+      "MasterWeightID": "0AH",
+      "MasterWeight": "4331"
+    },
+    {
+      "MID": "1087",
+      "MasterWeightID": "0H",
+      "MasterWeight": "5387"
+    },
+    {
+      "MID": "1088",
+      "MasterWeightID": "00H",
+      "MasterWeight": "5934"
+    },
+    {
+      "MID": "1089",
+      "MasterWeightID": "00LH",
+      "MasterWeight": "7450"
+    },
+    {
+      "MID": "1090",
+      "MasterWeightID": "WMA30",
+      "MasterWeight": "6623"
+    },
+    {
+      "MID": "1091",
+      "MasterWeightID": "WMA25",
+      "MasterWeight": "5512"
+    },
+    {
+      "MID": "1092",
+      "MasterWeightID": "WMA23",
+      "MasterWeight": "5072"
+    },
+    {
+      "MID": "1093",
+      "MasterWeightID": "WMA22",
+      "MasterWeight": "4851"
+    },
+    {
+      "MID": "1094",
+      "MasterWeightID": "WMA20",
+      "MasterWeight": "4410"
+    },
+    {
+      "MID": "1095",
+      "MasterWeightID": "WMA18",
+      "MasterWeight": "3970"
+    },
+    {
+      "MID": "1096",
+      "MasterWeightID": "WMA16",
+      "MasterWeight": "3528"
+    },
+    {
+      "MID": "1097",
+      "MasterWeightID": "WMA12",
+      "MasterWeight": "2646"
+    },
+    {
+      "MID": "1098",
+      "MasterWeightID": "WMA10",
+      "MasterWeight": "2205"
+    },
+    {
+      "MID": "1099",
+      "MasterWeightID": "WMA09",
+      "MasterWeight": "1985"
+    },
+    {
+      "MID": "1100",
+      "MasterWeightID": "No. 1",
+      "MasterWeight": "5280"
+    },
+    {
+      "MID": "1101",
+      "MasterWeightID": "No. 2",
+      "MasterWeight": "4211"
+    },
+    {
+      "MID": "1102",
+      "MasterWeightID": "No. 3",
+      "MasterWeight": "3582"
+    },
+    {
+      "MID": "1103",
+      "MasterWeightID": "No. 4",
+      "MasterWeight": "3247"
+    },
+    {
+      "MID": "1104",
+      "MasterWeightID": "No. 5",
+      "MasterWeight": "2756"
+    },
+    {
+      "MID": "1105",
+      "MasterWeightID": "No. 6",
+      "MasterWeight": "2205"
+    },
+    {
+      "MID": "1106",
+      "MasterWeightID": "No. 9",
+      "MasterWeight": "850"
+    },
+    {
+      "MID": "1107",
+      "MasterWeightID": "No. 10",
+      "MasterWeight": "346"
+    },
+    {
+      "MID": "1108",
+      "MasterWeightID": "No. 7",
+      "MasterWeight": "1653"
+    },
+    {
+      "MID": "1109",
+      "MasterWeightID": "No. 8",
+      "MasterWeight": "1212"
+    },
+    {
+      "MID": "1110",
+      "MasterWeightID": "No. 0",
+      "MasterWeight": "6400"
+    },
+    {
+      "MID": "1111",
+      "MasterWeightID": "B",
+      "MasterWeight": "410"
+    },
+    {
+      "MID": "1112",
+      "MasterWeightID": "D",
+      "MasterWeight": "540"
+    },
+    {
+      "MID": "1113",
+      "MasterWeightID": "F",
+      "MasterWeight": "720"
+    },
+    {
+      "MID": "1114",
+      "MasterWeightID": "J",
+      "MasterWeight": "1045"
+    },
+    {
+      "MID": "1115",
+      "MasterWeightID": "L",
+      "MasterWeight": "1240"
+    },
+    {
+      "MID": "1116",
+      "MasterWeightID": "N",
+      "MasterWeight": "1535"
+    },
+    {
+      "MID": "1117",
+      "MasterWeightID": "P",
+      "MasterWeight": "1875"
+    },
+    {
+      "MID": "1118",
+      "MasterWeightID": "R",
+      "MasterWeight": "2040"
+    },
+    {
+      "MID": "1119",
+      "MasterWeightID": "S",
+      "MasterWeight": "2850"
+    },
+    {
+      "MID": "1120",
+      "MasterWeightID": "X",
+      "MasterWeight": "3375"
+    },
+    {
+      "MID": "1121",
+      "MasterWeightID": "Y",
+      "MasterWeight": "4265"
+    },
+    {
+      "MID": "1122",
+      "MasterWeightID": "Z",
+      "MasterWeight": "5230"
+    },
+    {
+      "MID": "1201",
+      "MasterWeightID": "7800",
+      "MasterWeight": "7800"
+    },
+    {
+      "MID": "1202",
+      "MasterWeightID": "6300",
+      "MasterWeight": "6300"
+    },
+    {
+      "MID": "1203",
+      "MasterWeightID": "5700",
+      "MasterWeight": "5700"
+    },
+    {
+      "MID": "1204",
+      "MasterWeightID": "4400",
+      "MasterWeight": "4400"
+    },
+    {
+      "MID": "1205",
+      "MasterWeightID": "3900",
+      "MasterWeight": "3900"
+    },
+    {
+      "MID": "1206",
+      "MasterWeightID": "00F",
+      "MasterWeight": "3900"
+    },
+    {
+      "MID": "1207",
+      "MasterWeightID": "2500",
+      "MasterWeight": "2500"
+    },
+    {
+      "MID": "1208",
+      "MasterWeightID": "5CRO",
+      "MasterWeight": "662"
+    },
+    {
+      "MID": "1209",
+      "MasterWeightID": "5ARO",
+      "MasterWeight": "913"
+    },
+    {
+      "MID": "1210",
+      "MasterWeightID": "3CRO",
+      "MasterWeight": "1327"
+    },
+    {
+      "MID": "1211",
+      "MasterWeightID": "2RO",
+      "MasterWeight": "1708"
+    },
+    {
+      "MID": "1212",
+      "MasterWeightID": "1RO",
+      "MasterWeight": "2075"
+    },
+    {
+      "MID": "1213",
+      "MasterWeightID": "OARO",
+      "MasterWeight": "2700"
+    },
+    {
+      "MID": "1214",
+      "MasterWeightID": "ORO",
+      "MasterWeight": "3397"
+    },
+    {
+      "MID": "1215",
+      "MasterWeightID": "OORO",
+      "MasterWeight": "3894"
+    },
+    {
+      "MID": "1216",
+      "MasterWeightID": "OOROL",
+      "MasterWeight": "4898"
+    },
+    {
+      "MID": "1221",
+      "MasterWeightID": "WMA28",
+      "MasterWeight": "6174"
+    },
+    {
+      "MID": "1222",
+      "MasterWeightID": "WMA27",
+      "MasterWeight": "5954"
+    },
+    {
+      "MID": "1223",
+      "MasterWeightID": "WMA14",
+      "MasterWeight": "3087"
+    },
+    {
+      "MID": "1224",
+      "MasterWeightID": "WMA11",
+      "MasterWeight": "2426"
+    },
+    {
+      "MID": "1225",
+      "MasterWeightID": "WMA08",
+      "MasterWeight": "1764"
+    },
+    {
+      "MID": "1226",
+      "MasterWeightID": "WMA07",
+      "MasterWeight": "1544"
+    },
+    {
+      "MID": "1227",
+      "MasterWeightID": "WMA06",
+      "MasterWeight": "1323"
+    },
+    {
+      "MID": "1228",
+      "MasterWeightID": "WMA05A",
+      "MasterWeight": "1213"
+    },
+    {
+      "MID": "1229",
+      "MasterWeightID": "WMA05",
+      "MasterWeight": "1103"
+    },
+    {
+      "MID": "1230",
+      "MasterWeightID": "WMA04A",
+      "MasterWeight": "992"
+    },
+    {
+      "MID": "1231",
+      "MasterWeightID": "WMA04",
+      "MasterWeight": "882"
+    },
+    {
+      "MID": "1232",
+      "MasterWeightID": "WMA03A",
+      "MasterWeight": "772"
+    },
+    {
+      "MID": "1233",
+      "MasterWeightID": "9600",
+      "MasterWeight": "9600"
+    },
+    {
+      "MID": "1234",
+      "MasterWeightID": "10500",
+      "MasterWeight": "10500"
+    },
+    {
+      "MID": "1235",
+      "MasterWeightID": "11500",
+      "MasterWeight": "11500"
+    },
+    {
+      "MID": "1236",
+      "MasterWeightID": "12500",
+      "MasterWeight": "12500"
+    },
+    {
+      "MID": "1237",
+      "MasterWeightID": "14500",
+      "MasterWeight": "14500"
+    },
+    {
+      "MID": "1238",
+      "MasterWeightID": "330",
+      "MasterWeight": "330"
+    },
+    {
+      "MID": "1239",
+      "MasterWeightID": "697",
+      "MasterWeight": "697"
+    },
+    {
+      "MID": "1240",
+      "MasterWeightID": "760",
+      "MasterWeight": "760"
+    },
+    {
+      "MID": "1241",
+      "MasterWeightID": "788",
+      "MasterWeight": "788"
+    },
+    {
+      "MID": "1242",
+      "MasterWeightID": "992",
+      "MasterWeight": "992"
+    },
+    {
+      "MID": "1243",
+      "MasterWeightID": "1281",
+      "MasterWeight": "1281"
+    },
+    {
+      "MID": "1244",
+      "MasterWeightID": "1534",
+      "MasterWeight": "1534"
+    },
+    {
+      "MID": "1245",
+      "MasterWeightID": "1538",
+      "MasterWeight": "1538"
+    },
+    {
+      "MID": "1246",
+      "MasterWeightID": "1852",
+      "MasterWeight": "1852"
+    },
+    {
+      "MID": "1247",
+      "MasterWeightID": "1985",
+      "MasterWeight": "1985"
+    },
+    {
+      "MID": "1248",
+      "MasterWeightID": "2226",
+      "MasterWeight": "2226"
+    },
+    {
+      "MID": "1249",
+      "MasterWeightID": "2535",
+      "MasterWeight": "2535"
+    },
+    {
+      "MID": "1250",
+      "MasterWeightID": "2910",
+      "MasterWeight": "2910"
+    },
+    {
+      "MID": "1251",
+      "MasterWeightID": "3179",
+      "MasterWeight": "3179"
+    },
+    {
+      "MID": "1252",
+      "MasterWeightID": "3499",
+      "MasterWeight": "3499"
+    },
+    {
+      "MID": "1253",
+      "MasterWeightID": "3968",
+      "MasterWeight": "3968"
+    },
+    {
+      "MID": "1254",
+      "MasterWeightID": "4343",
+      "MasterWeight": "4343"
+    },
+    {
+      "MID": "1255",
+      "MasterWeightID": "4597",
+      "MasterWeight": "4597"
+    },
+    {
+      "MID": "1256",
+      "MasterWeightID": "4927",
+      "MasterWeight": "4927"
+    },
+    {
+      "MID": "1257",
+      "MasterWeightID": "5300",
+      "MasterWeight": "5300"
+    },
+    {
+      "MID": "1258",
+      "MasterWeightID": "5800",
+      "MasterWeight": "5800"
+    },
+    {
+      "MID": "1259",
+      "MasterWeightID": "6600",
+      "MasterWeight": "6600"
+    },
+    {
+      "MID": "1260",
+      "MasterWeightID": "7500",
+      "MasterWeight": "7500"
+    },
+    {
+      "MID": "1261",
+      "MasterWeightID": "8500",
+      "MasterWeight": "8500"
+    }
+  ]
+}

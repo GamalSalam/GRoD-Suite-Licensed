@@ -1,0 +1,10 @@
+{
+  "columns": [
+    "RID",
+    "CID",
+    "MID",
+    "MasterWeightDCG",
+    "MaxPossibleMovingDistance"
+  ],
+  "records": []
+}

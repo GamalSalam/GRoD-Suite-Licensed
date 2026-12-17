@@ -1,0 +1,1565 @@
+{
+  "columns": [
+    "PK_RodDiameterID",
+    "FK_MoldedGuideID",
+    "RodDiameterID",
+    "RodDiameter",
+    "IsComparisonNormal"
+  ],
+  "records": [
+    {
+      "PK_RodDiameterID": "1",
+      "FK_MoldedGuideID": "1",
+      "RodDiameterID": "1",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "2",
+      "FK_MoldedGuideID": "1",
+      "RodDiameterID": "2",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "3",
+      "FK_MoldedGuideID": "1",
+      "RodDiameterID": "3",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "4",
+      "FK_MoldedGuideID": "1",
+      "RodDiameterID": "4",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "5",
+      "FK_MoldedGuideID": "2",
+      "RodDiameterID": "5",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "7",
+      "FK_MoldedGuideID": "2",
+      "RodDiameterID": "6",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "8",
+      "FK_MoldedGuideID": "2",
+      "RodDiameterID": "7",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "9",
+      "FK_MoldedGuideID": "2",
+      "RodDiameterID": "8",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "10",
+      "FK_MoldedGuideID": "3",
+      "RodDiameterID": "9",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "11",
+      "FK_MoldedGuideID": "3",
+      "RodDiameterID": "10",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "12",
+      "FK_MoldedGuideID": "3",
+      "RodDiameterID": "11",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "13",
+      "FK_MoldedGuideID": "3",
+      "RodDiameterID": "12",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "14",
+      "FK_MoldedGuideID": "4",
+      "RodDiameterID": "13",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "15",
+      "FK_MoldedGuideID": "4",
+      "RodDiameterID": "14",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "16",
+      "FK_MoldedGuideID": "4",
+      "RodDiameterID": "15",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "17",
+      "FK_MoldedGuideID": "4",
+      "RodDiameterID": "16",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "18",
+      "FK_MoldedGuideID": "5",
+      "RodDiameterID": "17",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "19",
+      "FK_MoldedGuideID": "5",
+      "RodDiameterID": "18",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "20",
+      "FK_MoldedGuideID": "5",
+      "RodDiameterID": "19",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "21",
+      "FK_MoldedGuideID": "5",
+      "RodDiameterID": "20",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "22",
+      "FK_MoldedGuideID": "6",
+      "RodDiameterID": "21",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "23",
+      "FK_MoldedGuideID": "6",
+      "RodDiameterID": "22",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "24",
+      "FK_MoldedGuideID": "6",
+      "RodDiameterID": "23",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "25",
+      "FK_MoldedGuideID": "6",
+      "RodDiameterID": "24",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "26",
+      "FK_MoldedGuideID": "7",
+      "RodDiameterID": "25",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "27",
+      "FK_MoldedGuideID": "7",
+      "RodDiameterID": "26",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "28",
+      "FK_MoldedGuideID": "7",
+      "RodDiameterID": "27",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "29",
+      "FK_MoldedGuideID": "7",
+      "RodDiameterID": "28",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "30",
+      "FK_MoldedGuideID": "8",
+      "RodDiameterID": "29",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "31",
+      "FK_MoldedGuideID": "8",
+      "RodDiameterID": "30",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "32",
+      "FK_MoldedGuideID": "8",
+      "RodDiameterID": "31",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "33",
+      "FK_MoldedGuideID": "8",
+      "RodDiameterID": "32",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "34",
+      "FK_MoldedGuideID": "9",
+      "RodDiameterID": "33",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "35",
+      "FK_MoldedGuideID": "9",
+      "RodDiameterID": "34",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "36",
+      "FK_MoldedGuideID": "9",
+      "RodDiameterID": "35",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "41",
+      "FK_MoldedGuideID": "9",
+      "RodDiameterID": "36",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "42",
+      "FK_MoldedGuideID": "10",
+      "RodDiameterID": "37",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "43",
+      "FK_MoldedGuideID": "10",
+      "RodDiameterID": "38",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "44",
+      "FK_MoldedGuideID": "10",
+      "RodDiameterID": "39",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "45",
+      "FK_MoldedGuideID": "10",
+      "RodDiameterID": "40",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "46",
+      "FK_MoldedGuideID": "11",
+      "RodDiameterID": "41",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "47",
+      "FK_MoldedGuideID": "11",
+      "RodDiameterID": "42",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "48",
+      "FK_MoldedGuideID": "11",
+      "RodDiameterID": "43",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "49",
+      "FK_MoldedGuideID": "11",
+      "RodDiameterID": "44",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "50",
+      "FK_MoldedGuideID": "12",
+      "RodDiameterID": "49",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "51",
+      "FK_MoldedGuideID": "12",
+      "RodDiameterID": "50",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "52",
+      "FK_MoldedGuideID": "12",
+      "RodDiameterID": "51",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "53",
+      "FK_MoldedGuideID": "12",
+      "RodDiameterID": "52",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "54",
+      "FK_MoldedGuideID": "13",
+      "RodDiameterID": "53",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "55",
+      "FK_MoldedGuideID": "13",
+      "RodDiameterID": "54",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "56",
+      "FK_MoldedGuideID": "13",
+      "RodDiameterID": "55",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "57",
+      "FK_MoldedGuideID": "13",
+      "RodDiameterID": "56",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "58",
+      "FK_MoldedGuideID": "14",
+      "RodDiameterID": "57",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "59",
+      "FK_MoldedGuideID": "14",
+      "RodDiameterID": "58",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "60",
+      "FK_MoldedGuideID": "14",
+      "RodDiameterID": "59",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "61",
+      "FK_MoldedGuideID": "14",
+      "RodDiameterID": "60",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "63",
+      "FK_MoldedGuideID": "15",
+      "RodDiameterID": "45",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "64",
+      "FK_MoldedGuideID": "15",
+      "RodDiameterID": "46",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "65",
+      "FK_MoldedGuideID": "15",
+      "RodDiameterID": "47",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "66",
+      "FK_MoldedGuideID": "15",
+      "RodDiameterID": "48",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "67",
+      "FK_MoldedGuideID": "16",
+      "RodDiameterID": "63",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "68",
+      "FK_MoldedGuideID": "16",
+      "RodDiameterID": "62",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "69",
+      "FK_MoldedGuideID": "16",
+      "RodDiameterID": "61",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "True"
+    },
+    {
+      "PK_RodDiameterID": "70",
+      "FK_MoldedGuideID": "16",
+      "RodDiameterID": "64",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "159",
+      "FK_MoldedGuideID": "17",
+      "RodDiameterID": "65",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "160",
+      "FK_MoldedGuideID": "17",
+      "RodDiameterID": "66",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "161",
+      "FK_MoldedGuideID": "17",
+      "RodDiameterID": "67",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "162",
+      "FK_MoldedGuideID": "17",
+      "RodDiameterID": "68",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "163",
+      "FK_MoldedGuideID": "17",
+      "RodDiameterID": "69",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "164",
+      "FK_MoldedGuideID": "18",
+      "RodDiameterID": "70",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "165",
+      "FK_MoldedGuideID": "18",
+      "RodDiameterID": "71",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "166",
+      "FK_MoldedGuideID": "18",
+      "RodDiameterID": "72",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "167",
+      "FK_MoldedGuideID": "18",
+      "RodDiameterID": "73",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "168",
+      "FK_MoldedGuideID": "18",
+      "RodDiameterID": "74",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "169",
+      "FK_MoldedGuideID": "19",
+      "RodDiameterID": "75",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "170",
+      "FK_MoldedGuideID": "19",
+      "RodDiameterID": "76",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "171",
+      "FK_MoldedGuideID": "19",
+      "RodDiameterID": "77",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "172",
+      "FK_MoldedGuideID": "19",
+      "RodDiameterID": "78",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "173",
+      "FK_MoldedGuideID": "19",
+      "RodDiameterID": "79",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "174",
+      "FK_MoldedGuideID": "20",
+      "RodDiameterID": "80",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "175",
+      "FK_MoldedGuideID": "20",
+      "RodDiameterID": "81",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "176",
+      "FK_MoldedGuideID": "20",
+      "RodDiameterID": "82",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "177",
+      "FK_MoldedGuideID": "20",
+      "RodDiameterID": "83",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "178",
+      "FK_MoldedGuideID": "20",
+      "RodDiameterID": "84",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "179",
+      "FK_MoldedGuideID": "21",
+      "RodDiameterID": "85",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "180",
+      "FK_MoldedGuideID": "21",
+      "RodDiameterID": "86",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "181",
+      "FK_MoldedGuideID": "21",
+      "RodDiameterID": "87",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "182",
+      "FK_MoldedGuideID": "21",
+      "RodDiameterID": "88",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "183",
+      "FK_MoldedGuideID": "22",
+      "RodDiameterID": "89",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "184",
+      "FK_MoldedGuideID": "22",
+      "RodDiameterID": "90",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "185",
+      "FK_MoldedGuideID": "22",
+      "RodDiameterID": "91",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "186",
+      "FK_MoldedGuideID": "22",
+      "RodDiameterID": "92",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "187",
+      "FK_MoldedGuideID": "23",
+      "RodDiameterID": "93",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "188",
+      "FK_MoldedGuideID": "23",
+      "RodDiameterID": "94",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "189",
+      "FK_MoldedGuideID": "23",
+      "RodDiameterID": "95",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "190",
+      "FK_MoldedGuideID": "23",
+      "RodDiameterID": "96",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "191",
+      "FK_MoldedGuideID": "24",
+      "RodDiameterID": "97",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "192",
+      "FK_MoldedGuideID": "24",
+      "RodDiameterID": "98",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "193",
+      "FK_MoldedGuideID": "24",
+      "RodDiameterID": "99",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "194",
+      "FK_MoldedGuideID": "24",
+      "RodDiameterID": "100",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "195",
+      "FK_MoldedGuideID": "25",
+      "RodDiameterID": "101",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "196",
+      "FK_MoldedGuideID": "25",
+      "RodDiameterID": "102",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "197",
+      "FK_MoldedGuideID": "25",
+      "RodDiameterID": "103",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "198",
+      "FK_MoldedGuideID": "25",
+      "RodDiameterID": "104",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "199",
+      "FK_MoldedGuideID": "26",
+      "RodDiameterID": "105",
+      "RodDiameter": "0.625",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "200",
+      "FK_MoldedGuideID": "26",
+      "RodDiameterID": "106",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "201",
+      "FK_MoldedGuideID": "26",
+      "RodDiameterID": "107",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "202",
+      "FK_MoldedGuideID": "26",
+      "RodDiameterID": "108",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "203",
+      "FK_MoldedGuideID": "27",
+      "RodDiameterID": "109",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "204",
+      "FK_MoldedGuideID": "27",
+      "RodDiameterID": "110",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "205",
+      "FK_MoldedGuideID": "28",
+      "RodDiameterID": "111",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "206",
+      "FK_MoldedGuideID": "28",
+      "RodDiameterID": "112",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "207",
+      "FK_MoldedGuideID": "28",
+      "RodDiameterID": "113",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "208",
+      "FK_MoldedGuideID": "29",
+      "RodDiameterID": "114",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "209",
+      "FK_MoldedGuideID": "29",
+      "RodDiameterID": "115",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "210",
+      "FK_MoldedGuideID": "29",
+      "RodDiameterID": "116",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "211",
+      "FK_MoldedGuideID": "30",
+      "RodDiameterID": "117",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "212",
+      "FK_MoldedGuideID": "30",
+      "RodDiameterID": "118",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "213",
+      "FK_MoldedGuideID": "30",
+      "RodDiameterID": "119",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "214",
+      "FK_MoldedGuideID": "31",
+      "RodDiameterID": "120",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "215",
+      "FK_MoldedGuideID": "31",
+      "RodDiameterID": "121",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "216",
+      "FK_MoldedGuideID": "31",
+      "RodDiameterID": "122",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "217",
+      "FK_MoldedGuideID": "32",
+      "RodDiameterID": "123",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "218",
+      "FK_MoldedGuideID": "32",
+      "RodDiameterID": "124",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "219",
+      "FK_MoldedGuideID": "32",
+      "RodDiameterID": "125",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "220",
+      "FK_MoldedGuideID": "33",
+      "RodDiameterID": "126",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "221",
+      "FK_MoldedGuideID": "33",
+      "RodDiameterID": "127",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "222",
+      "FK_MoldedGuideID": "33",
+      "RodDiameterID": "128",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "223",
+      "FK_MoldedGuideID": "34",
+      "RodDiameterID": "129",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "224",
+      "FK_MoldedGuideID": "34",
+      "RodDiameterID": "130",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "225",
+      "FK_MoldedGuideID": "34",
+      "RodDiameterID": "131",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "226",
+      "FK_MoldedGuideID": "35",
+      "RodDiameterID": "132",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "227",
+      "FK_MoldedGuideID": "35",
+      "RodDiameterID": "133",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "228",
+      "FK_MoldedGuideID": "35",
+      "RodDiameterID": "134",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "229",
+      "FK_MoldedGuideID": "36",
+      "RodDiameterID": "135",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "230",
+      "FK_MoldedGuideID": "36",
+      "RodDiameterID": "136",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "231",
+      "FK_MoldedGuideID": "36",
+      "RodDiameterID": "137",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "232",
+      "FK_MoldedGuideID": "37",
+      "RodDiameterID": "138",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "233",
+      "FK_MoldedGuideID": "37",
+      "RodDiameterID": "139",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "234",
+      "FK_MoldedGuideID": "37",
+      "RodDiameterID": "140",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "235",
+      "FK_MoldedGuideID": "38",
+      "RodDiameterID": "141",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "236",
+      "FK_MoldedGuideID": "38",
+      "RodDiameterID": "142",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "237",
+      "FK_MoldedGuideID": "38",
+      "RodDiameterID": "143",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "238",
+      "FK_MoldedGuideID": "39",
+      "RodDiameterID": "144",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "239",
+      "FK_MoldedGuideID": "39",
+      "RodDiameterID": "145",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "240",
+      "FK_MoldedGuideID": "39",
+      "RodDiameterID": "146",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "241",
+      "FK_MoldedGuideID": "40",
+      "RodDiameterID": "147",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "242",
+      "FK_MoldedGuideID": "40",
+      "RodDiameterID": "148",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "243",
+      "FK_MoldedGuideID": "40",
+      "RodDiameterID": "149",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "244",
+      "FK_MoldedGuideID": "41",
+      "RodDiameterID": "150",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "245",
+      "FK_MoldedGuideID": "41",
+      "RodDiameterID": "151",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "246",
+      "FK_MoldedGuideID": "41",
+      "RodDiameterID": "152",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "247",
+      "FK_MoldedGuideID": "42",
+      "RodDiameterID": "153",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "248",
+      "FK_MoldedGuideID": "42",
+      "RodDiameterID": "154",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "249",
+      "FK_MoldedGuideID": "42",
+      "RodDiameterID": "155",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "250",
+      "FK_MoldedGuideID": "42",
+      "RodDiameterID": "156",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "251",
+      "FK_MoldedGuideID": "43",
+      "RodDiameterID": "157",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "252",
+      "FK_MoldedGuideID": "43",
+      "RodDiameterID": "158",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "253",
+      "FK_MoldedGuideID": "43",
+      "RodDiameterID": "159",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "254",
+      "FK_MoldedGuideID": "43",
+      "RodDiameterID": "160",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "255",
+      "FK_MoldedGuideID": "44",
+      "RodDiameterID": "161",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "256",
+      "FK_MoldedGuideID": "44",
+      "RodDiameterID": "162",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "257",
+      "FK_MoldedGuideID": "44",
+      "RodDiameterID": "163",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "258",
+      "FK_MoldedGuideID": "44",
+      "RodDiameterID": "164",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "259",
+      "FK_MoldedGuideID": "45",
+      "RodDiameterID": "165",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "260",
+      "FK_MoldedGuideID": "45",
+      "RodDiameterID": "166",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "261",
+      "FK_MoldedGuideID": "45",
+      "RodDiameterID": "167",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "262",
+      "FK_MoldedGuideID": "45",
+      "RodDiameterID": "168",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "263",
+      "FK_MoldedGuideID": "46",
+      "RodDiameterID": "169",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "264",
+      "FK_MoldedGuideID": "46",
+      "RodDiameterID": "170",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "265",
+      "FK_MoldedGuideID": "46",
+      "RodDiameterID": "171",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "266",
+      "FK_MoldedGuideID": "46",
+      "RodDiameterID": "172",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "267",
+      "FK_MoldedGuideID": "47",
+      "RodDiameterID": "173",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "268",
+      "FK_MoldedGuideID": "47",
+      "RodDiameterID": "174",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "269",
+      "FK_MoldedGuideID": "47",
+      "RodDiameterID": "175",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "270",
+      "FK_MoldedGuideID": "47",
+      "RodDiameterID": "176",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "271",
+      "FK_MoldedGuideID": "48",
+      "RodDiameterID": "177",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "272",
+      "FK_MoldedGuideID": "48",
+      "RodDiameterID": "178",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "273",
+      "FK_MoldedGuideID": "48",
+      "RodDiameterID": "179",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "274",
+      "FK_MoldedGuideID": "49",
+      "RodDiameterID": "180",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "275",
+      "FK_MoldedGuideID": "49",
+      "RodDiameterID": "181",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "276",
+      "FK_MoldedGuideID": "49",
+      "RodDiameterID": "182",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "277",
+      "FK_MoldedGuideID": "50",
+      "RodDiameterID": "183",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "278",
+      "FK_MoldedGuideID": "50",
+      "RodDiameterID": "184",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "279",
+      "FK_MoldedGuideID": "50",
+      "RodDiameterID": "185",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "280",
+      "FK_MoldedGuideID": "51",
+      "RodDiameterID": "186",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "281",
+      "FK_MoldedGuideID": "51",
+      "RodDiameterID": "187",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "282",
+      "FK_MoldedGuideID": "51",
+      "RodDiameterID": "188",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "283",
+      "FK_MoldedGuideID": "52",
+      "RodDiameterID": "189",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "284",
+      "FK_MoldedGuideID": "52",
+      "RodDiameterID": "190",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "285",
+      "FK_MoldedGuideID": "52",
+      "RodDiameterID": "191",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "286",
+      "FK_MoldedGuideID": "53",
+      "RodDiameterID": "192",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "287",
+      "FK_MoldedGuideID": "53",
+      "RodDiameterID": "193",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "288",
+      "FK_MoldedGuideID": "53",
+      "RodDiameterID": "194",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "289",
+      "FK_MoldedGuideID": "54",
+      "RodDiameterID": "195",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "290",
+      "FK_MoldedGuideID": "54",
+      "RodDiameterID": "196",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "291",
+      "FK_MoldedGuideID": "54",
+      "RodDiameterID": "197",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "292",
+      "FK_MoldedGuideID": "55",
+      "RodDiameterID": "198",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "293",
+      "FK_MoldedGuideID": "55",
+      "RodDiameterID": "199",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "294",
+      "FK_MoldedGuideID": "56",
+      "RodDiameterID": "200",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "295",
+      "FK_MoldedGuideID": "56",
+      "RodDiameterID": "201",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "296",
+      "FK_MoldedGuideID": "56",
+      "RodDiameterID": "202",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "297",
+      "FK_MoldedGuideID": "57",
+      "RodDiameterID": "203",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "298",
+      "FK_MoldedGuideID": "57",
+      "RodDiameterID": "204",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "299",
+      "FK_MoldedGuideID": "57",
+      "RodDiameterID": "205",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "300",
+      "FK_MoldedGuideID": "58",
+      "RodDiameterID": "206",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "301",
+      "FK_MoldedGuideID": "58",
+      "RodDiameterID": "207",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "302",
+      "FK_MoldedGuideID": "58",
+      "RodDiameterID": "208",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "303",
+      "FK_MoldedGuideID": "59",
+      "RodDiameterID": "209",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "304",
+      "FK_MoldedGuideID": "59",
+      "RodDiameterID": "210",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "305",
+      "FK_MoldedGuideID": "59",
+      "RodDiameterID": "211",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "306",
+      "FK_MoldedGuideID": "55",
+      "RodDiameterID": "212",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "307",
+      "FK_MoldedGuideID": "54",
+      "RodDiameterID": "213",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "308",
+      "FK_MoldedGuideID": "56",
+      "RodDiameterID": "214",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "309",
+      "FK_MoldedGuideID": "60",
+      "RodDiameterID": "215",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "310",
+      "FK_MoldedGuideID": "60",
+      "RodDiameterID": "216",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "311",
+      "FK_MoldedGuideID": "60",
+      "RodDiameterID": "217",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "312",
+      "FK_MoldedGuideID": "60",
+      "RodDiameterID": "218",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "313",
+      "FK_MoldedGuideID": "61",
+      "RodDiameterID": "219",
+      "RodDiameter": "0.75",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "314",
+      "FK_MoldedGuideID": "61",
+      "RodDiameterID": "220",
+      "RodDiameter": "0.875",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "315",
+      "FK_MoldedGuideID": "61",
+      "RodDiameterID": "221",
+      "RodDiameter": "1",
+      "IsComparisonNormal": "False"
+    },
+    {
+      "PK_RodDiameterID": "316",
+      "FK_MoldedGuideID": "61",
+      "RodDiameterID": "222",
+      "RodDiameter": "1.125",
+      "IsComparisonNormal": "False"
+    }
+  ]
+}

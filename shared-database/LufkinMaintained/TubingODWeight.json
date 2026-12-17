@@ -1,0 +1,4124 @@
+{
+  "columns": [
+    "PK_TubingODID",
+    "FK_RodDiameterID",
+    "TubingOD",
+    "ConditionalOperator",
+    "Weight",
+    "IsDefaultWeight"
+  ],
+  "records": [
+    {
+      "PK_TubingODID": "1",
+      "FK_RodDiameterID": "1",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "2",
+      "FK_RodDiameterID": "1",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "3",
+      "FK_RodDiameterID": "2",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "4",
+      "FK_RodDiameterID": "2",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "5",
+      "FK_RodDiameterID": "2",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "6",
+      "FK_RodDiameterID": "3",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "7",
+      "FK_RodDiameterID": "3",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "8",
+      "FK_RodDiameterID": "3",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "9",
+      "FK_RodDiameterID": "4",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "10",
+      "FK_RodDiameterID": "4",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "11",
+      "FK_RodDiameterID": "5",
+      "TubingOD": "0",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "12",
+      "FK_RodDiameterID": "6",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "13",
+      "FK_RodDiameterID": "6",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "14",
+      "FK_RodDiameterID": "6",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "15",
+      "FK_RodDiameterID": "7",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "16",
+      "FK_RodDiameterID": "7",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "17",
+      "FK_RodDiameterID": "8",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "18",
+      "FK_RodDiameterID": "8",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "19",
+      "FK_RodDiameterID": "7",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "20",
+      "FK_RodDiameterID": "9",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "21",
+      "FK_RodDiameterID": "9",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "22",
+      "FK_RodDiameterID": "10",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "23",
+      "FK_RodDiameterID": "10",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "24",
+      "FK_RodDiameterID": "10",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "25",
+      "FK_RodDiameterID": "11",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "26",
+      "FK_RodDiameterID": "11",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "27",
+      "FK_RodDiameterID": "12",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "28",
+      "FK_RodDiameterID": "12",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "29",
+      "FK_RodDiameterID": "13",
+      "TubingOD": "0.625",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "30",
+      "FK_RodDiameterID": "14",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "31",
+      "FK_RodDiameterID": "14",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "32",
+      "FK_RodDiameterID": "14",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "33",
+      "FK_RodDiameterID": "15",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "34",
+      "FK_RodDiameterID": "15",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "35",
+      "FK_RodDiameterID": "15",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "36",
+      "FK_RodDiameterID": "16",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "37",
+      "FK_RodDiameterID": "17",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "38",
+      "FK_RodDiameterID": "18",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "39",
+      "FK_RodDiameterID": "18",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "40",
+      "FK_RodDiameterID": "18",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "41",
+      "FK_RodDiameterID": "19",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "2.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "42",
+      "FK_RodDiameterID": "19",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "43",
+      "FK_RodDiameterID": "19",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "44",
+      "FK_RodDiameterID": "20",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "45",
+      "FK_RodDiameterID": "20",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "4.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "46",
+      "FK_RodDiameterID": "21",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "47",
+      "FK_RodDiameterID": "21",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "48",
+      "FK_RodDiameterID": "22",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "49",
+      "FK_RodDiameterID": "22",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "50",
+      "FK_RodDiameterID": "22",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "51",
+      "FK_RodDiameterID": "23",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "52",
+      "FK_RodDiameterID": "23",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "53",
+      "FK_RodDiameterID": "23",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "54",
+      "FK_RodDiameterID": "25",
+      "TubingOD": "0",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "55",
+      "FK_RodDiameterID": "26",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "56",
+      "FK_RodDiameterID": "26",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "57",
+      "FK_RodDiameterID": "26",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "58",
+      "FK_RodDiameterID": "27",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "59",
+      "FK_RodDiameterID": "27",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "60",
+      "FK_RodDiameterID": "27",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "61",
+      "FK_RodDiameterID": "28",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "62",
+      "FK_RodDiameterID": "28",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "63",
+      "FK_RodDiameterID": "29",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "64",
+      "FK_RodDiameterID": "29",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "65",
+      "FK_RodDiameterID": "30",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "66",
+      "FK_RodDiameterID": "30",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "67",
+      "FK_RodDiameterID": "30",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "68",
+      "FK_RodDiameterID": "31",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "69",
+      "FK_RodDiameterID": "31",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "70",
+      "FK_RodDiameterID": "31",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "71",
+      "FK_RodDiameterID": "32",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "72",
+      "FK_RodDiameterID": "32",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "73",
+      "FK_RodDiameterID": "33",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "74",
+      "FK_RodDiameterID": "33",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "75",
+      "FK_RodDiameterID": "34",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "76",
+      "FK_RodDiameterID": "34",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "77",
+      "FK_RodDiameterID": "34",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "78",
+      "FK_RodDiameterID": "35",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "79",
+      "FK_RodDiameterID": "35",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "80",
+      "FK_RodDiameterID": "35",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "81",
+      "FK_RodDiameterID": "36",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "82",
+      "FK_RodDiameterID": "36",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "83",
+      "FK_RodDiameterID": "24",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "84",
+      "FK_RodDiameterID": "24",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "85",
+      "FK_RodDiameterID": "16",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "86",
+      "FK_RodDiameterID": "11",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "87",
+      "FK_RodDiameterID": "1",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "88",
+      "FK_RodDiameterID": "2",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "90",
+      "FK_RodDiameterID": "3",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "91",
+      "FK_RodDiameterID": "4",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "92",
+      "FK_RodDiameterID": "5",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "93",
+      "FK_RodDiameterID": "6",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "94",
+      "FK_RodDiameterID": "7",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "95",
+      "FK_RodDiameterID": "8",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "96",
+      "FK_RodDiameterID": "9",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "97",
+      "FK_RodDiameterID": "10",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "98",
+      "FK_RodDiameterID": "11",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "99",
+      "FK_RodDiameterID": "12",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "100",
+      "FK_RodDiameterID": "13",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "101",
+      "FK_RodDiameterID": "14",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "102",
+      "FK_RodDiameterID": "15",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "103",
+      "FK_RodDiameterID": "16",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "104",
+      "FK_RodDiameterID": "17",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "3.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "105",
+      "FK_RodDiameterID": "18",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "3.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "106",
+      "FK_RodDiameterID": "19",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "3.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "107",
+      "FK_RodDiameterID": "20",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "3.6",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "108",
+      "FK_RodDiameterID": "21",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "109",
+      "FK_RodDiameterID": "22",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "110",
+      "FK_RodDiameterID": "23",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "111",
+      "FK_RodDiameterID": "24",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.3",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "112",
+      "FK_RodDiameterID": "25",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "113",
+      "FK_RodDiameterID": "26",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "114",
+      "FK_RodDiameterID": "27",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "115",
+      "FK_RodDiameterID": "28",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "116",
+      "FK_RodDiameterID": "29",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "117",
+      "FK_RodDiameterID": "30",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "118",
+      "FK_RodDiameterID": "31",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "119",
+      "FK_RodDiameterID": "32",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "120",
+      "FK_RodDiameterID": "33",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "121",
+      "FK_RodDiameterID": "34",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "122",
+      "FK_RodDiameterID": "35",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "123",
+      "FK_RodDiameterID": "36",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "125",
+      "FK_RodDiameterID": "38",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "126",
+      "FK_RodDiameterID": "38",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "127",
+      "FK_RodDiameterID": "38",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "128",
+      "FK_RodDiameterID": "39",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "129",
+      "FK_RodDiameterID": "39",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "130",
+      "FK_RodDiameterID": "39",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "131",
+      "FK_RodDiameterID": "40",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "132",
+      "FK_RodDiameterID": "40",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "133",
+      "FK_RodDiameterID": "41",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "134",
+      "FK_RodDiameterID": "41",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "135",
+      "FK_RodDiameterID": "42",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "136",
+      "FK_RodDiameterID": "42",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "137",
+      "FK_RodDiameterID": "42",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "15.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "138",
+      "FK_RodDiameterID": "43",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "139",
+      "FK_RodDiameterID": "43",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "140",
+      "FK_RodDiameterID": "43",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "141",
+      "FK_RodDiameterID": "44",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "142",
+      "FK_RodDiameterID": "44",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "143",
+      "FK_RodDiameterID": "45",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "144",
+      "FK_RodDiameterID": "45",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "145",
+      "FK_RodDiameterID": "46",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "146",
+      "FK_RodDiameterID": "46",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "13.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "147",
+      "FK_RodDiameterID": "46",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "148",
+      "FK_RodDiameterID": "47",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "149",
+      "FK_RodDiameterID": "47",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "150",
+      "FK_RodDiameterID": "47",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "151",
+      "FK_RodDiameterID": "48",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "152",
+      "FK_RodDiameterID": "48",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "153",
+      "FK_RodDiameterID": "49",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "154",
+      "FK_RodDiameterID": "49",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "155",
+      "FK_RodDiameterID": "50",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "156",
+      "FK_RodDiameterID": "50",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "157",
+      "FK_RodDiameterID": "50",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "158",
+      "FK_RodDiameterID": "51",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "159",
+      "FK_RodDiameterID": "51",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "160",
+      "FK_RodDiameterID": "51",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "161",
+      "FK_RodDiameterID": "52",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.9",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "162",
+      "FK_RodDiameterID": "52",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "163",
+      "FK_RodDiameterID": "53",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.825",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "164",
+      "FK_RodDiameterID": "53",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.235",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "165",
+      "FK_RodDiameterID": "54",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.152",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "166",
+      "FK_RodDiameterID": "54",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.453",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "167",
+      "FK_RodDiameterID": "54",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "20.029",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "168",
+      "FK_RodDiameterID": "55",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.069",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "169",
+      "FK_RodDiameterID": "55",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.277",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "170",
+      "FK_RodDiameterID": "55",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "18.596",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "171",
+      "FK_RodDiameterID": "56",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.101",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "172",
+      "FK_RodDiameterID": "56",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.676",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "173",
+      "FK_RodDiameterID": "57",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.24",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "174",
+      "FK_RodDiameterID": "57",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "175",
+      "FK_RodDiameterID": "58",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.12",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "176",
+      "FK_RodDiameterID": "58",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "13.28",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "177",
+      "FK_RodDiameterID": "58",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "20.96",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "178",
+      "FK_RodDiameterID": "59",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.84",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "179",
+      "FK_RodDiameterID": "59",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "180",
+      "FK_RodDiameterID": "59",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "19.68",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "181",
+      "FK_RodDiameterID": "60",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.56",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "182",
+      "FK_RodDiameterID": "60",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.72",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "183",
+      "FK_RodDiameterID": "61",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.925",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "184",
+      "FK_RodDiameterID": "61",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.689",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "185",
+      "FK_RodDiameterID": "62",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.432",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "186",
+      "FK_RodDiameterID": "62",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.054",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "187",
+      "FK_RodDiameterID": "62",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.851",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "188",
+      "FK_RodDiameterID": "63",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.656",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "189",
+      "FK_RodDiameterID": "63",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.56",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "190",
+      "FK_RodDiameterID": "63",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.216",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "191",
+      "FK_RodDiameterID": "64",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.749",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "192",
+      "FK_RodDiameterID": "64",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.405",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "193",
+      "FK_RodDiameterID": "37",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "194",
+      "FK_RodDiameterID": "38",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "195",
+      "FK_RodDiameterID": "39",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "196",
+      "FK_RodDiameterID": "40",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.9",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "197",
+      "FK_RodDiameterID": "41",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "198",
+      "FK_RodDiameterID": "42",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "199",
+      "FK_RodDiameterID": "43",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "200",
+      "FK_RodDiameterID": "44",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "201",
+      "FK_RodDiameterID": "45",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "202",
+      "FK_RodDiameterID": "46",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "203",
+      "FK_RodDiameterID": "47",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "204",
+      "FK_RodDiameterID": "48",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "205",
+      "FK_RodDiameterID": "49",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "206",
+      "FK_RodDiameterID": "50",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "207",
+      "FK_RodDiameterID": "51",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "208",
+      "FK_RodDiameterID": "52",
+      "TubingOD": "0",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.4",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "209",
+      "FK_RodDiameterID": "53",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.101",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "210",
+      "FK_RodDiameterID": "53",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.676",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "212",
+      "FK_RodDiameterID": "54",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.101",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "213",
+      "FK_RodDiameterID": "54",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.676",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "214",
+      "FK_RodDiameterID": "55",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.101",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "215",
+      "FK_RodDiameterID": "55",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.676",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "216",
+      "FK_RodDiameterID": "56",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.101",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "217",
+      "FK_RodDiameterID": "56",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.676",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "218",
+      "FK_RodDiameterID": "57",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.56",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "219",
+      "FK_RodDiameterID": "57",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.72",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "220",
+      "FK_RodDiameterID": "58",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.56",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "221",
+      "FK_RodDiameterID": "58",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.72",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "222",
+      "FK_RodDiameterID": "59",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.56",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "223",
+      "FK_RodDiameterID": "59",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.72",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "224",
+      "FK_RodDiameterID": "60",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.56",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "225",
+      "FK_RodDiameterID": "60",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.72",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "226",
+      "FK_RodDiameterID": "61",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.749",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "227",
+      "FK_RodDiameterID": "61",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.405",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "228",
+      "FK_RodDiameterID": "62",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.749",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "229",
+      "FK_RodDiameterID": "62",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.405",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "230",
+      "FK_RodDiameterID": "63",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.749",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "231",
+      "FK_RodDiameterID": "63",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.405",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "232",
+      "FK_RodDiameterID": "64",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.749",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "233",
+      "FK_RodDiameterID": "64",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.405",
+      "IsDefaultWeight": "True"
+    },
+    {
+      "PK_TubingODID": "234",
+      "FK_RodDiameterID": "37",
+      "TubingOD": "0",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "235",
+      "FK_RodDiameterID": "65",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "236",
+      "FK_RodDiameterID": "65",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.36",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "237",
+      "FK_RodDiameterID": "65",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "13.18",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "238",
+      "FK_RodDiameterID": "66",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.86",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "239",
+      "FK_RodDiameterID": "66",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.87",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "240",
+      "FK_RodDiameterID": "66",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.53",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "241",
+      "FK_RodDiameterID": "67",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.11",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "242",
+      "FK_RodDiameterID": "67",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.16",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "243",
+      "FK_RodDiameterID": "67",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.82",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "244",
+      "FK_RodDiameterID": "67",
+      "TubingOD": "4.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.83",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "245",
+      "FK_RodDiameterID": "68",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.49",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "246",
+      "FK_RodDiameterID": "68",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.03",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "247",
+      "FK_RodDiameterID": "68",
+      "TubingOD": "4.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.98",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "248",
+      "FK_RodDiameterID": "69",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "249",
+      "FK_RodDiameterID": "69",
+      "TubingOD": "4.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.04",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "250",
+      "FK_RodDiameterID": "70",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.19",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "251",
+      "FK_RodDiameterID": "70",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.05",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "252",
+      "FK_RodDiameterID": "70",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "15.61",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "253",
+      "FK_RodDiameterID": "71",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.52",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "254",
+      "FK_RodDiameterID": "71",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.42",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "255",
+      "FK_RodDiameterID": "71",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "14.88",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "256",
+      "FK_RodDiameterID": "72",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.74",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "257",
+      "FK_RodDiameterID": "72",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.62",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "258",
+      "FK_RodDiameterID": "72",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "14.02",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "259",
+      "FK_RodDiameterID": "72",
+      "TubingOD": "4.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "18.25",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "260",
+      "FK_RodDiameterID": "73",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.74",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "261",
+      "FK_RodDiameterID": "73",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "13.04",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "262",
+      "FK_RodDiameterID": "73",
+      "TubingOD": "4.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.27",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "263",
+      "FK_RodDiameterID": "74",
+      "TubingOD": "2.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.93",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "264",
+      "FK_RodDiameterID": "74",
+      "TubingOD": "4.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.19",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "265",
+      "FK_RodDiameterID": "75",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.93",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "266",
+      "FK_RodDiameterID": "75",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.98",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "267",
+      "FK_RodDiameterID": "75",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.47",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "268",
+      "FK_RodDiameterID": "76",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.16",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "269",
+      "FK_RodDiameterID": "76",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.17",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "270",
+      "FK_RodDiameterID": "76",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.66",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "271",
+      "FK_RodDiameterID": "77",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.26",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "272",
+      "FK_RodDiameterID": "77",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.29",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "273",
+      "FK_RodDiameterID": "77",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.78",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "274",
+      "FK_RodDiameterID": "78",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.12",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "275",
+      "FK_RodDiameterID": "78",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.79",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "276",
+      "FK_RodDiameterID": "79",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.63",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "277",
+      "FK_RodDiameterID": "80",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.52",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "278",
+      "FK_RodDiameterID": "80",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "15.08",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "279",
+      "FK_RodDiameterID": "80",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "19.52",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "280",
+      "FK_RodDiameterID": "81",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.61",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "281",
+      "FK_RodDiameterID": "81",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "14.16",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "282",
+      "FK_RodDiameterID": "81",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.55",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "283",
+      "FK_RodDiameterID": "82",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.55",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "284",
+      "FK_RodDiameterID": "82",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "13.34",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "285",
+      "FK_RodDiameterID": "82",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17.52",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "286",
+      "FK_RodDiameterID": "83",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.88",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "287",
+      "FK_RodDiameterID": "83",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.29",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "288",
+      "FK_RodDiameterID": "84",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "LTE",
+      "Weight": "14.91",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "289",
+      "FK_RodDiameterID": "85",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.86",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "290",
+      "FK_RodDiameterID": "86",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.84",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "291",
+      "FK_RodDiameterID": "87",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.72",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "292",
+      "FK_RodDiameterID": "88",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.46",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "293",
+      "FK_RodDiameterID": "89",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "13.67",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "294",
+      "FK_RodDiameterID": "90",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.49",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "295",
+      "FK_RodDiameterID": "91",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.21",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "296",
+      "FK_RodDiameterID": "92",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.75",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "297",
+      "FK_RodDiameterID": "93",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.81",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "298",
+      "FK_RodDiameterID": "93",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.17",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "299",
+      "FK_RodDiameterID": "94",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.42",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "300",
+      "FK_RodDiameterID": "94",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.78",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "301",
+      "FK_RodDiameterID": "95",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "2.96",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "302",
+      "FK_RodDiameterID": "95",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.29",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "303",
+      "FK_RodDiameterID": "96",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.73",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "304",
+      "FK_RodDiameterID": "97",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.41",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "305",
+      "FK_RodDiameterID": "97",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.27",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "306",
+      "FK_RodDiameterID": "98",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.96",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "307",
+      "FK_RodDiameterID": "98",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.79",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "308",
+      "FK_RodDiameterID": "99",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.42",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "309",
+      "FK_RodDiameterID": "99",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.22",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "310",
+      "FK_RodDiameterID": "100",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.55",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "311",
+      "FK_RodDiameterID": "101",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.84",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "312",
+      "FK_RodDiameterID": "101",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.47",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "313",
+      "FK_RodDiameterID": "102",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.46",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "314",
+      "FK_RodDiameterID": "102",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.04",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "315",
+      "FK_RodDiameterID": "103",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "2.96",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "316",
+      "FK_RodDiameterID": "103",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "4.59",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "317",
+      "FK_RodDiameterID": "104",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.02",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "318",
+      "FK_RodDiameterID": "105",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.48",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "319",
+      "FK_RodDiameterID": "105",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.36",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "320",
+      "FK_RodDiameterID": "106",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.02",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "321",
+      "FK_RodDiameterID": "106",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.89",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "322",
+      "FK_RodDiameterID": "107",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.48",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "323",
+      "FK_RodDiameterID": "107",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.32",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "324",
+      "FK_RodDiameterID": "108",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.67",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "325",
+      "FK_RodDiameterID": "17",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "4.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "326",
+      "FK_RodDiameterID": "109",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.142",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "327",
+      "FK_RodDiameterID": "109",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.142",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "328",
+      "FK_RodDiameterID": "110",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.22",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "329",
+      "FK_RodDiameterID": "110",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.22",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "330",
+      "FK_RodDiameterID": "111",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.616",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "331",
+      "FK_RodDiameterID": "111",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.616",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "332",
+      "FK_RodDiameterID": "112",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.664",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "333",
+      "FK_RodDiameterID": "112",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.664",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "334",
+      "FK_RodDiameterID": "113",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.593",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "335",
+      "FK_RodDiameterID": "114",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "16.219",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "336",
+      "FK_RodDiameterID": "114",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.219",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "337",
+      "FK_RodDiameterID": "115",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "14.969",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "338",
+      "FK_RodDiameterID": "115",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.969",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "339",
+      "FK_RodDiameterID": "116",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.551",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "340",
+      "FK_RodDiameterID": "117",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.372",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "341",
+      "FK_RodDiameterID": "117",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.641",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "342",
+      "FK_RodDiameterID": "118",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.105",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "343",
+      "FK_RodDiameterID": "118",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.174",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "344",
+      "FK_RodDiameterID": "119",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.517",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "345",
+      "FK_RodDiameterID": "120",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.08",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "346",
+      "FK_RodDiameterID": "120",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "347",
+      "FK_RodDiameterID": "121",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.823",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "348",
+      "FK_RodDiameterID": "121",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.75",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "349",
+      "FK_RodDiameterID": "122",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.116",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "350",
+      "FK_RodDiameterID": "123",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.364",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "351",
+      "FK_RodDiameterID": "123",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.119",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "352",
+      "FK_RodDiameterID": "124",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.13",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "353",
+      "FK_RodDiameterID": "124",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.709",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "354",
+      "FK_RodDiameterID": "125",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.131",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "355",
+      "FK_RodDiameterID": "126",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.625",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "356",
+      "FK_RodDiameterID": "126",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.494",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "357",
+      "FK_RodDiameterID": "127",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.446",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "358",
+      "FK_RodDiameterID": "127",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.181",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "359",
+      "FK_RodDiameterID": "128",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.739",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "360",
+      "FK_RodDiameterID": "129",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.006",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "361",
+      "FK_RodDiameterID": "129",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.579",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "362",
+      "FK_RodDiameterID": "130",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.783",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "363",
+      "FK_RodDiameterID": "130",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.189",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "364",
+      "FK_RodDiameterID": "131",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.638",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "365",
+      "FK_RodDiameterID": "132",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.523",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "366",
+      "FK_RodDiameterID": "132",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.34",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "367",
+      "FK_RodDiameterID": "133",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.347",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "368",
+      "FK_RodDiameterID": "133",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.032",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "369",
+      "FK_RodDiameterID": "134",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.598",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "370",
+      "FK_RodDiameterID": "135",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.063",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "371",
+      "FK_RodDiameterID": "135",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.016",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "372",
+      "FK_RodDiameterID": "136",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "373",
+      "FK_RodDiameterID": "136",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.631",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "374",
+      "FK_RodDiameterID": "137",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.305",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "375",
+      "FK_RodDiameterID": "138",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.852",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "376",
+      "FK_RodDiameterID": "138",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.703",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "377",
+      "FK_RodDiameterID": "139",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.598",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "378",
+      "FK_RodDiameterID": "139",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.331",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "379",
+      "FK_RodDiameterID": "140",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.015",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "380",
+      "FK_RodDiameterID": "141",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.333",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "381",
+      "FK_RodDiameterID": "141",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.931",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "382",
+      "FK_RodDiameterID": "142",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.102",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "383",
+      "FK_RodDiameterID": "142",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.593",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "384",
+      "FK_RodDiameterID": "143",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.305",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "385",
+      "FK_RodDiameterID": "144",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.074",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "386",
+      "FK_RodDiameterID": "144",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.059",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "387",
+      "FK_RodDiameterID": "145",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.897",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "388",
+      "FK_RodDiameterID": "145",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "389",
+      "FK_RodDiameterID": "146",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.58",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "390",
+      "FK_RodDiameterID": "147",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.074",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "391",
+      "FK_RodDiameterID": "147",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.546",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "392",
+      "FK_RodDiameterID": "148",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.854",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "393",
+      "FK_RodDiameterID": "148",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.224",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "394",
+      "FK_RodDiameterID": "149",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "6.95",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "395",
+      "FK_RodDiameterID": "150",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "396",
+      "FK_RodDiameterID": "150",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.949",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "397",
+      "FK_RodDiameterID": "151",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "3.826",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "398",
+      "FK_RodDiameterID": "151",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.694",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "399",
+      "FK_RodDiameterID": "152",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "5.479",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "400",
+      "FK_RodDiameterID": "153",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.042",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "401",
+      "FK_RodDiameterID": "153",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "13.257",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "402",
+      "FK_RodDiameterID": "153",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.04",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "403",
+      "FK_RodDiameterID": "154",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.461",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "404",
+      "FK_RodDiameterID": "154",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.773",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "405",
+      "FK_RodDiameterID": "154",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.49",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "406",
+      "FK_RodDiameterID": "155",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.237",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "407",
+      "FK_RodDiameterID": "155",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.043",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "408",
+      "FK_RodDiameterID": "156",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.626",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "409",
+      "FK_RodDiameterID": "157",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.727",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "410",
+      "FK_RodDiameterID": "157",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.796",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "411",
+      "FK_RodDiameterID": "157",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.482",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "412",
+      "FK_RodDiameterID": "158",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.167",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "413",
+      "FK_RodDiameterID": "158",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "12.328",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "414",
+      "FK_RodDiameterID": "158",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.951",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "415",
+      "FK_RodDiameterID": "159",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.811",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "416",
+      "FK_RodDiameterID": "159",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.519",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "417",
+      "FK_RodDiameterID": "160",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.117",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "418",
+      "FK_RodDiameterID": "161",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.954",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "419",
+      "FK_RodDiameterID": "161",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.662",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "420",
+      "FK_RodDiameterID": "161",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.11",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "421",
+      "FK_RodDiameterID": "162",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.443",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "422",
+      "FK_RodDiameterID": "162",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.235",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "423",
+      "FK_RodDiameterID": "162",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.626",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "424",
+      "FK_RodDiameterID": "163",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.764",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "425",
+      "FK_RodDiameterID": "163",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.232",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "426",
+      "FK_RodDiameterID": "164",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.866",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "427",
+      "FK_RodDiameterID": "165",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.076",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "428",
+      "FK_RodDiameterID": "165",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.908",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "429",
+      "FK_RodDiameterID": "165",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.779",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "430",
+      "FK_RodDiameterID": "166",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.686",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "431",
+      "FK_RodDiameterID": "166",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.583",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "432",
+      "FK_RodDiameterID": "166",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.409",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "433",
+      "FK_RodDiameterID": "167",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.223",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "434",
+      "FK_RodDiameterID": "167",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.108",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "435",
+      "FK_RodDiameterID": "168",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.828",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "436",
+      "FK_RodDiameterID": "169",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.567",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "437",
+      "FK_RodDiameterID": "169",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.095",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "438",
+      "FK_RodDiameterID": "169",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.424",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "439",
+      "FK_RodDiameterID": "170",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.081",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "440",
+      "FK_RodDiameterID": "170",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.689",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "441",
+      "FK_RodDiameterID": "170",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.964",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "442",
+      "FK_RodDiameterID": "171",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.241",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "443",
+      "FK_RodDiameterID": "171",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.589",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "444",
+      "FK_RodDiameterID": "172",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.241",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "445",
+      "FK_RodDiameterID": "173",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.966",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "446",
+      "FK_RodDiameterID": "173",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.746",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "447",
+      "FK_RodDiameterID": "173",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.583",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "448",
+      "FK_RodDiameterID": "174",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.582",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "449",
+      "FK_RodDiameterID": "174",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.427",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "450",
+      "FK_RodDiameterID": "174",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.219",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "451",
+      "FK_RodDiameterID": "175",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.073",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "452",
+      "FK_RodDiameterID": "175",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.924",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "453",
+      "FK_RodDiameterID": "176",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.65",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "454",
+      "FK_RodDiameterID": "177",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.444",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "455",
+      "FK_RodDiameterID": "178",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.811",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "456",
+      "FK_RodDiameterID": "179",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.144",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "457",
+      "FK_RodDiameterID": "180",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.872",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "458",
+      "FK_RodDiameterID": "181",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.26",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "459",
+      "FK_RodDiameterID": "182",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.616",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "460",
+      "FK_RodDiameterID": "183",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.465",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "461",
+      "FK_RodDiameterID": "184",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.908",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "462",
+      "FK_RodDiameterID": "185",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.321",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "463",
+      "FK_RodDiameterID": "186",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.05",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "464",
+      "FK_RodDiameterID": "187",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.624",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "465",
+      "FK_RodDiameterID": "188",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.176",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "466",
+      "FK_RodDiameterID": "189",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.762",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "467",
+      "FK_RodDiameterID": "190",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.232",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "468",
+      "FK_RodDiameterID": "191",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.674",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "469",
+      "FK_RodDiameterID": "192",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.849",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "470",
+      "FK_RodDiameterID": "193",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.431",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "471",
+      "FK_RodDiameterID": "194",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.991",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "472",
+      "FK_RodDiameterID": "195",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "473",
+      "FK_RodDiameterID": "195",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "474",
+      "FK_RodDiameterID": "196",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "475",
+      "FK_RodDiameterID": "196",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "476",
+      "FK_RodDiameterID": "197",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "477",
+      "FK_RodDiameterID": "198",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "478",
+      "FK_RodDiameterID": "198",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "479",
+      "FK_RodDiameterID": "199",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "480",
+      "FK_RodDiameterID": "199",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "481",
+      "FK_RodDiameterID": "200",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "482",
+      "FK_RodDiameterID": "200",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "11.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "483",
+      "FK_RodDiameterID": "201",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "484",
+      "FK_RodDiameterID": "201",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "10.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "485",
+      "FK_RodDiameterID": "202",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "LTE",
+      "Weight": "9.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "486",
+      "FK_RodDiameterID": "203",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "8.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "487",
+      "FK_RodDiameterID": "203",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "488",
+      "FK_RodDiameterID": "204",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "489",
+      "FK_RodDiameterID": "204",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "490",
+      "FK_RodDiameterID": "205",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "491",
+      "FK_RodDiameterID": "206",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "5.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "492",
+      "FK_RodDiameterID": "206",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.3",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "493",
+      "FK_RodDiameterID": "207",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "4.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "494",
+      "FK_RodDiameterID": "207",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "495",
+      "FK_RodDiameterID": "208",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "7.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "496",
+      "FK_RodDiameterID": "209",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "7.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "497",
+      "FK_RodDiameterID": "209",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "498",
+      "FK_RodDiameterID": "210",
+      "TubingOD": "2.375",
+      "ConditionalOperator": "LTE",
+      "Weight": "6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "499",
+      "FK_RodDiameterID": "210",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.2",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "500",
+      "FK_RodDiameterID": "211",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "501",
+      "FK_RodDiameterID": "212",
+      "TubingOD": "2.875",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "502",
+      "FK_RodDiameterID": "195",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "16.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "503",
+      "FK_RodDiameterID": "196",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "15.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "504",
+      "FK_RodDiameterID": "197",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "505",
+      "FK_RodDiameterID": "213",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.1",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "506",
+      "FK_RodDiameterID": "200",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "17",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "507",
+      "FK_RodDiameterID": "201",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "16",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "508",
+      "FK_RodDiameterID": "202",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "509",
+      "FK_RodDiameterID": "214",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.5",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "510",
+      "FK_RodDiameterID": "215",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "11",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "511",
+      "FK_RodDiameterID": "216",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "10.4",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "512",
+      "FK_RodDiameterID": "217",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "9.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "513",
+      "FK_RodDiameterID": "218",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "8.8",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "514",
+      "FK_RodDiameterID": "219",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "14.6",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "515",
+      "FK_RodDiameterID": "220",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "13.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "516",
+      "FK_RodDiameterID": "221",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "12.7",
+      "IsDefaultWeight": "False"
+    },
+    {
+      "PK_TubingODID": "517",
+      "FK_RodDiameterID": "222",
+      "TubingOD": "3.5",
+      "ConditionalOperator": "GTE",
+      "Weight": "11.6",
+      "IsDefaultWeight": "False"
+    }
+  ]
+}

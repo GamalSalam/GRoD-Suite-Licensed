@@ -1,0 +1,9 @@
+{
+  "columns": [
+    "FRID",
+    "RID",
+    "AID",
+    "AuxiliaryWeightDCG"
+  ],
+  "records": []
+}

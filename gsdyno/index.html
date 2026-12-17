@@ -17,6 +17,7 @@
   </script>
   <script defer src="js/ui/parsers.js"></script>
   <script defer src="../js/cloudflare-config.js"></script>
+  <script defer src="../js/shared-database.js"></script>
   <script defer src="js/cloudflare-client.js"></script>
   <script defer src="js/ui/gb_catalog.js"></script>
   <script defer src="js/ui/gb_charts.js"></script>
@@ -186,16 +187,20 @@
 
             <div class="cw-pair-grid">
               <div class="cw-box">
-                <div class="cw-box-title">Counterweight 1</div>
+                <div class="cw-box-title">Side 1 Counterweight</div>
                 <select id="gbCbType1"></select>
+                <label for="gbCbAuxType1" class="muted-note">Side 1 Auxiliary Weight</label>
+                <select id="gbCbAuxType1"></select>
                 <div class="field" style="margin-top:6px;">
                   <label for="gbCbMove1">Existing Move (in)</label>
                   <input id="gbCbMove1" type="number" step="0.1" value="0" />
                 </div>
               </div>
               <div class="cw-box">
-                <div class="cw-box-title">Counterweight 2</div>
+                <div class="cw-box-title">Side 2 Counterweight</div>
                 <select id="gbCbType2"></select>
+                <label for="gbCbAuxType2" class="muted-note">Side 2 Auxiliary Weight</label>
+                <select id="gbCbAuxType2"></select>
                 <div class="field" style="margin-top:6px;">
                   <label for="gbCbMove2">Existing Move (in)</label>
                   <input id="gbCbMove2" type="number" step="0.1" value="0" />
@@ -474,6 +479,8 @@
                   <div class="field cw-install-field">
                     <label for="gbNewCbType1">Counterweight 1 to install</label>
                     <select id="gbNewCbType1"><option value="">-- Same as existing --</option></select>
+                    <label for="gbNewAuxType1">Auxiliary Weight 1 to install</label>
+                    <select id="gbNewAuxType1"><option value="">-- Same as existing --</option></select>
                   </div>
                   <div id="gbRecMove1" class="v" style="color:#fbbf24;">&mdash;</div>
                   <div id="gbRecNote1" class="muted-note"></div>
@@ -488,6 +495,8 @@
                   <div class="field cw-install-field">
                     <label for="gbNewCbType2">Counterweight 2 to install</label>
                     <select id="gbNewCbType2"><option value="">-- Same as existing --</option></select>
+                    <label for="gbNewAuxType2">Auxiliary Weight 2 to install</label>
+                    <select id="gbNewAuxType2"><option value="">-- Same as existing --</option></select>
                   </div>
                   <div id="gbRecMove2" class="v" style="color:var(--accent-surface);">&mdash;</div>
                   <div id="gbRecNote2" class="muted-note"></div>
@@ -826,6 +835,8 @@
             <div class="cw-rec-tile">
               <div class="k">Counterweight 1</div>
               <select id="qbCwcType1" style="margin:6px 0;"></select>
+              <label for="qbAuxType1" class="muted-note">Auxiliary Weight 1</label>
+              <select id="qbAuxType1" style="margin:6px 0;"></select>
               <div id="qbCwc1Move" class="v" style="color:#fbbf24;">&mdash;</div>
               <div id="qbCwc1Note" class="muted-note"></div>
               <div class="field" style="margin-top:6px;">
@@ -836,6 +847,8 @@
             <div class="cw-rec-tile">
               <div class="k">Counterweight 2</div>
               <select id="qbCwcType2" style="margin:6px 0;"></select>
+              <label for="qbAuxType2" class="muted-note">Auxiliary Weight 2</label>
+              <select id="qbAuxType2" style="margin:6px 0;"></select>
               <div id="qbCwc2Move" class="v" style="color:var(--accent-surface);">&mdash;</div>
               <div id="qbCwc2Note" class="muted-note"></div>
             </div>
@@ -1017,8 +1030,9 @@
       ];
       var unit = idPairs([
         ['gbUnitSize', 'Pumping unit'], ['gbStrokeLength', 'Unit stroke (in)'],
-        ['gbRotation', 'Crank rotation'], ['gbCbType1', 'Counterweight 1 type'],
-        ['gbCbMove1', 'CW 1 existing move (in)'], ['gbCbType2', 'Counterweight 2 type'],
+        ['gbRotation', 'Crank rotation'], ['gbCbType1', 'Side 1 counterweight'],
+        ['gbCbAuxType1', 'Side 1 auxiliary weight'], ['gbCbMove1', 'Side 1 existing move (in)'],
+        ['gbCbType2', 'Side 2 counterweight'], ['gbCbAuxType2', 'Side 2 auxiliary weight'],
         ['gbCbMove2', 'CW 2 existing move (in)']
       ]);
       function installTxt(newId, existId) {
@@ -1028,6 +1042,8 @@
       }
       unit.push(['CW 1 to install', installTxt('gbNewCbType1', 'gbCbType1')]);
       unit.push(['CW 2 to install', installTxt('gbNewCbType2', 'gbCbType2')]);
+      unit.push(['Auxiliary weight 1 to install', installTxt('gbNewAuxType1', 'gbCbAuxType1')]);
+      unit.push(['Auxiliary weight 2 to install', installTxt('gbNewAuxType2', 'gbCbAuxType2')]);
       var wellPump = idPairs([
         ['inSPM'], ['inPumpDepth'], ['inPlungerSize'], ['inTubingOD'], ['inTubingID'],
         ['inTubingAnchorDepth'], ['inMeasuredStroke'], ['inRuntime']

@@ -1259,12 +1259,75 @@
     remoteToastTimer = setTimeout(() => el.classList.remove('show'), 6000);
   }
 
+  function fillMasterWeightSelect(selectId, unitKey, firstLabel = 'None', special = false) {
+    const GBDatabase = window.GSDyno?.GBDatabase;
+    const select = $(selectId);
+    if (!select || !GBDatabase) return;
+    const previous = select.value;
+    const options = [new Option(firstLabel, '')];
+    if (special) options.push(new Option('None (not used)', '__none'));
+    for (const weight of GBDatabase.getCounterweights(unitKey)) {
+      const option = document.createElement('option');
+      option.value = weight.id;
+      option.textContent = `${weight.cwType} (${weight.weight} lb, CG ${weight.dcgIn || 0}")`;
+      options.push(option);
+    }
+    select.replaceChildren(...options);
+    select.value = options.some((option) => option.value === previous) ? previous : '';
+  }
+
+  function fillAuxiliaryWeightSelect(selectId, unitKey, masterId, firstLabel = 'None', special = false, fallbackMasterId = '') {
+    const GBDatabase = window.GSDyno?.GBDatabase;
+    const select = $(selectId);
+    if (!select || !GBDatabase) return;
+    const previous = select.value;
+    const options = [new Option(firstLabel, '')];
+    if (special) options.push(new Option('None (not used)', '__none'));
+    for (const weight of GBDatabase.getAuxiliaryWeights(unitKey, masterId || fallbackMasterId)) {
+      const option = document.createElement('option');
+      option.value = weight.id;
+      option.textContent = `${weight.name} (${weight.weightLb} lb, CG ${weight.dcgIn}")`;
+      options.push(option);
+    }
+    select.replaceChildren(...options);
+    select.value = options.some((option) => option.value === previous) ? previous : '';
+  }
+
+  function refreshWeightSelectors(prefix, unitKey) {
+    if (prefix === 'gb') {
+      fillMasterWeightSelect('gbCbType1', unitKey);
+      fillMasterWeightSelect('gbCbType2', unitKey);
+      const GBDatabase = window.GSDyno?.GBDatabase;
+      [['gbCbType1', 'gbCbMove1'], ['gbCbType2', 'gbCbMove2']].forEach(([selectId, moveId]) => {
+        const master = GBDatabase.getCounterweight($(selectId)?.value, unitKey);
+        const input = $(moveId);
+        if (!input) return;
+        const maxMove = Math.max(0, master?.maxMoveIn || 0);
+        input.min = '0';
+        input.max = String(maxMove);
+        input.disabled = !master || maxMove === 0;
+        if (Number(input.value) > maxMove) input.value = String(maxMove);
+      });
+      fillAuxiliaryWeightSelect('gbCbAuxType1', unitKey, $('gbCbType1')?.value);
+      fillAuxiliaryWeightSelect('gbCbAuxType2', unitKey, $('gbCbType2')?.value);
+      fillMasterWeightSelect('gbNewCbType1', unitKey, '-- Same as existing --', true);
+      fillMasterWeightSelect('gbNewCbType2', unitKey, '-- Same as existing --', true);
+      fillAuxiliaryWeightSelect('gbNewAuxType1', unitKey, $('gbNewCbType1')?.value, '-- Same as existing --', true, $('gbCbType1')?.value);
+      fillAuxiliaryWeightSelect('gbNewAuxType2', unitKey, $('gbNewCbType2')?.value, '-- Same as existing --', true, $('gbCbType2')?.value);
+    } else {
+      fillMasterWeightSelect('qbCwcType1', unitKey);
+      fillMasterWeightSelect('qbCwcType2', unitKey);
+      fillAuxiliaryWeightSelect('qbAuxType1', unitKey, $('qbCwcType1')?.value);
+      fillAuxiliaryWeightSelect('qbAuxType2', unitKey, $('qbCwcType2')?.value);
+    }
+  }
+
   function populateGbDropdowns() {
     const GBDatabase = window.GSDyno?.GBDatabase;
     if (!GBDatabase) return;
 
     const units = GBDatabase.getUnits();
-    const cws = GBDatabase.getCounterweights();
+    const cws = [];
     const summary = GBDatabase.getSummary();
 
     const badge = $('dbStatusBadge');
@@ -1333,25 +1396,35 @@
       if (prev === '__none' || (prev && GBDatabase.getCounterweight(prev))) sel.value = prev;
     });
 
+    refreshWeightSelectors('gb', $('gbUnitSize').value);
+    refreshWeightSelectors('qb', $('qbUnitSize').value);
     onGbUnitChange();
     onQbUnitChange();
   }
 
   // Resolve the counterweight the user wants to install (falls back to the existing one).
-  function resolveInstallCw(newId, existId) {
+  function resolveInstallCw(newId, existId, unitKey = '') {
     const GBDatabase = window.GSDyno?.GBDatabase;
     const selNew = $(newId);
     let v = selNew ? selNew.value : '';
     let usingExisting = false;
     if (v === '') { v = $(existId) ? $(existId).value : ''; usingExisting = true; }
     if (!v || v === '__none') return { cw: null, label: '', usingExisting, none: v === '__none' };
-    return { cw: GBDatabase.getCounterweight(v) || null, label: v, usingExisting, none: false };
+    return { cw: GBDatabase.getCounterweight(v, unitKey) || null, label: v, usingExisting, none: false };
+  }
+
+  function resolveInstallAux(newId, existingId, unitKey, masterId) {
+    const GBDatabase = window.GSDyno?.GBDatabase;
+    const chosen = $(newId)?.value || $(existingId)?.value || '';
+    if (!chosen || chosen === '__none') return null;
+    return GBDatabase.getAuxiliaryWeight(chosen, unitKey, masterId) || null;
   }
 
   function onGbUnitChange() {
     const GBDatabase = window.GSDyno?.GBDatabase;
     if (!GBDatabase) return;
     const unitKey = $('gbUnitSize').value;
+    refreshWeightSelectors('gb', unitKey);
     const slSelect = $('gbStrokeLength');
     slSelect.innerHTML = '<option value="">-- Select Stroke --</option>';
     if (!unitKey) return;
@@ -1398,14 +1471,26 @@
     }
   }
 
-  const cwPlain = (c) => (c ? { weight: c.weight, armLength: c.armLength } : null);
+  const cwPlain = (c) => {
+    if (!c) return null;
+    const result = {
+      id: c.id ?? c.cwType ?? c.name,
+      weight: c.weight ?? c.weightLb ?? 0,
+      armLength: c.armLength ?? 0
+    };
+    if (c.dcgIn !== undefined) {
+      result.dcgIn = c.dcgIn;
+      result.maxMoveIn = c.maxMoveIn ?? 0;
+    }
+    return result;
+  };
 
   function updateInstallInfo(inst1, inst2) {
     [[inst1, 'gbNewCwInfo1'], [inst2, 'gbNewCwInfo2']].forEach(([inst, infoId]) => {
       const el = $(infoId);
       if (!el) return;
       el.textContent = inst.cw
-        ? `${inst.label}${inst.usingExisting ? ' (existing)' : ''}: ${inst.cw.weight} lb/pc, arm ${inst.cw.armLength} in`
+        ? `${inst.label}${inst.usingExisting ? ' (existing)' : ''}: ${inst.cw.weight ?? inst.cw.weightLb} lb, CG ${inst.cw.dcgIn || 0} in`
         : (inst.none ? 'Not used' : '');
     });
   }
@@ -1431,8 +1516,10 @@
       return;
     }
 
-    const cw1 = GBDatabase.getCounterweight($('gbCbType1').value) || { weight: 0, armLength: 0 };
-    const cw2 = GBDatabase.getCounterweight($('gbCbType2').value) || { weight: 0, armLength: 0 };
+    const cw1 = GBDatabase.getCounterweight($('gbCbType1').value, unitKey) || { weight: 0, armLength: 0 };
+    const cw2 = GBDatabase.getCounterweight($('gbCbType2').value, unitKey) || { weight: 0, armLength: 0 };
+    const aux1 = GBDatabase.getAuxiliaryWeight($('gbCbAuxType1').value, unitKey, $('gbCbType1').value) || null;
+    const aux2 = GBDatabase.getAuxiliaryWeight($('gbCbAuxType2').value, unitKey, $('gbCbType2').value) || null;
     const mv1 = parseFloat($('gbCbMove1').value) || 0;
     const mv2 = parseFloat($('gbCbMove2').value) || 0;
     const rotation = parseInt($('gbRotation').value, 10) || -1;
@@ -1441,8 +1528,10 @@
     const loads = state.well.surfaceCard.map((p) => p.load);
     const spm = Number(state.well.spm) || 5;
 
-    const inst1 = resolveInstallCw('gbNewCbType1', 'gbCbType1');
-    const inst2 = resolveInstallCw('gbNewCbType2', 'gbCbType2');
+    const inst1 = resolveInstallCw('gbNewCbType1', 'gbCbType1', unitKey);
+    const inst2 = resolveInstallCw('gbNewCbType2', 'gbCbType2', unitKey);
+    const instAux1 = resolveInstallAux('gbNewAuxType1', 'gbCbAuxType1', unitKey, inst1.cw?.id || $('gbCbType1').value);
+    const instAux2 = resolveInstallAux('gbNewAuxType2', 'gbCbAuxType2', unitKey, inst2.cw?.id || $('gbCbType2').value);
     updateInstallInfo(inst1, inst2);
     const manualStr = $('gbManualMove1').value.trim();
     const manualMv1 = manualStr === '' ? null : parseFloat(manualStr);
@@ -1452,8 +1541,8 @@
     try {
       res = await Remote.gearbox(Object.assign({
         positions, loads, spm, rotation,
-        existing: { cw1: cwPlain(cw1), mv1, cw2: cwPlain(cw2), mv2 },
-        install: { cw1: cwPlain(inst1.cw), cw2: cwPlain(inst2.cw), manualMv1 }
+        existing: { cw1: cwPlain(cw1), mv1, cw2: cwPlain(cw2), mv2, aux1: cwPlain(aux1), aux2: cwPlain(aux2) },
+        install: { cw1: cwPlain(inst1.cw), cw2: cwPlain(inst2.cw), aux1: cwPlain(instAux1), aux2: cwPlain(instAux2), manualMv1 }
       }, GBDatabase.unitStrokeFields(unitKey, strokeLength)));
     } catch (err) {
       if (seq === gbSeq) {
@@ -1510,8 +1599,11 @@
     cwTimer = setTimeout(async () => {
       const GBDatabase = window.GSDyno?.GBDatabase;
       if (!GBDatabase || !lastGbRun) return;
-      const inst1 = resolveInstallCw('gbNewCbType1', 'gbCbType1');
-      const inst2 = resolveInstallCw('gbNewCbType2', 'gbCbType2');
+      const unitKey = lastGbRun.unitKey;
+      const inst1 = resolveInstallCw('gbNewCbType1', 'gbCbType1', unitKey);
+      const inst2 = resolveInstallCw('gbNewCbType2', 'gbCbType2', unitKey);
+      const instAux1 = resolveInstallAux('gbNewAuxType1', 'gbCbAuxType1', unitKey, inst1.cw?.id || $('gbCbType1').value);
+      const instAux2 = resolveInstallAux('gbNewAuxType2', 'gbCbAuxType2', unitKey, inst2.cw?.id || $('gbCbType2').value);
       updateInstallInfo(inst1, inst2);
       const manualStr = $('gbManualMove1').value.trim();
       const seq = ++cwSeq;
@@ -1519,6 +1611,7 @@
         const res = await Remote.cwMove(Object.assign({
           mOptimized: lastGbRun.analysis.summary.M_optimized,
           cw1: cwPlain(inst1.cw), cw2: cwPlain(inst2.cw),
+          aux1: cwPlain(instAux1), aux2: cwPlain(instAux2),
           manualMv1: manualStr === '' ? null : parseFloat(manualStr)
         }, GBDatabase.unitStrokeFields(lastGbRun.unitKey, lastGbRun.strokeLength)));
         if (seq === cwSeq) renderCwMovement(res);
@@ -1565,6 +1658,7 @@
     const GBDatabase = window.GSDyno?.GBDatabase;
     if (!GBDatabase) return;
     const unitKey = $('qbUnitSize').value;
+    refreshWeightSelectors('qb', unitKey);
     const slSelect = $('qbStrokeLength');
     slSelect.innerHTML = '<option value="">-- Select Stroke --</option>';
     if (unitKey) {
@@ -1595,8 +1689,10 @@
     const unitKey = $('qbUnitSize').value;
     const slOpt = $('qbStrokeLength').options[$('qbStrokeLength').selectedIndex];
     const strokeLength = slOpt && slOpt.dataset.sl ? parseFloat(slOpt.dataset.sl) : null;
-    const cw1 = GBDatabase.getCounterweight($('qbCwcType1').value);
-    const cw2 = GBDatabase.getCounterweight($('qbCwcType2').value);
+    const cw1 = GBDatabase.getCounterweight($('qbCwcType1').value, unitKey);
+    const cw2 = GBDatabase.getCounterweight($('qbCwcType2').value, unitKey);
+    const aux1 = GBDatabase.getAuxiliaryWeight($('qbAuxType1').value, unitKey, $('qbCwcType1').value);
+    const aux2 = GBDatabase.getAuxiliaryWeight($('qbAuxType2').value, unitKey, $('qbCwcType2').value);
     const manualStr = $('qbCwc1ManualMove').value.trim();
     const manualMv1 = manualStr === '' ? null : parseFloat(manualStr);
 
@@ -1605,7 +1701,7 @@
       const seq = ++qbSeq;
       try {
         out = await Remote.quickCbe(Object.assign(
-          { pprl, mprl, cw1: cwPlain(cw1), cw2: cwPlain(cw2), manualMv1 },
+          { pprl, mprl, cw1: cwPlain(cw1), cw2: cwPlain(cw2), aux1: cwPlain(aux1), aux2: cwPlain(aux2), manualMv1 },
           GBDatabase.unitStrokeFields(unitKey, strokeLength)
         ));
       } catch (err) {
@@ -1767,18 +1863,29 @@
     $('gbUnitSize')?.addEventListener('change', () => { onGbUnitChange(); runGearboxAnalysis(); });
     $('gbStrokeLength')?.addEventListener('change', runGearboxAnalysis);
     $('gbRotation')?.addEventListener('change', runGearboxAnalysis);
-    $('gbCbType1')?.addEventListener('change', runGearboxAnalysis);
-    $('gbCbType2')?.addEventListener('change', runGearboxAnalysis);
+    ['gbCbType1', 'gbCbType2'].forEach((id) => $(id)?.addEventListener('change', () => {
+      refreshWeightSelectors('gb', $('gbUnitSize').value);
+      runGearboxAnalysis();
+    }));
+    ['gbCbAuxType1', 'gbCbAuxType2'].forEach((id) => $(id)?.addEventListener('change', runGearboxAnalysis));
     $('gbCbMove1')?.addEventListener('change', runGearboxAnalysis);
     $('gbCbMove2')?.addEventListener('change', runGearboxAnalysis);
     ['gbNewCbType1', 'gbNewCbType2'].forEach((id) => {
-      $(id)?.addEventListener('change', refreshCwMovement);
+      $(id)?.addEventListener('change', () => {
+        refreshWeightSelectors('gb', $('gbUnitSize').value);
+        refreshCwMovement();
+      });
     });
+    ['gbNewAuxType1', 'gbNewAuxType2'].forEach((id) => $(id)?.addEventListener('change', refreshCwMovement));
     $('gbManualMove1')?.addEventListener('input', refreshCwMovement);
 
     // Quick CBE Estimator live inputs
     $('qbUnitSize')?.addEventListener('change', onQbUnitChange);
-    ['qbPPRL', 'qbMPRL', 'qbStrokeLength', 'qbCwcType1', 'qbCwcType2', 'qbCwc1ManualMove'].forEach((id) => {
+    ['qbCwcType1', 'qbCwcType2'].forEach((id) => $(id)?.addEventListener('change', () => {
+      refreshWeightSelectors('qb', $('qbUnitSize').value);
+      updateQuickCbe();
+    }));
+    ['qbPPRL', 'qbMPRL', 'qbStrokeLength', 'qbAuxType1', 'qbAuxType2', 'qbCwc1ManualMove'].forEach((id) => {
       $(id)?.addEventListener('input', updateQuickCbe);
       $(id)?.addEventListener('change', updateQuickCbe);
     });

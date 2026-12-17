@@ -1,0 +1,929 @@
+{
+  "columns": [
+    "AID",
+    "AuxiliaryWeightID",
+    "AuxiliaryWeight"
+  ],
+  "records": [
+    {
+      "AID": "1",
+      "AuxiliaryWeightID": "T27A-58",
+      "AuxiliaryWeight": "1240"
+    },
+    {
+      "AID": "2",
+      "AuxiliaryWeightID": "T20A-58",
+      "AuxiliaryWeight": "830"
+    },
+    {
+      "AID": "3",
+      "AuxiliaryWeightID": "T17A-58",
+      "AuxiliaryWeight": "615"
+    },
+    {
+      "AID": "4",
+      "AuxiliaryWeightID": "T14A-53",
+      "AuxiliaryWeight": "380"
+    },
+    {
+      "AID": "5",
+      "AuxiliaryWeightID": "T12D-66",
+      "AuxiliaryWeight": "290"
+    },
+    {
+      "AID": "301",
+      "AuxiliaryWeightID": "600A",
+      "AuxiliaryWeight": "632"
+    },
+    {
+      "AID": "302",
+      "AuxiliaryWeightID": "300A",
+      "AuxiliaryWeight": "318"
+    },
+    {
+      "AID": "303",
+      "AuxiliaryWeightID": "190A",
+      "AuxiliaryWeight": "194"
+    },
+    {
+      "AID": "401",
+      "AuxiliaryWeightID": "1 in. 7501/02",
+      "AuxiliaryWeight": "355"
+    },
+    {
+      "AID": "402",
+      "AuxiliaryWeightID": "2 in. 7501/02",
+      "AuxiliaryWeight": "710"
+    },
+    {
+      "AID": "403",
+      "AuxiliaryWeightID": "3 in. 7501/02",
+      "AuxiliaryWeight": "1065"
+    },
+    {
+      "AID": "404",
+      "AuxiliaryWeightID": "4 in. 7501/02",
+      "AuxiliaryWeight": "1420"
+    },
+    {
+      "AID": "405",
+      "AuxiliaryWeightID": "5 in. 7501/02",
+      "AuxiliaryWeight": "1775"
+    },
+    {
+      "AID": "406",
+      "AuxiliaryWeightID": "6 in. 7501/02",
+      "AuxiliaryWeight": "2130"
+    },
+    {
+      "AID": "407",
+      "AuxiliaryWeightID": "1 in. 7507/08",
+      "AuxiliaryWeight": "205"
+    },
+    {
+      "AID": "408",
+      "AuxiliaryWeightID": "2 in. 7507/08",
+      "AuxiliaryWeight": "410"
+    },
+    {
+      "AID": "409",
+      "AuxiliaryWeightID": "3 in. 7507/08",
+      "AuxiliaryWeight": "615"
+    },
+    {
+      "AID": "410",
+      "AuxiliaryWeightID": "4 in. 7507/08",
+      "AuxiliaryWeight": "820"
+    },
+    {
+      "AID": "411",
+      "AuxiliaryWeightID": "5 in. 7507/08",
+      "AuxiliaryWeight": "1025"
+    },
+    {
+      "AID": "412",
+      "AuxiliaryWeightID": "6 in. 7507/08",
+      "AuxiliaryWeight": "1230"
+    },
+    {
+      "AID": "413",
+      "AuxiliaryWeightID": "1 in. 7521/22",
+      "AuxiliaryWeight": "135"
+    },
+    {
+      "AID": "414",
+      "AuxiliaryWeightID": "2 in. 7521/22",
+      "AuxiliaryWeight": "270"
+    },
+    {
+      "AID": "415",
+      "AuxiliaryWeightID": "3 in. 7521/22",
+      "AuxiliaryWeight": "405"
+    },
+    {
+      "AID": "416",
+      "AuxiliaryWeightID": "4 in. 7521/22",
+      "AuxiliaryWeight": "540"
+    },
+    {
+      "AID": "417",
+      "AuxiliaryWeightID": "5 in. 7521/22",
+      "AuxiliaryWeight": "675"
+    },
+    {
+      "AID": "418",
+      "AuxiliaryWeightID": "6 in. 7521/22",
+      "AuxiliaryWeight": "810"
+    },
+    {
+      "AID": "419",
+      "AuxiliaryWeightID": "1 in. 7526/27",
+      "AuxiliaryWeight": "525"
+    },
+    {
+      "AID": "420",
+      "AuxiliaryWeightID": "2 in. 7526/27",
+      "AuxiliaryWeight": "1050"
+    },
+    {
+      "AID": "421",
+      "AuxiliaryWeightID": "3 in. 7526/27",
+      "AuxiliaryWeight": "1575"
+    },
+    {
+      "AID": "422",
+      "AuxiliaryWeightID": "4 in. 7526/27",
+      "AuxiliaryWeight": "2100"
+    },
+    {
+      "AID": "423",
+      "AuxiliaryWeightID": "5 in. 7526/27",
+      "AuxiliaryWeight": "2625"
+    },
+    {
+      "AID": "424",
+      "AuxiliaryWeightID": "6 in. 7526/27",
+      "AuxiliaryWeight": "3150"
+    },
+    {
+      "AID": "425",
+      "AuxiliaryWeightID": "1 in. 7545/46",
+      "AuxiliaryWeight": "135"
+    },
+    {
+      "AID": "426",
+      "AuxiliaryWeightID": "2 in. 7545/46",
+      "AuxiliaryWeight": "270"
+    },
+    {
+      "AID": "427",
+      "AuxiliaryWeightID": "3 in. 7545/46",
+      "AuxiliaryWeight": "405"
+    },
+    {
+      "AID": "428",
+      "AuxiliaryWeightID": "4 in. 7545/46",
+      "AuxiliaryWeight": "540"
+    },
+    {
+      "AID": "429",
+      "AuxiliaryWeightID": "5 in. 7545/46",
+      "AuxiliaryWeight": "675"
+    },
+    {
+      "AID": "430",
+      "AuxiliaryWeightID": "6 in. 7545/46",
+      "AuxiliaryWeight": "810"
+    },
+    {
+      "AID": "431",
+      "AuxiliaryWeightID": "1 in. 7572/73",
+      "AuxiliaryWeight": "264"
+    },
+    {
+      "AID": "432",
+      "AuxiliaryWeightID": "2 in. 7572/73",
+      "AuxiliaryWeight": "528"
+    },
+    {
+      "AID": "433",
+      "AuxiliaryWeightID": "3 in. 7572/73",
+      "AuxiliaryWeight": "792"
+    },
+    {
+      "AID": "434",
+      "AuxiliaryWeightID": "4 in. 7572/73",
+      "AuxiliaryWeight": "1056"
+    },
+    {
+      "AID": "435",
+      "AuxiliaryWeightID": "5 in. 7572/73",
+      "AuxiliaryWeight": "1320"
+    },
+    {
+      "AID": "436",
+      "AuxiliaryWeightID": "6 in. 7572/73",
+      "AuxiliaryWeight": "1584"
+    },
+    {
+      "AID": "437",
+      "AuxiliaryWeightID": "1 in. 7576/77",
+      "AuxiliaryWeight": "334"
+    },
+    {
+      "AID": "438",
+      "AuxiliaryWeightID": "2 in. 7576/77",
+      "AuxiliaryWeight": "668"
+    },
+    {
+      "AID": "439",
+      "AuxiliaryWeightID": "3 in. 7576/77",
+      "AuxiliaryWeight": "1002"
+    },
+    {
+      "AID": "440",
+      "AuxiliaryWeightID": "4 in. 7576/77",
+      "AuxiliaryWeight": "1336"
+    },
+    {
+      "AID": "441",
+      "AuxiliaryWeightID": "5 in. 7576/77",
+      "AuxiliaryWeight": "1670"
+    },
+    {
+      "AID": "442",
+      "AuxiliaryWeightID": "6 in. 7576/77",
+      "AuxiliaryWeight": "2004"
+    },
+    {
+      "AID": "443",
+      "AuxiliaryWeightID": "1 in. 7555/56",
+      "AuxiliaryWeight": "205"
+    },
+    {
+      "AID": "444",
+      "AuxiliaryWeightID": "2 in. 7555/56",
+      "AuxiliaryWeight": "410"
+    },
+    {
+      "AID": "445",
+      "AuxiliaryWeightID": "3 in. 7555/56",
+      "AuxiliaryWeight": "615"
+    },
+    {
+      "AID": "446",
+      "AuxiliaryWeightID": "4 in. 7555/56",
+      "AuxiliaryWeight": "820"
+    },
+    {
+      "AID": "447",
+      "AuxiliaryWeightID": "5 in. 7555/56",
+      "AuxiliaryWeight": "1025"
+    },
+    {
+      "AID": "448",
+      "AuxiliaryWeightID": "6 in. 7555/56",
+      "AuxiliaryWeight": "1230"
+    },
+    {
+      "AID": "501",
+      "AuxiliaryWeightID": "13OD",
+      "AuxiliaryWeight": "2659"
+    },
+    {
+      "AID": "502",
+      "AuxiliaryWeightID": "OOSL",
+      "AuxiliaryWeight": "1445"
+    },
+    {
+      "AID": "503",
+      "AuxiliaryWeightID": "OOD",
+      "AuxiliaryWeight": "2350"
+    },
+    {
+      "AID": "504",
+      "AuxiliaryWeightID": "OOS",
+      "AuxiliaryWeight": "1175"
+    },
+    {
+      "AID": "505",
+      "AuxiliaryWeightID": "OO",
+      "AuxiliaryWeight": "1175"
+    },
+    {
+      "AID": "506",
+      "AuxiliaryWeightID": "OD",
+      "AuxiliaryWeight": "2256"
+    },
+    {
+      "AID": "507",
+      "AuxiliaryWeightID": "OS",
+      "AuxiliaryWeight": "1128"
+    },
+    {
+      "AID": "508",
+      "AuxiliaryWeightID": "O",
+      "AuxiliaryWeight": "1128"
+    },
+    {
+      "AID": "509",
+      "AuxiliaryWeightID": "OL",
+      "AuxiliaryWeight": "440"
+    },
+    {
+      "AID": "510",
+      "AuxiliaryWeightID": "OAD",
+      "AuxiliaryWeight": "1672"
+    },
+    {
+      "AID": "511",
+      "AuxiliaryWeightID": "OAS",
+      "AuxiliaryWeight": "836"
+    },
+    {
+      "AID": "512",
+      "AuxiliaryWeightID": "OL",
+      "AuxiliaryWeight": "440"
+    },
+    {
+      "AID": "513",
+      "AuxiliaryWeightID": "1D",
+      "AuxiliaryWeight": "1276"
+    },
+    {
+      "AID": "514",
+      "AuxiliaryWeightID": "1S",
+      "AuxiliaryWeight": "638"
+    },
+    {
+      "AID": "515",
+      "AuxiliaryWeightID": "1",
+      "AuxiliaryWeight": "638"
+    },
+    {
+      "AID": "516",
+      "AuxiliaryWeightID": "2L",
+      "AuxiliaryWeight": "275"
+    },
+    {
+      "AID": "517",
+      "AuxiliaryWeightID": "2D",
+      "AuxiliaryWeight": "1224"
+    },
+    {
+      "AID": "518",
+      "AuxiliaryWeightID": "2S",
+      "AuxiliaryWeight": "612"
+    },
+    {
+      "AID": "519",
+      "AuxiliaryWeightID": "2L",
+      "AuxiliaryWeight": "275"
+    },
+    {
+      "AID": "520",
+      "AuxiliaryWeightID": "3D",
+      "AuxiliaryWeight": "1030"
+    },
+    {
+      "AID": "521",
+      "AuxiliaryWeightID": "3BS",
+      "AuxiliaryWeight": "552"
+    },
+    {
+      "AID": "522",
+      "AuxiliaryWeightID": "3B",
+      "AuxiliaryWeight": "572"
+    },
+    {
+      "AID": "523",
+      "AuxiliaryWeightID": "3A",
+      "AuxiliaryWeight": "521"
+    },
+    {
+      "AID": "524",
+      "AuxiliaryWeightID": "3",
+      "AuxiliaryWeight": "521"
+    },
+    {
+      "AID": "525",
+      "AuxiliaryWeightID": "3L",
+      "AuxiliaryWeight": "275"
+    },
+    {
+      "AID": "526",
+      "AuxiliaryWeightID": "5AD",
+      "AuxiliaryWeight": "660"
+    },
+    {
+      "AID": "527",
+      "AuxiliaryWeightID": "5AS",
+      "AuxiliaryWeight": "366"
+    },
+    {
+      "AID": "528",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "150"
+    },
+    {
+      "AID": "529",
+      "AuxiliaryWeightID": "5",
+      "AuxiliaryWeight": "303"
+    },
+    {
+      "AID": "530",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "150"
+    },
+    {
+      "AID": "531",
+      "AuxiliaryWeightID": "5CD",
+      "AuxiliaryWeight": "654"
+    },
+    {
+      "AID": "532",
+      "AuxiliaryWeightID": "5CA",
+      "AuxiliaryWeight": "470"
+    },
+    {
+      "AID": "533",
+      "AuxiliaryWeightID": "5CS",
+      "AuxiliaryWeight": "327"
+    },
+    {
+      "AID": "534",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "150"
+    },
+    {
+      "AID": "535",
+      "AuxiliaryWeightID": "6",
+      "AuxiliaryWeight": "190"
+    },
+    {
+      "AID": "536",
+      "AuxiliaryWeightID": "6L",
+      "AuxiliaryWeight": "95"
+    },
+    {
+      "AID": "537",
+      "AuxiliaryWeightID": "7",
+      "AuxiliaryWeight": "140"
+    },
+    {
+      "AID": "538",
+      "AuxiliaryWeightID": "7L",
+      "AuxiliaryWeight": "70"
+    },
+    {
+      "AID": "801",
+      "AuxiliaryWeightID": "13OD",
+      "AuxiliaryWeight": "2659"
+    },
+    {
+      "AID": "802",
+      "AuxiliaryWeightID": "OOSL",
+      "AuxiliaryWeight": "1445"
+    },
+    {
+      "AID": "803",
+      "AuxiliaryWeightID": "OOD",
+      "AuxiliaryWeight": "2350"
+    },
+    {
+      "AID": "804",
+      "AuxiliaryWeightID": "OOS",
+      "AuxiliaryWeight": "1175"
+    },
+    {
+      "AID": "805",
+      "AuxiliaryWeightID": "OO",
+      "AuxiliaryWeight": "1175"
+    },
+    {
+      "AID": "806",
+      "AuxiliaryWeightID": "OD",
+      "AuxiliaryWeight": "2256"
+    },
+    {
+      "AID": "807",
+      "AuxiliaryWeightID": "OS",
+      "AuxiliaryWeight": "1128"
+    },
+    {
+      "AID": "808",
+      "AuxiliaryWeightID": "O",
+      "AuxiliaryWeight": "1128"
+    },
+    {
+      "AID": "809",
+      "AuxiliaryWeightID": "OL",
+      "AuxiliaryWeight": "440"
+    },
+    {
+      "AID": "810",
+      "AuxiliaryWeightID": "OAD",
+      "AuxiliaryWeight": "1672"
+    },
+    {
+      "AID": "811",
+      "AuxiliaryWeightID": "OAS",
+      "AuxiliaryWeight": "836"
+    },
+    {
+      "AID": "812",
+      "AuxiliaryWeightID": "OL",
+      "AuxiliaryWeight": "440"
+    },
+    {
+      "AID": "813",
+      "AuxiliaryWeightID": "1D",
+      "AuxiliaryWeight": "1276"
+    },
+    {
+      "AID": "814",
+      "AuxiliaryWeightID": "1S",
+      "AuxiliaryWeight": "638"
+    },
+    {
+      "AID": "815",
+      "AuxiliaryWeightID": "1",
+      "AuxiliaryWeight": "638"
+    },
+    {
+      "AID": "816",
+      "AuxiliaryWeightID": "2L",
+      "AuxiliaryWeight": "275"
+    },
+    {
+      "AID": "817",
+      "AuxiliaryWeightID": "2D",
+      "AuxiliaryWeight": "1224"
+    },
+    {
+      "AID": "818",
+      "AuxiliaryWeightID": "2S",
+      "AuxiliaryWeight": "612"
+    },
+    {
+      "AID": "819",
+      "AuxiliaryWeightID": "2L",
+      "AuxiliaryWeight": "275"
+    },
+    {
+      "AID": "820",
+      "AuxiliaryWeightID": "3D",
+      "AuxiliaryWeight": "1030"
+    },
+    {
+      "AID": "821",
+      "AuxiliaryWeightID": "3BS",
+      "AuxiliaryWeight": "552"
+    },
+    {
+      "AID": "822",
+      "AuxiliaryWeightID": "3B",
+      "AuxiliaryWeight": "572"
+    },
+    {
+      "AID": "823",
+      "AuxiliaryWeightID": "3A",
+      "AuxiliaryWeight": "521"
+    },
+    {
+      "AID": "824",
+      "AuxiliaryWeightID": "3",
+      "AuxiliaryWeight": "521"
+    },
+    {
+      "AID": "825",
+      "AuxiliaryWeightID": "3L",
+      "AuxiliaryWeight": "275"
+    },
+    {
+      "AID": "826",
+      "AuxiliaryWeightID": "5AD",
+      "AuxiliaryWeight": "660"
+    },
+    {
+      "AID": "827",
+      "AuxiliaryWeightID": "5AS",
+      "AuxiliaryWeight": "366"
+    },
+    {
+      "AID": "828",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "150"
+    },
+    {
+      "AID": "829",
+      "AuxiliaryWeightID": "5",
+      "AuxiliaryWeight": "303"
+    },
+    {
+      "AID": "830",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "150"
+    },
+    {
+      "AID": "831",
+      "AuxiliaryWeightID": "5CD",
+      "AuxiliaryWeight": "654"
+    },
+    {
+      "AID": "832",
+      "AuxiliaryWeightID": "5CA",
+      "AuxiliaryWeight": "470"
+    },
+    {
+      "AID": "833",
+      "AuxiliaryWeightID": "5CS",
+      "AuxiliaryWeight": "327"
+    },
+    {
+      "AID": "834",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "150"
+    },
+    {
+      "AID": "835",
+      "AuxiliaryWeightID": "6",
+      "AuxiliaryWeight": "190"
+    },
+    {
+      "AID": "836",
+      "AuxiliaryWeightID": "6L",
+      "AuxiliaryWeight": "95"
+    },
+    {
+      "AID": "837",
+      "AuxiliaryWeightID": "7",
+      "AuxiliaryWeight": "140"
+    },
+    {
+      "AID": "838",
+      "AuxiliaryWeightID": "7L",
+      "AuxiliaryWeight": "70"
+    },
+    {
+      "AID": "1001",
+      "AuxiliaryWeightID": "OOL",
+      "AuxiliaryWeight": "600"
+    },
+    {
+      "AID": "1002",
+      "AuxiliaryWeightID": "OOS",
+      "AuxiliaryWeight": "1175"
+    },
+    {
+      "AID": "1003",
+      "AuxiliaryWeightID": "OOD/SS",
+      "AuxiliaryWeight": "2350"
+    },
+    {
+      "AID": "1004",
+      "AuxiliaryWeightID": "OL",
+      "AuxiliaryWeight": "590"
+    },
+    {
+      "AID": "1005",
+      "AuxiliaryWeightID": "OS",
+      "AuxiliaryWeight": "1128"
+    },
+    {
+      "AID": "1006",
+      "AuxiliaryWeightID": "OD/SS",
+      "AuxiliaryWeight": "2256"
+    },
+    {
+      "AID": "1007",
+      "AuxiliaryWeightID": "OL",
+      "AuxiliaryWeight": "465"
+    },
+    {
+      "AID": "1008",
+      "AuxiliaryWeightID": "OAS",
+      "AuxiliaryWeight": "836"
+    },
+    {
+      "AID": "1009",
+      "AuxiliaryWeightID": "OAD/SS",
+      "AuxiliaryWeight": "1672"
+    },
+    {
+      "AID": "1010",
+      "AuxiliaryWeightID": "2L",
+      "AuxiliaryWeight": "325"
+    },
+    {
+      "AID": "1011",
+      "AuxiliaryWeightID": "1S",
+      "AuxiliaryWeight": "638"
+    },
+    {
+      "AID": "1012",
+      "AuxiliaryWeightID": "1D/SS",
+      "AuxiliaryWeight": "1276"
+    },
+    {
+      "AID": "1013",
+      "AuxiliaryWeightID": "2L",
+      "AuxiliaryWeight": "300"
+    },
+    {
+      "AID": "1014",
+      "AuxiliaryWeightID": "2S",
+      "AuxiliaryWeight": "612"
+    },
+    {
+      "AID": "1015",
+      "AuxiliaryWeightID": "2D/SS",
+      "AuxiliaryWeight": "1224"
+    },
+    {
+      "AID": "1016",
+      "AuxiliaryWeightID": "3L",
+      "AuxiliaryWeight": "270"
+    },
+    {
+      "AID": "1017",
+      "AuxiliaryWeightID": "3BS",
+      "AuxiliaryWeight": "552"
+    },
+    {
+      "AID": "1018",
+      "AuxiliaryWeightID": "3D/SS",
+      "AuxiliaryWeight": "1144"
+    },
+    {
+      "AID": "1019",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "162"
+    },
+    {
+      "AID": "1020",
+      "AuxiliaryWeightID": "5AS",
+      "AuxiliaryWeight": "366"
+    },
+    {
+      "AID": "1021",
+      "AuxiliaryWeightID": "5AD/SS",
+      "AuxiliaryWeight": "732"
+    },
+    {
+      "AID": "1022",
+      "AuxiliaryWeightID": "5L",
+      "AuxiliaryWeight": "140"
+    },
+    {
+      "AID": "1023",
+      "AuxiliaryWeightID": "5CS",
+      "AuxiliaryWeight": "327"
+    },
+    {
+      "AID": "1024",
+      "AuxiliaryWeightID": "5CD/SS",
+      "AuxiliaryWeight": "654"
+    },
+    {
+      "AID": "1025",
+      "AuxiliaryWeightID": "6L",
+      "AuxiliaryWeight": "79"
+    },
+    {
+      "AID": "1026",
+      "AuxiliaryWeightID": "6S",
+      "AuxiliaryWeight": "190"
+    },
+    {
+      "AID": "1027",
+      "AuxiliaryWeightID": "6D/SS",
+      "AuxiliaryWeight": "380"
+    },
+    {
+      "AID": "1028",
+      "AuxiliaryWeightID": "7L",
+      "AuxiliaryWeight": "62"
+    },
+    {
+      "AID": "1029",
+      "AuxiliaryWeightID": "7S",
+      "AuxiliaryWeight": "140"
+    },
+    {
+      "AID": "1030",
+      "AuxiliaryWeightID": "7D/SS",
+      "AuxiliaryWeight": "280"
+    },
+    {
+      "AID": "1031",
+      "AuxiliaryWeightID": "5C",
+      "AuxiliaryWeight": "327"
+    },
+    {
+      "AID": "1032",
+      "AuxiliaryWeightID": "SC292.10.002",
+      "AuxiliaryWeight": "335.005"
+    },
+    {
+      "AID": "1033",
+      "AuxiliaryWeightID": "SC303.10.003",
+      "AuxiliaryWeight": "472"
+    },
+    {
+      "AID": "1034",
+      "AuxiliaryWeightID": "SC304.10.003",
+      "AuxiliaryWeight": "472"
+    },
+    {
+      "AID": "1035",
+      "AuxiliaryWeightID": "5A",
+      "AuxiliaryWeight": "366"
+    },
+    {
+      "AID": "1036",
+      "AuxiliaryWeightID": "WAX05",
+      "AuxiliaryWeight": "1121"
+    },
+    {
+      "AID": "1037",
+      "AuxiliaryWeightID": "5C",
+      "AuxiliaryWeight": "327"
+    },
+    {
+      "AID": "1038",
+      "AuxiliaryWeightID": "5AS",
+      "AuxiliaryWeight": "366"
+    },
+    {
+      "AID": "1039",
+      "AuxiliaryWeightID": "3BS",
+      "AuxiliaryWeight": "572"
+    },
+    {
+      "AID": "1040",
+      "AuxiliaryWeightID": "2S",
+      "AuxiliaryWeight": "612"
+    },
+    {
+      "AID": "1041",
+      "AuxiliaryWeightID": "1S",
+      "AuxiliaryWeight": "638"
+    },
+    {
+      "AID": "1042",
+      "AuxiliaryWeightID": "OAS",
+      "AuxiliaryWeight": "836"
+    },
+    {
+      "AID": "1043",
+      "AuxiliaryWeightID": "OS",
+      "AuxiliaryWeight": "1128"
+    },
+    {
+      "AID": "1044",
+      "AuxiliaryWeightID": "OOS",
+      "AuxiliaryWeight": "1175"
+    },
+    {
+      "AID": "1045",
+      "AuxiliaryWeightID": "OOSL",
+      "AuxiliaryWeight": "1445"
+    },
+    {
+      "AID": "1046",
+      "AuxiliaryWeightID": "5C",
+      "AuxiliaryWeight": "327"
+    },
+    {
+      "AID": "1047",
+      "AuxiliaryWeightID": "5AS",
+      "AuxiliaryWeight": "366"
+    },
+    {
+      "AID": "1048",
+      "AuxiliaryWeightID": "3BS",
+      "AuxiliaryWeight": "572"
+    },
+    {
+      "AID": "1049",
+      "AuxiliaryWeightID": "2S",
+      "AuxiliaryWeight": "612"
+    },
+    {
+      "AID": "1051",
+      "AuxiliaryWeightID": "WAX01",
+      "AuxiliaryWeight": "221"
+    },
+    {
+      "AID": "1052",
+      "AuxiliaryWeightID": "WAX03",
+      "AuxiliaryWeight": "662"
+    },
+    {
+      "AID": "1053",
+      "AuxiliaryWeightID": "WAX08",
+      "AuxiliaryWeight": "1764"
+    }
+  ]
+}
